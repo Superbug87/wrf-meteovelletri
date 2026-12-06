@@ -1,0 +1,8436 @@
+{
+ "aggiornata": "2026-12-06 05:27 UTC",
+ "ultimo_giorno": "2026-12-05",
+ "periodi": {
+  "7": {
+   "giorni": 7,
+   "modelli": {
+    "castelli-ecmwf": {
+     "g1": {
+      "t2": {
+       "n": 6106,
+       "medio": 0.55,
+       "tipico": 2.63
+      },
+      "t2_giorno": {
+       "n": 3077,
+       "medio": -0.12,
+       "tipico": 2.38
+      },
+      "t2_notte": {
+       "n": 3029,
+       "medio": 1.23,
+       "tipico": 2.87
+      },
+      "td2": {
+       "n": 1154,
+       "medio": -0.84,
+       "tipico": 2.38
+      },
+      "vento": {
+       "n": 443,
+       "medio": -0.92,
+       "tipico": 1.59
+      },
+      "vento_corr": {
+       "n": 443,
+       "medio": 0.02,
+       "tipico": 1.3
+      },
+      "vento_reg": {
+       "n": 474,
+       "medio": -0.03,
+       "tipico": 1.01
+      },
+      "mslp": {
+       "n": 443,
+       "medio": 0.54,
+       "tipico": 0.62
+      },
+      "t2_wu": {
+       "n": 4266,
+       "medio": 1.59,
+       "tipico": 3.26
+      },
+      "td2_wu": {
+       "n": 4266,
+       "medio": -1.13,
+       "tipico": 2.72
+      },
+      "vento_wu": {
+       "n": 4057,
+       "medio": 0.61,
+       "tipico": 1.39
+      },
+      "pioggia": {
+       "0.2": {
+        "casi": 1088,
+        "piovuto": 19,
+        "previsto": 54,
+        "presa": 0,
+        "falsi": 100,
+        "csi": 0
+       },
+       "1.0": {
+        "casi": 1088,
+        "piovuto": 0,
+        "previsto": 30,
+        "presa": null,
+        "falsi": 100,
+        "csi": 0
+       },
+       "5.0": {
+        "casi": 1088,
+        "piovuto": 0,
+        "previsto": 6,
+        "presa": null,
+        "falsi": 100,
+        "csi": 0
+       }
+      },
+      "radar": {
+       "0.5": {
+        "prevista_giusta": 27,
+        "osservata_presa": 64,
+        "celle_previste": 627,
+        "celle_osservate": 118
+       },
+       "2.0": {
+        "prevista_giusta": 5,
+        "osservata_presa": 20,
+        "celle_previste": 236,
+        "celle_osservate": 5
+       }
+      },
+      "cicli": 15
+     },
+     "g2": {
+      "t2": {
+       "n": 8668,
+       "medio": 1.07,
+       "tipico": 2.82
+      },
+      "t2_giorno": {
+       "n": 4344,
+       "medio": 0.56,
+       "tipico": 2.44
+      },
+      "t2_notte": {
+       "n": 4324,
+       "medio": 1.58,
+       "tipico": 3.16
+      },
+      "td2": {
+       "n": 1648,
+       "medio": -1.93,
+       "tipico": 2.88
+      },
+      "vento": {
+       "n": 640,
+       "medio": -0.79,
+       "tipico": 1.51
+      },
+      "vento_corr": {
+       "n": 640,
+       "medio": 0.15,
+       "tipico": 1.28
+      },
+      "vento_reg": {
+       "n": 672,
+       "medio": 0.06,
+       "tipico": 0.99
+      },
+      "mslp": {
+       "n": 640,
+       "medio": 0.52,
+       "tipico": 0.61
+      },
+      "t2_wu": {
+       "n": 6286,
+       "medio": 2.43,
+       "tipico": 3.67
+      },
+      "td2_wu": {
+       "n": 6286,
+       "medio": -2.18,
+       "tipico": 3.3
+      },
+      "vento_wu": {
+       "n": 5978,
+       "medio": 0.77,
+       "tipico": 1.5
+      },
+      "pioggia": {
+       "0.2": {
+        "casi": 2176,
+        "piovuto": 38,
+        "previsto": 100,
+        "presa": 0,
+        "falsi": 100,
+        "csi": 0
+       },
+       "1.0": {
+        "casi": 2176,
+        "piovuto": 0,
+        "previsto": 15,
+        "presa": null,
+        "falsi": 100,
+        "csi": 0
+       },
+       "5.0": {
+        "casi": 2176,
+        "piovuto": 0,
+        "previsto": 0,
+        "presa": null,
+        "falsi": null,
+        "csi": null
+       }
+      },
+      "radar": {
+       "0.5": {
+        "prevista_giusta": 46,
+        "osservata_presa": 55,
+        "celle_previste": 942,
+        "celle_osservate": 236
+       },
+       "2.0": {
+        "prevista_giusta": 14,
+        "osservata_presa": 20,
+        "celle_previste": 95,
+        "celle_osservate": 10
+       }
+      },
+      "cicli": 15
+     }
+    },
+    "castelli-icon2i": {
+     "g1": {
+      "t2": {
+       "n": 7582,
+       "medio": 0.88,
+       "tipico": 2.74
+      },
+      "t2_giorno": {
+       "n": 3801,
+       "medio": 0.26,
+       "tipico": 2.39
+      },
+      "t2_notte": {
+       "n": 3781,
+       "medio": 1.5,
+       "tipico": 3.05
+      },
+      "td2": {
+       "n": 1439,
+       "medio": -1.13,
+       "tipico": 2.51
+      },
+      "vento": {
+       "n": 557,
+       "medio": -0.79,
+       "tipico": 1.53
+      },
+      "vento_corr": {
+       "n": 557,
+       "medio": 0.19,
+       "tipico": 1.36
+      },
+      "vento_reg": {
+       "n": 588,
+       "medio": 0.11,
+       "tipico": 1.02
+      },
+      "mslp": {
+       "n": 557,
+       "medio": 0.51,
+       "tipico": 0.69
+      },
+      "t2_wu": {
+       "n": 5430,
+       "medio": 2.09,
+       "tipico": 3.51
+      },
+      "td2_wu": {
+       "n": 5430,
+       "medio": -1.37,
+       "tipico": 2.9
+      },
+      "vento_wu": {
+       "n": 5164,
+       "medio": 0.73,
+       "tipico": 1.44
+      },
+      "pioggia": {
+       "0.2": {
+        "casi": 1632,
+        "piovuto": 35,
+        "previsto": 123,
+        "presa": 0,
+        "falsi": 100,
+        "csi": 0
+       },
+       "1.0": {
+        "casi": 1632,
+        "piovuto": 0,
+        "previsto": 14,
+        "presa": null,
+        "falsi": 100,
+        "csi": 0
+       },
+       "5.0": {
+        "casi": 1632,
+        "piovuto": 0,
+        "previsto": 0,
+        "presa": null,
+        "falsi": null,
+        "csi": null
+       }
+      },
+      "radar": {
+       "0.5": {
+        "prevista_giusta": 20,
+        "osservata_presa": 57,
+        "celle_previste": 963,
+        "celle_osservate": 173
+       },
+       "2.0": {
+        "prevista_giusta": 0,
+        "osservata_presa": 0,
+        "celle_previste": 111,
+        "celle_osservate": 6
+       }
+      },
+      "cicli": 15
+     },
+     "g2": {
+      "t2": {
+       "n": 8668,
+       "medio": 1.11,
+       "tipico": 2.82
+      },
+      "t2_giorno": {
+       "n": 4344,
+       "medio": 0.54,
+       "tipico": 2.42
+      },
+      "t2_notte": {
+       "n": 4324,
+       "medio": 1.67,
+       "tipico": 3.18
+      },
+      "td2": {
+       "n": 1648,
+       "medio": -1.78,
+       "tipico": 2.87
+      },
+      "vento": {
+       "n": 640,
+       "medio": -0.81,
+       "tipico": 1.53
+      },
+      "vento_corr": {
+       "n": 640,
+       "medio": 0.15,
+       "tipico": 1.32
+      },
+      "vento_reg": {
+       "n": 672,
+       "medio": 0.11,
+       "tipico": 1.0
+      },
+      "mslp": {
+       "n": 640,
+       "medio": 0.65,
+       "tipico": 0.84
+      },
+      "t2_wu": {
+       "n": 6286,
+       "medio": 2.47,
+       "tipico": 3.68
+      },
+      "td2_wu": {
+       "n": 6286,
+       "medio": -2.22,
+       "tipico": 3.3
+      },
+      "vento_wu": {
+       "n": 5978,
+       "medio": 0.76,
+       "tipico": 1.46
+      },
+      "pioggia": {
+       "0.2": {
+        "casi": 2176,
+        "piovuto": 38,
+        "previsto": 119,
+        "presa": 0,
+        "falsi": 100,
+        "csi": 0
+       },
+       "1.0": {
+        "casi": 2176,
+        "piovuto": 0,
+        "previsto": 5,
+        "presa": null,
+        "falsi": 100,
+        "csi": 0
+       },
+       "5.0": {
+        "casi": 2176,
+        "piovuto": 0,
+        "previsto": 0,
+        "presa": null,
+        "falsi": null,
+        "csi": null
+       }
+      },
+      "radar": {
+       "0.5": {
+        "prevista_giusta": 31,
+        "osservata_presa": 39,
+        "celle_previste": 716,
+        "celle_osservate": 236
+       },
+       "2.0": {
+        "prevista_giusta": 0,
+        "osservata_presa": 0,
+        "celle_previste": 25,
+        "celle_osservate": 10
+       }
+      },
+      "cicli": 15
+     }
+    },
+    "lazio-ecmwf": {
+     "g1": {
+      "t2": {
+       "n": 40607,
+       "medio": 0.71,
+       "tipico": 3.05
+      },
+      "t2_giorno": {
+       "n": 20485,
+       "medio": 0.28,
+       "tipico": 2.74
+      },
+      "t2_notte": {
+       "n": 20122,
+       "medio": 1.14,
+       "tipico": 3.34
+      },
+      "td2": {
+       "n": 9016,
+       "medio": -1.27,
+       "tipico": 3.84
+      },
+      "vento": {
+       "n": 1793,
+       "medio": -0.18,
+       "tipico": 1.96
+      },
+      "vento_corr": {
+       "n": 1793,
+       "medio": 0.12,
+       "tipico": 1.84
+      },
+      "vento_reg": {
+       "n": 4265,
+       "medio": 1.23,
+       "tipico": 3.72
+      },
+      "mslp": {
+       "n": 1678,
+       "medio": 0.17,
+       "tipico": 0.64
+      },
+      "t2_wu": {
+       "n": 25902,
+       "medio": 1.03,
+       "tipico": 3.27
+      },
+      "td2_wu": {
+       "n": 25892,
+       "medio": -1.49,
+       "tipico": 4.35
+      },
+      "vento_wu": {
+       "n": 25490,
+       "medio": 1.5,
+       "tipico": 2.57
+      },
+      "pioggia": {
+       "0.2": {
+        "casi": 6069,
+        "piovuto": 177,
+        "previsto": 223,
+        "presa": 4,
+        "falsi": 97,
+        "csi": 2
+       },
+       "1.0": {
+        "casi": 6069,
+        "piovuto": 5,
+        "previsto": 102,
+        "presa": 40,
+        "falsi": 98,
+        "csi": 2
+       },
+       "5.0": {
+        "casi": 6069,
+        "piovuto": 0,
+        "previsto": 1,
+        "presa": null,
+        "falsi": 100,
+        "csi": 0
+       }
+      },
+      "radar": {
+       "0.5": {
+        "prevista_giusta": 37,
+        "osservata_presa": 46,
+        "celle_previste": 1929,
+        "celle_osservate": 1309
+       },
+       "2.0": {
+        "prevista_giusta": 27,
+        "osservata_presa": 41,
+        "celle_previste": 710,
+        "celle_osservate": 460
+       }
+      },
+      "cicli": 15
+     },
+     "g2": {
+      "t2": {
+       "n": 57616,
+       "medio": 0.87,
+       "tipico": 3.25
+      },
+      "t2_giorno": {
+       "n": 28920,
+       "medio": 0.55,
+       "tipico": 2.94
+      },
+      "t2_notte": {
+       "n": 28696,
+       "medio": 1.19,
+       "tipico": 3.52
+      },
+      "td2": {
+       "n": 12828,
+       "medio": -1.51,
+       "tipico": 4.05
+      },
+      "vento": {
+       "n": 2588,
+       "medio": -0.07,
+       "tipico": 2.06
+      },
+      "vento_corr": {
+       "n": 2588,
+       "medio": 0.18,
+       "tipico": 1.96
+      },
+      "vento_reg": {
+       "n": 6046,
+       "medio": 1.38,
+       "tipico": 3.92
+      },
+      "mslp": {
+       "n": 2424,
+       "medio": 0.18,
+       "tipico": 0.68
+      },
+      "t2_wu": {
+       "n": 38178,
+       "medio": 1.48,
+       "tipico": 3.49
+      },
+      "td2_wu": {
+       "n": 38162,
+       "medio": -1.75,
+       "tipico": 4.56
+      },
+      "vento_wu": {
+       "n": 37566,
+       "medio": 1.62,
+       "tipico": 2.66
+      },
+      "pioggia": {
+       "0.2": {
+        "casi": 12138,
+        "piovuto": 354,
+        "previsto": 298,
+        "presa": 5,
+        "falsi": 94,
+        "csi": 3
+       },
+       "1.0": {
+        "casi": 12138,
+        "piovuto": 10,
+        "previsto": 93,
+        "presa": 10,
+        "falsi": 99,
+        "csi": 1
+       },
+       "5.0": {
+        "casi": 12138,
+        "piovuto": 0,
+        "previsto": 0,
+        "presa": null,
+        "falsi": null,
+        "csi": null
+       }
+      },
+      "radar": {
+       "0.5": {
+        "prevista_giusta": 41,
+        "osservata_presa": 50,
+        "celle_previste": 3345,
+        "celle_osservate": 2618
+       },
+       "2.0": {
+        "prevista_giusta": 33,
+        "osservata_presa": 46,
+        "celle_previste": 1159,
+        "celle_osservate": 920
+       }
+      },
+      "cicli": 15
+     }
+    },
+    "lazio-icon2i": {
+     "g1": {
+      "t2": {
+       "n": 50236,
+       "medio": 0.74,
+       "tipico": 3.08
+      },
+      "t2_giorno": {
+       "n": 25137,
+       "medio": 0.45,
+       "tipico": 2.81
+      },
+      "t2_notte": {
+       "n": 25099,
+       "medio": 1.04,
+       "tipico": 3.33
+      },
+      "td2": {
+       "n": 11175,
+       "medio": -1.36,
+       "tipico": 3.96
+      },
+      "vento": {
+       "n": 2247,
+       "medio": -0.05,
+       "tipico": 2.15
+      },
+      "vento_corr": {
+       "n": 2247,
+       "medio": 0.22,
+       "tipico": 2.04
+      },
+      "vento_reg": {
+       "n": 5273,
+       "medio": 1.44,
+       "tipico": 4.04
+      },
+      "mslp": {
+       "n": 2103,
+       "medio": 0.13,
+       "tipico": 0.71
+      },
+      "t2_wu": {
+       "n": 32848,
+       "medio": 1.25,
+       "tipico": 3.35
+      },
+      "td2_wu": {
+       "n": 32834,
+       "medio": -1.47,
+       "tipico": 4.48
+      },
+      "vento_wu": {
+       "n": 32322,
+       "medio": 1.67,
+       "tipico": 2.74
+      },
+      "pioggia": {
+       "0.2": {
+        "casi": 9104,
+        "piovuto": 324,
+        "previsto": 235,
+        "presa": 2,
+        "falsi": 97,
+        "csi": 1
+       },
+       "1.0": {
+        "casi": 9104,
+        "piovuto": 5,
+        "previsto": 48,
+        "presa": 0,
+        "falsi": 100,
+        "csi": 0
+       },
+       "5.0": {
+        "casi": 9104,
+        "piovuto": 0,
+        "previsto": 2,
+        "presa": null,
+        "falsi": 100,
+        "csi": 0
+       }
+      },
+      "radar": {
+       "0.5": {
+        "prevista_giusta": 45,
+        "osservata_presa": 46,
+        "celle_previste": 2345,
+        "celle_osservate": 1877
+       },
+       "2.0": {
+        "prevista_giusta": 41,
+        "osservata_presa": 49,
+        "celle_previste": 892,
+        "celle_osservate": 599
+       }
+      },
+      "cicli": 15
+     },
+     "g2": {
+      "t2": {
+       "n": 57616,
+       "medio": 0.74,
+       "tipico": 3.18
+      },
+      "t2_giorno": {
+       "n": 28920,
+       "medio": 0.44,
+       "tipico": 2.9
+      },
+      "t2_notte": {
+       "n": 28696,
+       "medio": 1.04,
+       "tipico": 3.45
+      },
+      "td2": {
+       "n": 12828,
+       "medio": -1.54,
+       "tipico": 4.18
+      },
+      "vento": {
+       "n": 2588,
+       "medio": -0.04,
+       "tipico": 2.1
+      },
+      "vento_corr": {
+       "n": 2588,
+       "medio": 0.22,
+       "tipico": 1.99
+      },
+      "vento_reg": {
+       "n": 6046,
+       "medio": 1.46,
+       "tipico": 4.09
+      },
+      "mslp": {
+       "n": 2424,
+       "medio": 0.27,
+       "tipico": 0.8
+      },
+      "t2_wu": {
+       "n": 38178,
+       "medio": 1.38,
+       "tipico": 3.45
+      },
+      "td2_wu": {
+       "n": 38162,
+       "medio": -1.67,
+       "tipico": 4.55
+      },
+      "vento_wu": {
+       "n": 37566,
+       "medio": 1.68,
+       "tipico": 2.71
+      },
+      "pioggia": {
+       "0.2": {
+        "casi": 12138,
+        "piovuto": 354,
+        "previsto": 279,
+        "presa": 3,
+        "falsi": 96,
+        "csi": 2
+       },
+       "1.0": {
+        "casi": 12138,
+        "piovuto": 10,
+        "previsto": 99,
+        "presa": 10,
+        "falsi": 99,
+        "csi": 1
+       },
+       "5.0": {
+        "casi": 12138,
+        "piovuto": 0,
+        "previsto": 1,
+        "presa": null,
+        "falsi": 100,
+        "csi": 0
+       }
+      },
+      "radar": {
+       "0.5": {
+        "prevista_giusta": 44,
+        "osservata_presa": 51,
+        "celle_previste": 3408,
+        "celle_osservate": 2618
+       },
+       "2.0": {
+        "prevista_giusta": 31,
+        "osservata_presa": 41,
+        "celle_previste": 1131,
+        "celle_osservate": 920
+       }
+      },
+      "cicli": 15
+     }
+    },
+    "castelli-rif-ecmwf": {
+     "breve": {
+      "t2": {
+       "n": 4348,
+       "medio": -0.32,
+       "tipico": 2.53
+      },
+      "t2_giorno": {
+       "n": 2172,
+       "medio": -0.65,
+       "tipico": 2.24
+      },
+      "t2_notte": {
+       "n": 2176,
+       "medio": 0.0,
+       "tipico": 2.78
+      },
+      "td2": null,
+      "vento": {
+       "n": 334,
+       "medio": -0.53,
+       "tipico": 1.22
+      },
+      "vento_corr": null,
+      "vento_reg": {
+       "n": 336,
+       "medio": -0.28,
+       "tipico": 1.03
+      },
+      "mslp": null,
+      "t2_wu": null,
+      "td2_wu": null,
+      "vento_wu": null,
+      "pioggia": {
+       "0.2": {
+        "casi": 816,
+        "piovuto": 19,
+        "previsto": 30,
+        "presa": 0,
+        "falsi": 100,
+        "csi": 0
+       },
+       "1.0": {
+        "casi": 816,
+        "piovuto": 0,
+        "previsto": 5,
+        "presa": null,
+        "falsi": 100,
+        "csi": 0
+       },
+       "5.0": {
+        "casi": 816,
+        "piovuto": 0,
+        "previsto": 0,
+        "presa": null,
+        "falsi": null,
+        "csi": null
+       }
+      },
+      "radar": {
+       "0.5": {
+        "prevista_giusta": null,
+        "osservata_presa": null,
+        "celle_previste": 0,
+        "celle_osservate": 0
+       },
+       "2.0": {
+        "prevista_giusta": null,
+        "osservata_presa": null,
+        "celle_previste": 0,
+        "celle_osservate": 0
+       }
+      },
+      "cicli": 0
+     }
+    },
+    "castelli-rif-icon2i": {
+     "breve": {
+      "t2": {
+       "n": 4348,
+       "medio": 0.3,
+       "tipico": 1.95
+      },
+      "t2_giorno": {
+       "n": 2172,
+       "medio": -0.25,
+       "tipico": 1.71
+      },
+      "t2_notte": {
+       "n": 2176,
+       "medio": 0.84,
+       "tipico": 2.17
+      },
+      "td2": null,
+      "vento": {
+       "n": 334,
+       "medio": -0.68,
+       "tipico": 1.14
+      },
+      "vento_corr": null,
+      "vento_reg": {
+       "n": 336,
+       "medio": 0.02,
+       "tipico": 0.8
+      },
+      "mslp": null,
+      "t2_wu": null,
+      "td2_wu": null,
+      "vento_wu": null,
+      "pioggia": {
+       "0.2": {
+        "casi": 816,
+        "piovuto": 19,
+        "previsto": 0,
+        "presa": 0,
+        "falsi": null,
+        "csi": 0
+       },
+       "1.0": {
+        "casi": 816,
+        "piovuto": 0,
+        "previsto": 0,
+        "presa": null,
+        "falsi": null,
+        "csi": null
+       },
+       "5.0": {
+        "casi": 816,
+        "piovuto": 0,
+        "previsto": 0,
+        "presa": null,
+        "falsi": null,
+        "csi": null
+       }
+      },
+      "radar": {
+       "0.5": {
+        "prevista_giusta": null,
+        "osservata_presa": null,
+        "celle_previste": 0,
+        "celle_osservate": 0
+       },
+       "2.0": {
+        "prevista_giusta": null,
+        "osservata_presa": null,
+        "celle_previste": 0,
+        "celle_osservate": 0
+       }
+      },
+      "cicli": 0
+     }
+    },
+    "lazio-rif-ecmwf": {
+     "breve": {
+      "t2": {
+       "n": 28858,
+       "medio": -0.37,
+       "tipico": 2.71
+      },
+      "t2_giorno": {
+       "n": 14460,
+       "medio": -0.34,
+       "tipico": 2.42
+      },
+      "t2_notte": {
+       "n": 14398,
+       "medio": -0.4,
+       "tipico": 2.97
+      },
+      "td2": null,
+      "vento": {
+       "n": 1346,
+       "medio": -0.11,
+       "tipico": 1.74
+      },
+      "vento_corr": null,
+      "vento_reg": {
+       "n": 3023,
+       "medio": 0.32,
+       "tipico": 1.96
+      },
+      "mslp": null,
+      "t2_wu": null,
+      "td2_wu": null,
+      "vento_wu": null,
+      "pioggia": {
+       "0.2": {
+        "casi": 4551,
+        "piovuto": 175,
+        "previsto": 101,
+        "presa": 1,
+        "falsi": 99,
+        "csi": 0
+       },
+       "1.0": {
+        "casi": 4551,
+        "piovuto": 5,
+        "previsto": 15,
+        "presa": 20,
+        "falsi": 93,
+        "csi": 5
+       },
+       "5.0": {
+        "casi": 4551,
+        "piovuto": 0,
+        "previsto": 0,
+        "presa": null,
+        "falsi": null,
+        "csi": null
+       }
+      },
+      "radar": {
+       "0.5": {
+        "prevista_giusta": null,
+        "osservata_presa": null,
+        "celle_previste": 0,
+        "celle_osservate": 0
+       },
+       "2.0": {
+        "prevista_giusta": null,
+        "osservata_presa": null,
+        "celle_previste": 0,
+        "celle_osservate": 0
+       }
+      },
+      "cicli": 0
+     }
+    },
+    "lazio-rif-icon2i": {
+     "breve": {
+      "t2": {
+       "n": 28858,
+       "medio": 0.46,
+       "tipico": 2.24
+      },
+      "t2_giorno": {
+       "n": 14460,
+       "medio": -0.04,
+       "tipico": 1.97
+      },
+      "t2_notte": {
+       "n": 14398,
+       "medio": 0.95,
+       "tipico": 2.49
+      },
+      "td2": null,
+      "vento": {
+       "n": 1346,
+       "medio": -0.15,
+       "tipico": 1.76
+      },
+      "vento_corr": null,
+      "vento_reg": {
+       "n": 3023,
+       "medio": 0.61,
+       "tipico": 2.01
+      },
+      "mslp": null,
+      "t2_wu": null,
+      "td2_wu": null,
+      "vento_wu": null,
+      "pioggia": {
+       "0.2": {
+        "casi": 4551,
+        "piovuto": 175,
+        "previsto": 27,
+        "presa": 4,
+        "falsi": 74,
+        "csi": 4
+       },
+       "1.0": {
+        "casi": 4551,
+        "piovuto": 5,
+        "previsto": 4,
+        "presa": 60,
+        "falsi": 25,
+        "csi": 50
+       },
+       "5.0": {
+        "casi": 4551,
+        "piovuto": 0,
+        "previsto": 0,
+        "presa": null,
+        "falsi": null,
+        "csi": null
+       }
+      },
+      "radar": {
+       "0.5": {
+        "prevista_giusta": null,
+        "osservata_presa": null,
+        "celle_previste": 0,
+        "celle_osservate": 0
+       },
+       "2.0": {
+        "prevista_giusta": null,
+        "osservata_presa": null,
+        "celle_previste": 0,
+        "celle_osservate": 0
+       }
+      },
+      "cicli": 0
+     }
+    }
+   },
+   "confronti": {}
+  },
+  "30": {
+   "giorni": 30,
+   "modelli": {
+    "castelli-ecmwf": {
+     "g1": {
+      "t2": {
+       "n": 26201,
+       "medio": 0.09,
+       "tipico": 1.99
+      },
+      "t2_giorno": {
+       "n": 13195,
+       "medio": 0.02,
+       "tipico": 1.84
+      },
+      "t2_notte": {
+       "n": 13006,
+       "medio": 0.16,
+       "tipico": 2.14
+      },
+      "td2": {
+       "n": 4949,
+       "medio": -0.64,
+       "tipico": 2.07
+      },
+      "vento": {
+       "n": 1898,
+       "medio": -0.53,
+       "tipico": 1.92
+      },
+      "vento_corr": {
+       "n": 1898,
+       "medio": -0.18,
+       "tipico": 1.78
+      },
+      "vento_reg": {
+       "n": 2034,
+       "medio": 0.6,
+       "tipico": 1.86
+      },
+      "mslp": {
+       "n": 1898,
+       "medio": 0.04,
+       "tipico": 0.63
+      },
+      "t2_wu": {
+       "n": 18934,
+       "medio": 0.9,
+       "tipico": 2.28
+      },
+      "td2_wu": {
+       "n": 18934,
+       "medio": -0.9,
+       "tipico": 2.06
+      },
+      "vento_wu": {
+       "n": 18021,
+       "medio": 1.59,
+       "tipico": 2.61
+      },
+      "pioggia": {
+       "0.2": {
+        "casi": 4751,
+        "piovuto": 1244,
+        "previsto": 716,
+        "presa": 32,
+        "falsi": 44,
+        "csi": 26
+       },
+       "1.0": {
+        "casi": 4751,
+        "piovuto": 747,
+        "previsto": 384,
+        "presa": 26,
+        "falsi": 49,
+        "csi": 21
+       },
+       "5.0": {
+        "casi": 4751,
+        "piovuto": 244,
+        "previsto": 119,
+        "presa": 25,
+        "falsi": 48,
+        "csi": 21
+       }
+      },
+      "radar": {
+       "0.5": {
+        "prevista_giusta": 79,
+        "osservata_presa": 48,
+        "celle_previste": 10810,
+        "celle_osservate": 25390
+       },
+       "2.0": {
+        "prevista_giusta": 62,
+        "osservata_presa": 34,
+        "celle_previste": 5475,
+        "celle_osservate": 15767
+       }
+      },
+      "cicli": 61
+     },
+     "g2": {
+      "t2": {
+       "n": 37150,
+       "medio": 0.3,
+       "tipico": 2.09
+      },
+      "t2_giorno": {
+       "n": 18630,
+       "medio": 0.3,
+       "tipico": 1.86
+      },
+      "t2_notte": {
+       "n": 18520,
+       "medio": 0.31,
+       "tipico": 2.3
+      },
+      "td2": {
+       "n": 7058,
+       "medio": -1.06,
+       "tipico": 2.34
+      },
+      "vento": {
+       "n": 2738,
+       "medio": -0.54,
+       "tipico": 1.93
+      },
+      "vento_corr": {
+       "n": 2738,
+       "medio": -0.16,
+       "tipico": 1.77
+      },
+      "vento_reg": {
+       "n": 2880,
+       "medio": 0.65,
+       "tipico": 1.8
+      },
+      "mslp": {
+       "n": 2738,
+       "medio": 0.2,
+       "tipico": 0.69
+      },
+      "t2_wu": {
+       "n": 27856,
+       "medio": 1.31,
+       "tipico": 2.51
+      },
+      "td2_wu": {
+       "n": 27856,
+       "medio": -1.21,
+       "tipico": 2.35
+      },
+      "vento_wu": {
+       "n": 26512,
+       "medio": 1.67,
+       "tipico": 2.69
+      },
+      "pioggia": {
+       "0.2": {
+        "casi": 9502,
+        "piovuto": 2488,
+        "previsto": 1288,
+        "presa": 32,
+        "falsi": 37,
+        "csi": 27
+       },
+       "1.0": {
+        "casi": 9502,
+        "piovuto": 1494,
+        "previsto": 671,
+        "presa": 25,
+        "falsi": 44,
+        "csi": 21
+       },
+       "5.0": {
+        "casi": 9502,
+        "piovuto": 488,
+        "previsto": 276,
+        "presa": 25,
+        "falsi": 55,
+        "csi": 19
+       }
+      },
+      "radar": {
+       "0.5": {
+        "prevista_giusta": 85,
+        "osservata_presa": 49,
+        "celle_previste": 20199,
+        "celle_osservate": 50780
+       },
+       "2.0": {
+        "prevista_giusta": 75,
+        "osservata_presa": 32,
+        "celle_previste": 9629,
+        "celle_osservate": 31534
+       }
+      },
+      "cicli": 61
+     }
+    },
+    "castelli-icon2i": {
+     "g1": {
+      "t2": {
+       "n": 31043,
+       "medio": 0.26,
+       "tipico": 1.99
+      },
+      "t2_giorno": {
+       "n": 15391,
+       "medio": 0.11,
+       "tipico": 1.8
+      },
+      "t2_notte": {
+       "n": 15652,
+       "medio": 0.41,
+       "tipico": 2.17
+      },
+      "td2": {
+       "n": 5888,
+       "medio": -0.62,
+       "tipico": 2.06
+      },
+      "vento": {
+       "n": 2276,
+       "medio": -0.67,
+       "tipico": 1.85
+      },
+      "vento_corr": {
+       "n": 2276,
+       "medio": -0.18,
+       "tipico": 1.72
+      },
+      "vento_reg": {
+       "n": 2408,
+       "medio": 0.55,
+       "tipico": 1.72
+      },
+      "mslp": {
+       "n": 2276,
+       "medio": 0.23,
+       "tipico": 0.69
+      },
+      "t2_wu": {
+       "n": 22957,
+       "medio": 1.14,
+       "tipico": 2.38
+      },
+      "td2_wu": {
+       "n": 22957,
+       "medio": -0.9,
+       "tipico": 2.09
+      },
+      "vento_wu": {
+       "n": 21850,
+       "medio": 1.47,
+       "tipico": 2.47
+      },
+      "pioggia": {
+       "0.2": {
+        "casi": 6886,
+        "piovuto": 1797,
+        "previsto": 1314,
+        "presa": 46,
+        "falsi": 37,
+        "csi": 36
+       },
+       "1.0": {
+        "casi": 6886,
+        "piovuto": 1053,
+        "previsto": 697,
+        "presa": 43,
+        "falsi": 35,
+        "csi": 35
+       },
+       "5.0": {
+        "casi": 6886,
+        "piovuto": 345,
+        "previsto": 282,
+        "presa": 50,
+        "falsi": 39,
+        "csi": 38
+       }
+      },
+      "radar": {
+       "0.5": {
+        "prevista_giusta": 84,
+        "osservata_presa": 66,
+        "celle_previste": 20023,
+        "celle_osservate": 35598
+       },
+       "2.0": {
+        "prevista_giusta": 78,
+        "osservata_presa": 53,
+        "celle_previste": 10620,
+        "celle_osservate": 22201
+       }
+      },
+      "cicli": 59
+     },
+     "g2": {
+      "t2": {
+       "n": 35906,
+       "medio": 0.42,
+       "tipico": 2.06
+      },
+      "t2_giorno": {
+       "n": 18006,
+       "medio": 0.29,
+       "tipico": 1.82
+      },
+      "t2_notte": {
+       "n": 17900,
+       "medio": 0.55,
+       "tipico": 2.26
+      },
+      "td2": {
+       "n": 6822,
+       "medio": -0.82,
+       "tipico": 2.25
+      },
+      "vento": {
+       "n": 2646,
+       "medio": -0.68,
+       "tipico": 1.89
+      },
+      "vento_corr": {
+       "n": 2646,
+       "medio": -0.19,
+       "tipico": 1.77
+      },
+      "vento_reg": {
+       "n": 2784,
+       "medio": 0.57,
+       "tipico": 1.7
+      },
+      "mslp": {
+       "n": 2646,
+       "medio": 0.46,
+       "tipico": 0.92
+      },
+      "t2_wu": {
+       "n": 26920,
+       "medio": 1.39,
+       "tipico": 2.53
+      },
+      "td2_wu": {
+       "n": 26920,
+       "medio": -1.14,
+       "tipico": 2.31
+      },
+      "vento_wu": {
+       "n": 25620,
+       "medio": 1.56,
+       "tipico": 2.58
+      },
+      "pioggia": {
+       "0.2": {
+        "casi": 9182,
+        "piovuto": 2429,
+        "previsto": 1806,
+        "presa": 44,
+        "falsi": 41,
+        "csi": 33
+       },
+       "1.0": {
+        "casi": 9182,
+        "piovuto": 1474,
+        "previsto": 1032,
+        "presa": 38,
+        "falsi": 46,
+        "csi": 29
+       },
+       "5.0": {
+        "casi": 9182,
+        "piovuto": 488,
+        "previsto": 435,
+        "presa": 38,
+        "falsi": 57,
+        "csi": 25
+       }
+      },
+      "radar": {
+       "0.5": {
+        "prevista_giusta": 81,
+        "osservata_presa": 62,
+        "celle_previste": 29275,
+        "celle_osservate": 49793
+       },
+       "2.0": {
+        "prevista_giusta": 72,
+        "osservata_presa": 51,
+        "celle_previste": 16340,
+        "celle_osservate": 30982
+       }
+      },
+      "cicli": 59
+     }
+    },
+    "lazio-ecmwf": {
+     "g1": {
+      "t2": {
+       "n": 173598,
+       "medio": 0.2,
+       "tipico": 2.19
+      },
+      "t2_giorno": {
+       "n": 87491,
+       "medio": 0.14,
+       "tipico": 2.02
+      },
+      "t2_notte": {
+       "n": 86107,
+       "medio": 0.27,
+       "tipico": 2.35
+      },
+      "td2": {
+       "n": 37901,
+       "medio": -0.79,
+       "tipico": 2.58
+      },
+      "vento": {
+       "n": 7307,
+       "medio": 0.19,
+       "tipico": 2.43
+      },
+      "vento_corr": {
+       "n": 7307,
+       "medio": -0.24,
+       "tipico": 2.16
+      },
+      "vento_reg": {
+       "n": 18203,
+       "medio": 1.47,
+       "tipico": 3.26
+      },
+      "mslp": {
+       "n": 6529,
+       "medio": 0.09,
+       "tipico": 0.71
+      },
+      "t2_wu": {
+       "n": 112416,
+       "medio": 0.56,
+       "tipico": 2.49
+      },
+      "td2_wu": {
+       "n": 112380,
+       "medio": -0.77,
+       "tipico": 4.47
+      },
+      "vento_wu": {
+       "n": 111276,
+       "medio": 2.14,
+       "tipico": 4.09
+      },
+      "pioggia": {
+       "0.2": {
+        "casi": 26019,
+        "piovuto": 7682,
+        "previsto": 5829,
+        "presa": 53,
+        "falsi": 30,
+        "csi": 44
+       },
+       "1.0": {
+        "casi": 26019,
+        "piovuto": 4876,
+        "previsto": 3391,
+        "presa": 47,
+        "falsi": 32,
+        "csi": 39
+       },
+       "5.0": {
+        "casi": 26019,
+        "piovuto": 1988,
+        "previsto": 1242,
+        "presa": 39,
+        "falsi": 38,
+        "csi": 31
+       }
+      },
+      "radar": {
+       "0.5": {
+        "prevista_giusta": 80,
+        "osservata_presa": 58,
+        "celle_previste": 38692,
+        "celle_osservate": 65090
+       },
+       "2.0": {
+        "prevista_giusta": 78,
+        "osservata_presa": 50,
+        "celle_previste": 21310,
+        "celle_osservate": 43833
+       }
+      },
+      "cicli": 61
+     },
+     "g2": {
+      "t2": {
+       "n": 245976,
+       "medio": 0.26,
+       "tipico": 2.31
+      },
+      "t2_giorno": {
+       "n": 123516,
+       "medio": 0.24,
+       "tipico": 2.12
+      },
+      "t2_notte": {
+       "n": 122460,
+       "medio": 0.28,
+       "tipico": 2.48
+      },
+      "td2": {
+       "n": 53840,
+       "medio": -0.98,
+       "tipico": 2.74
+      },
+      "vento": {
+       "n": 10538,
+       "medio": 0.28,
+       "tipico": 2.51
+      },
+      "vento_corr": {
+       "n": 10538,
+       "medio": -0.17,
+       "tipico": 2.21
+      },
+      "vento_reg": {
+       "n": 25778,
+       "medio": 1.58,
+       "tipico": 3.38
+      },
+      "mslp": {
+       "n": 9416,
+       "medio": 0.23,
+       "tipico": 0.85
+      },
+      "t2_wu": {
+       "n": 165346,
+       "medio": 0.75,
+       "tipico": 2.59
+      },
+      "td2_wu": {
+       "n": 165294,
+       "medio": -0.94,
+       "tipico": 4.58
+      },
+      "vento_wu": {
+       "n": 163664,
+       "medio": 2.22,
+       "tipico": 4.15
+      },
+      "pioggia": {
+       "0.2": {
+        "casi": 52038,
+        "piovuto": 15364,
+        "previsto": 10722,
+        "presa": 49,
+        "falsi": 29,
+        "csi": 41
+       },
+       "1.0": {
+        "casi": 52038,
+        "piovuto": 9752,
+        "previsto": 6150,
+        "presa": 42,
+        "falsi": 33,
+        "csi": 35
+       },
+       "5.0": {
+        "casi": 52038,
+        "piovuto": 3976,
+        "previsto": 2626,
+        "presa": 37,
+        "falsi": 43,
+        "csi": 29
+       }
+      },
+      "radar": {
+       "0.5": {
+        "prevista_giusta": 80,
+        "osservata_presa": 56,
+        "celle_previste": 73693,
+        "celle_osservate": 130180
+       },
+       "2.0": {
+        "prevista_giusta": 78,
+        "osservata_presa": 48,
+        "celle_previste": 41306,
+        "celle_osservate": 87666
+       }
+      },
+      "cicli": 61
+     }
+    },
+    "lazio-icon2i": {
+     "g1": {
+      "t2": {
+       "n": 204967,
+       "medio": 0.24,
+       "tipico": 2.17
+      },
+      "t2_giorno": {
+       "n": 101748,
+       "medio": 0.19,
+       "tipico": 2.02
+      },
+      "t2_notte": {
+       "n": 103219,
+       "medio": 0.3,
+       "tipico": 2.32
+      },
+      "td2": {
+       "n": 44854,
+       "medio": -0.82,
+       "tipico": 2.63
+      },
+      "vento": {
+       "n": 8737,
+       "medio": 0.14,
+       "tipico": 2.41
+      },
+      "vento_corr": {
+       "n": 8737,
+       "medio": -0.23,
+       "tipico": 2.18
+      },
+      "vento_reg": {
+       "n": 21496,
+       "medio": 1.46,
+       "tipico": 3.35
+      },
+      "mslp": {
+       "n": 7814,
+       "medio": 0.22,
+       "tipico": 0.85
+      },
+      "t2_wu": {
+       "n": 135786,
+       "medio": 0.67,
+       "tipico": 2.49
+      },
+      "td2_wu": {
+       "n": 135743,
+       "medio": -0.73,
+       "tipico": 4.5
+      },
+      "vento_wu": {
+       "n": 134386,
+       "medio": 2.06,
+       "tipico": 4.02
+      },
+      "pioggia": {
+       "0.2": {
+        "casi": 37734,
+        "piovuto": 10928,
+        "previsto": 9919,
+        "presa": 64,
+        "falsi": 29,
+        "csi": 51
+       },
+       "1.0": {
+        "casi": 37734,
+        "piovuto": 6864,
+        "previsto": 6009,
+        "presa": 57,
+        "falsi": 35,
+        "csi": 43
+       },
+       "5.0": {
+        "casi": 37734,
+        "piovuto": 2741,
+        "previsto": 2198,
+        "presa": 43,
+        "falsi": 47,
+        "csi": 31
+       }
+      },
+      "radar": {
+       "0.5": {
+        "prevista_giusta": 80,
+        "osservata_presa": 71,
+        "celle_previste": 71452,
+        "celle_osservate": 89919
+       },
+       "2.0": {
+        "prevista_giusta": 76,
+        "osservata_presa": 60,
+        "celle_previste": 39124,
+        "celle_osservate": 60489
+       }
+      },
+      "cicli": 59
+     },
+     "g2": {
+      "t2": {
+       "n": 237787,
+       "medio": 0.28,
+       "tipico": 2.26
+      },
+      "t2_giorno": {
+       "n": 119404,
+       "medio": 0.2,
+       "tipico": 2.07
+      },
+      "t2_notte": {
+       "n": 118383,
+       "medio": 0.36,
+       "tipico": 2.43
+      },
+      "td2": {
+       "n": 52070,
+       "medio": -0.83,
+       "tipico": 2.73
+      },
+      "vento": {
+       "n": 10190,
+       "medio": 0.24,
+       "tipico": 2.49
+      },
+      "vento_corr": {
+       "n": 10190,
+       "medio": -0.19,
+       "tipico": 2.19
+      },
+      "vento_reg": {
+       "n": 24930,
+       "medio": 1.54,
+       "tipico": 3.4
+      },
+      "mslp": {
+       "n": 9114,
+       "medio": 0.41,
+       "tipico": 1.04
+      },
+      "t2_wu": {
+       "n": 159824,
+       "medio": 0.77,
+       "tipico": 2.57
+      },
+      "td2_wu": {
+       "n": 159774,
+       "medio": -0.77,
+       "tipico": 4.54
+      },
+      "vento_wu": {
+       "n": 158163,
+       "medio": 2.16,
+       "tipico": 4.1
+      },
+      "pioggia": {
+       "0.2": {
+        "casi": 50311,
+        "piovuto": 14877,
+        "previsto": 12361,
+        "presa": 58,
+        "falsi": 31,
+        "csi": 46
+       },
+       "1.0": {
+        "casi": 50311,
+        "piovuto": 9473,
+        "previsto": 7463,
+        "presa": 49,
+        "falsi": 37,
+        "csi": 38
+       },
+       "5.0": {
+        "casi": 50311,
+        "piovuto": 3837,
+        "previsto": 2638,
+        "presa": 35,
+        "falsi": 50,
+        "csi": 26
+       }
+      },
+      "radar": {
+       "0.5": {
+        "prevista_giusta": 80,
+        "osservata_presa": 64,
+        "celle_previste": 85784,
+        "celle_osservate": 126606
+       },
+       "2.0": {
+        "prevista_giusta": 76,
+        "osservata_presa": 53,
+        "celle_previste": 47320,
+        "celle_osservate": 85090
+       }
+      },
+      "cicli": 59
+     }
+    },
+    "castelli-ecmwf-noahmp": {
+     "g1": {
+      "t2": {
+       "n": 1932,
+       "medio": 1.05,
+       "tipico": 1.93
+      },
+      "t2_giorno": {
+       "n": 995,
+       "medio": 1.08,
+       "tipico": 1.98
+      },
+      "t2_notte": {
+       "n": 937,
+       "medio": 1.02,
+       "tipico": 1.88
+      },
+      "td2": {
+       "n": 371,
+       "medio": 0.08,
+       "tipico": 1.9
+      },
+      "vento": {
+       "n": 143,
+       "medio": -0.4,
+       "tipico": 1.77
+      },
+      "vento_corr": {
+       "n": 143,
+       "medio": -0.09,
+       "tipico": 1.47
+      },
+      "vento_reg": {
+       "n": 152,
+       "medio": -0.61,
+       "tipico": 1.31
+      },
+      "mslp": {
+       "n": 143,
+       "medio": -0.26,
+       "tipico": 0.53
+      },
+      "t2_wu": {
+       "n": 1382,
+       "medio": 1.52,
+       "tipico": 2.12
+      },
+      "td2_wu": {
+       "n": 1382,
+       "medio": -0.86,
+       "tipico": 2.12
+      },
+      "vento_wu": {
+       "n": 1312,
+       "medio": 1.18,
+       "tipico": 2.13
+      },
+      "pioggia": {
+       "0.2": {
+        "casi": 395,
+        "piovuto": 183,
+        "previsto": 109,
+        "presa": 49,
+        "falsi": 17,
+        "csi": 45
+       },
+       "1.0": {
+        "casi": 395,
+        "piovuto": 136,
+        "previsto": 68,
+        "presa": 26,
+        "falsi": 47,
+        "csi": 21
+       },
+       "5.0": {
+        "casi": 395,
+        "piovuto": 9,
+        "previsto": 6,
+        "presa": 0,
+        "falsi": 100,
+        "csi": 0
+       }
+      },
+      "radar": {
+       "0.5": {
+        "prevista_giusta": 95,
+        "osservata_presa": 58,
+        "celle_previste": 1655,
+        "celle_osservate": 3143
+       },
+       "2.0": {
+        "prevista_giusta": 34,
+        "osservata_presa": 9,
+        "celle_previste": 619,
+        "celle_osservate": 1328
+       }
+      },
+      "cicli": 5
+     },
+     "g2": {
+      "t2": {
+       "n": 3950,
+       "medio": 0.9,
+       "tipico": 2.0
+      },
+      "t2_giorno": {
+       "n": 2005,
+       "medio": 0.57,
+       "tipico": 1.81
+      },
+      "t2_notte": {
+       "n": 1945,
+       "medio": 1.25,
+       "tipico": 2.18
+      },
+      "td2": {
+       "n": 766,
+       "medio": 0.16,
+       "tipico": 2.18
+      },
+      "vento": {
+       "n": 298,
+       "medio": -0.64,
+       "tipico": 1.58
+      },
+      "vento_corr": {
+       "n": 298,
+       "medio": -0.08,
+       "tipico": 1.33
+      },
+      "vento_reg": {
+       "n": 312,
+       "medio": -0.29,
+       "tipico": 1.36
+      },
+      "mslp": {
+       "n": 298,
+       "medio": -0.09,
+       "tipico": 0.63
+      },
+      "t2_wu": {
+       "n": 2947,
+       "medio": 1.48,
+       "tipico": 2.21
+      },
+      "td2_wu": {
+       "n": 2947,
+       "medio": -0.69,
+       "tipico": 2.19
+      },
+      "vento_wu": {
+       "n": 2799,
+       "medio": 1.1,
+       "tipico": 1.98
+      },
+      "pioggia": {
+       "0.2": {
+        "casi": 1024,
+        "piovuto": 367,
+        "previsto": 283,
+        "presa": 60,
+        "falsi": 22,
+        "csi": 51
+       },
+       "1.0": {
+        "casi": 1024,
+        "piovuto": 272,
+        "previsto": 158,
+        "presa": 37,
+        "falsi": 36,
+        "csi": 31
+       },
+       "5.0": {
+        "casi": 1024,
+        "piovuto": 18,
+        "previsto": 49,
+        "presa": 28,
+        "falsi": 90,
+        "csi": 8
+       }
+      },
+      "radar": {
+       "0.5": {
+        "prevista_giusta": 91,
+        "osservata_presa": 73,
+        "celle_previste": 4444,
+        "celle_osservate": 6286
+       },
+       "2.0": {
+        "prevista_giusta": 63,
+        "osservata_presa": 33,
+        "celle_previste": 2052,
+        "celle_osservate": 2656
+       }
+      },
+      "cicli": 7
+     }
+    },
+    "castelli-ecmwf-radt6": {
+     "g1": {
+      "t2": {
+       "n": 1932,
+       "medio": 0.81,
+       "tipico": 2.0
+      },
+      "t2_giorno": {
+       "n": 995,
+       "medio": 0.83,
+       "tipico": 2.02
+      },
+      "t2_notte": {
+       "n": 937,
+       "medio": 0.79,
+       "tipico": 1.97
+      },
+      "td2": {
+       "n": 371,
+       "medio": -0.82,
+       "tipico": 2.06
+      },
+      "vento": {
+       "n": 143,
+       "medio": -0.36,
+       "tipico": 1.63
+      },
+      "vento_corr": {
+       "n": 143,
+       "medio": -0.08,
+       "tipico": 1.39
+      },
+      "vento_reg": {
+       "n": 152,
+       "medio": -0.23,
+       "tipico": 1.21
+      },
+      "mslp": {
+       "n": 143,
+       "medio": -0.22,
+       "tipico": 0.51
+      },
+      "t2_wu": {
+       "n": 1382,
+       "medio": 1.45,
+       "tipico": 2.14
+      },
+      "td2_wu": {
+       "n": 1382,
+       "medio": -1.28,
+       "tipico": 2.3
+      },
+      "vento_wu": {
+       "n": 1312,
+       "medio": 1.37,
+       "tipico": 2.29
+      },
+      "pioggia": {
+       "0.2": {
+        "casi": 395,
+        "piovuto": 183,
+        "previsto": 107,
+        "presa": 47,
+        "falsi": 20,
+        "csi": 42
+       },
+       "1.0": {
+        "casi": 395,
+        "piovuto": 136,
+        "previsto": 62,
+        "presa": 22,
+        "falsi": 52,
+        "csi": 18
+       },
+       "5.0": {
+        "casi": 395,
+        "piovuto": 9,
+        "previsto": 12,
+        "presa": 0,
+        "falsi": 100,
+        "csi": 0
+       }
+      },
+      "radar": {
+       "0.5": {
+        "prevista_giusta": 95,
+        "osservata_presa": 56,
+        "celle_previste": 1601,
+        "celle_osservate": 3143
+       },
+       "2.0": {
+        "prevista_giusta": 25,
+        "osservata_presa": 6,
+        "celle_previste": 674,
+        "celle_osservate": 1328
+       }
+      },
+      "cicli": 5
+     },
+     "g2": {
+      "t2": {
+       "n": 3950,
+       "medio": 0.55,
+       "tipico": 2.05
+      },
+      "t2_giorno": {
+       "n": 2005,
+       "medio": 0.25,
+       "tipico": 1.89
+      },
+      "t2_notte": {
+       "n": 1945,
+       "medio": 0.86,
+       "tipico": 2.2
+      },
+      "td2": {
+       "n": 766,
+       "medio": -0.87,
+       "tipico": 2.2
+      },
+      "vento": {
+       "n": 298,
+       "medio": -0.62,
+       "tipico": 1.65
+      },
+      "vento_corr": {
+       "n": 298,
+       "medio": -0.16,
+       "tipico": 1.45
+      },
+      "vento_reg": {
+       "n": 312,
+       "medio": 0.01,
+       "tipico": 1.35
+      },
+      "mslp": {
+       "n": 298,
+       "medio": -0.01,
+       "tipico": 0.58
+      },
+      "t2_wu": {
+       "n": 2947,
+       "medio": 1.39,
+       "tipico": 2.26
+      },
+      "td2_wu": {
+       "n": 2947,
+       "medio": -1.16,
+       "tipico": 2.31
+      },
+      "vento_wu": {
+       "n": 2799,
+       "medio": 1.26,
+       "tipico": 2.08
+      },
+      "pioggia": {
+       "0.2": {
+        "casi": 1024,
+        "piovuto": 367,
+        "previsto": 278,
+        "presa": 60,
+        "falsi": 21,
+        "csi": 52
+       },
+       "1.0": {
+        "casi": 1024,
+        "piovuto": 272,
+        "previsto": 170,
+        "presa": 40,
+        "falsi": 35,
+        "csi": 33
+       },
+       "5.0": {
+        "casi": 1024,
+        "piovuto": 18,
+        "previsto": 64,
+        "presa": 22,
+        "falsi": 94,
+        "csi": 5
+       }
+      },
+      "radar": {
+       "0.5": {
+        "prevista_giusta": 92,
+        "osservata_presa": 72,
+        "celle_previste": 4421,
+        "celle_osservate": 6286
+       },
+       "2.0": {
+        "prevista_giusta": 63,
+        "osservata_presa": 33,
+        "celle_previste": 2215,
+        "celle_osservate": 2656
+       }
+      },
+      "cicli": 7
+     }
+    },
+    "castelli-ecmwf-radt15": {
+     "g1": {
+      "t2": {
+       "n": 1932,
+       "medio": 0.84,
+       "tipico": 1.99
+      },
+      "t2_giorno": {
+       "n": 995,
+       "medio": 0.85,
+       "tipico": 2.01
+      },
+      "t2_notte": {
+       "n": 937,
+       "medio": 0.82,
+       "tipico": 1.97
+      },
+      "td2": {
+       "n": 371,
+       "medio": -0.78,
+       "tipico": 2.08
+      },
+      "vento": {
+       "n": 143,
+       "medio": -0.44,
+       "tipico": 1.76
+      },
+      "vento_corr": {
+       "n": 143,
+       "medio": -0.1,
+       "tipico": 1.55
+      },
+      "vento_reg": {
+       "n": 152,
+       "medio": -0.26,
+       "tipico": 1.26
+      },
+      "mslp": {
+       "n": 143,
+       "medio": -0.24,
+       "tipico": 0.53
+      },
+      "t2_wu": {
+       "n": 1382,
+       "medio": 1.49,
+       "tipico": 2.15
+      },
+      "td2_wu": {
+       "n": 1382,
+       "medio": -1.28,
+       "tipico": 2.28
+      },
+      "vento_wu": {
+       "n": 1312,
+       "medio": 1.4,
+       "tipico": 2.3
+      },
+      "pioggia": {
+       "0.2": {
+        "casi": 395,
+        "piovuto": 183,
+        "previsto": 100,
+        "presa": 44,
+        "falsi": 19,
+        "csi": 40
+       },
+       "1.0": {
+        "casi": 395,
+        "piovuto": 136,
+        "previsto": 54,
+        "presa": 16,
+        "falsi": 59,
+        "csi": 13
+       },
+       "5.0": {
+        "casi": 395,
+        "piovuto": 9,
+        "previsto": 12,
+        "presa": 0,
+        "falsi": 100,
+        "csi": 0
+       }
+      },
+      "radar": {
+       "0.5": {
+        "prevista_giusta": 95,
+        "osservata_presa": 55,
+        "celle_previste": 1513,
+        "celle_osservate": 3143
+       },
+       "2.0": {
+        "prevista_giusta": 35,
+        "osservata_presa": 8,
+        "celle_previste": 735,
+        "celle_osservate": 1328
+       }
+      },
+      "cicli": 5
+     },
+     "g2": {
+      "t2": {
+       "n": 3950,
+       "medio": 0.57,
+       "tipico": 2.05
+      },
+      "t2_giorno": {
+       "n": 2005,
+       "medio": 0.24,
+       "tipico": 1.86
+      },
+      "t2_notte": {
+       "n": 1945,
+       "medio": 0.91,
+       "tipico": 2.22
+      },
+      "td2": {
+       "n": 766,
+       "medio": -0.81,
+       "tipico": 2.2
+      },
+      "vento": {
+       "n": 298,
+       "medio": -0.57,
+       "tipico": 1.55
+      },
+      "vento_corr": {
+       "n": 298,
+       "medio": -0.13,
+       "tipico": 1.38
+      },
+      "vento_reg": {
+       "n": 312,
+       "medio": -0.01,
+       "tipico": 1.36
+      },
+      "mslp": {
+       "n": 298,
+       "medio": 0.0,
+       "tipico": 0.63
+      },
+      "t2_wu": {
+       "n": 2947,
+       "medio": 1.41,
+       "tipico": 2.27
+      },
+      "td2_wu": {
+       "n": 2947,
+       "medio": -1.18,
+       "tipico": 2.31
+      },
+      "vento_wu": {
+       "n": 2799,
+       "medio": 1.26,
+       "tipico": 2.06
+      },
+      "pioggia": {
+       "0.2": {
+        "casi": 1024,
+        "piovuto": 367,
+        "previsto": 280,
+        "presa": 60,
+        "falsi": 21,
+        "csi": 52
+       },
+       "1.0": {
+        "casi": 1024,
+        "piovuto": 272,
+        "previsto": 181,
+        "presa": 39,
+        "falsi": 41,
+        "csi": 31
+       },
+       "5.0": {
+        "casi": 1024,
+        "piovuto": 18,
+        "previsto": 60,
+        "presa": 28,
+        "falsi": 92,
+        "csi": 7
+       }
+      },
+      "radar": {
+       "0.5": {
+        "prevista_giusta": 92,
+        "osservata_presa": 74,
+        "celle_previste": 4461,
+        "celle_osservate": 6286
+       },
+       "2.0": {
+        "prevista_giusta": 65,
+        "osservata_presa": 35,
+        "celle_previste": 2406,
+        "celle_osservate": 2656
+       }
+      },
+      "cicli": 7
+     }
+    },
+    "castelli-ecmwf-urbano": {
+     "g1": {
+      "t2": {
+       "n": 1932,
+       "medio": 0.62,
+       "tipico": 1.91
+      },
+      "t2_giorno": {
+       "n": 995,
+       "medio": 0.7,
+       "tipico": 1.94
+      },
+      "t2_notte": {
+       "n": 937,
+       "medio": 0.55,
+       "tipico": 1.87
+      },
+      "td2": {
+       "n": 371,
+       "medio": -0.82,
+       "tipico": 2.08
+      },
+      "vento": {
+       "n": 143,
+       "medio": -0.21,
+       "tipico": 1.76
+      },
+      "vento_corr": {
+       "n": 143,
+       "medio": -0.04,
+       "tipico": 1.52
+      },
+      "vento_reg": {
+       "n": 152,
+       "medio": -0.3,
+       "tipico": 1.25
+      },
+      "mslp": {
+       "n": 143,
+       "medio": -0.23,
+       "tipico": 0.53
+      },
+      "t2_wu": {
+       "n": 1382,
+       "medio": 1.15,
+       "tipico": 1.92
+      },
+      "td2_wu": {
+       "n": 1382,
+       "medio": -1.32,
+       "tipico": 2.26
+      },
+      "vento_wu": {
+       "n": 1312,
+       "medio": 1.57,
+       "tipico": 2.47
+      },
+      "pioggia": {
+       "0.2": {
+        "casi": 395,
+        "piovuto": 183,
+        "previsto": 106,
+        "presa": 48,
+        "falsi": 18,
+        "csi": 43
+       },
+       "1.0": {
+        "casi": 395,
+        "piovuto": 136,
+        "previsto": 68,
+        "presa": 28,
+        "falsi": 44,
+        "csi": 23
+       },
+       "5.0": {
+        "casi": 395,
+        "piovuto": 9,
+        "previsto": 16,
+        "presa": 0,
+        "falsi": 100,
+        "csi": 0
+       }
+      },
+      "radar": {
+       "0.5": {
+        "prevista_giusta": 94,
+        "osservata_presa": 59,
+        "celle_previste": 1606,
+        "celle_osservate": 3143
+       },
+       "2.0": {
+        "prevista_giusta": 49,
+        "osservata_presa": 10,
+        "celle_previste": 715,
+        "celle_osservate": 1328
+       }
+      },
+      "cicli": 5
+     },
+     "g2": {
+      "t2": {
+       "n": 3950,
+       "medio": 0.3,
+       "tipico": 1.94
+      },
+      "t2_giorno": {
+       "n": 2005,
+       "medio": -0.01,
+       "tipico": 1.81
+      },
+      "t2_notte": {
+       "n": 1945,
+       "medio": 0.61,
+       "tipico": 2.05
+      },
+      "td2": {
+       "n": 766,
+       "medio": -0.77,
+       "tipico": 2.24
+      },
+      "vento": {
+       "n": 298,
+       "medio": -0.52,
+       "tipico": 1.47
+      },
+      "vento_corr": {
+       "n": 298,
+       "medio": -0.15,
+       "tipico": 1.36
+      },
+      "vento_reg": {
+       "n": 312,
+       "medio": -0.1,
+       "tipico": 1.29
+      },
+      "mslp": {
+       "n": 298,
+       "medio": -0.01,
+       "tipico": 0.58
+      },
+      "t2_wu": {
+       "n": 2947,
+       "medio": 1.0,
+       "tipico": 1.96
+      },
+      "td2_wu": {
+       "n": 2947,
+       "medio": -1.14,
+       "tipico": 2.25
+      },
+      "vento_wu": {
+       "n": 2799,
+       "medio": 1.35,
+       "tipico": 2.17
+      },
+      "pioggia": {
+       "0.2": {
+        "casi": 1024,
+        "piovuto": 367,
+        "previsto": 279,
+        "presa": 58,
+        "falsi": 24,
+        "csi": 49
+       },
+       "1.0": {
+        "casi": 1024,
+        "piovuto": 272,
+        "previsto": 156,
+        "presa": 36,
+        "falsi": 37,
+        "csi": 30
+       },
+       "5.0": {
+        "casi": 1024,
+        "piovuto": 18,
+        "previsto": 37,
+        "presa": 6,
+        "falsi": 97,
+        "csi": 2
+       }
+      },
+      "radar": {
+       "0.5": {
+        "prevista_giusta": 87,
+        "osservata_presa": 73,
+        "celle_previste": 4533,
+        "celle_osservate": 6286
+       },
+       "2.0": {
+        "prevista_giusta": 61,
+        "osservata_presa": 32,
+        "celle_previste": 2048,
+        "celle_osservate": 2656
+       }
+      },
+      "cicli": 7
+     }
+    },
+    "castelli-ecmwf-livelli": {
+     "g1": {
+      "t2": {
+       "n": 2728,
+       "medio": 0.78,
+       "tipico": 2.02
+      },
+      "t2_giorno": {
+       "n": 1395,
+       "medio": 0.55,
+       "tipico": 1.95
+      },
+      "t2_notte": {
+       "n": 1333,
+       "medio": 1.02,
+       "tipico": 2.08
+      },
+      "td2": {
+       "n": 527,
+       "medio": -0.37,
+       "tipico": 1.86
+      },
+      "vento": {
+       "n": 203,
+       "medio": -0.44,
+       "tipico": 1.52
+      },
+      "vento_corr": {
+       "n": 203,
+       "medio": 0.16,
+       "tipico": 1.33
+      },
+      "vento_reg": {
+       "n": 216,
+       "medio": 0.02,
+       "tipico": 1.19
+      },
+      "mslp": {
+       "n": 203,
+       "medio": -0.15,
+       "tipico": 0.48
+      },
+      "t2_wu": {
+       "n": 1969,
+       "medio": 1.36,
+       "tipico": 2.23
+      },
+      "td2_wu": {
+       "n": 1969,
+       "medio": -0.91,
+       "tipico": 2.09
+      },
+      "vento_wu": {
+       "n": 1870,
+       "medio": 1.28,
+       "tipico": 2.13
+      },
+      "pioggia": {
+       "0.2": {
+        "casi": 551,
+        "piovuto": 184,
+        "previsto": 134,
+        "presa": 44,
+        "falsi": 40,
+        "csi": 34
+       },
+       "1.0": {
+        "casi": 551,
+        "piovuto": 136,
+        "previsto": 60,
+        "presa": 22,
+        "falsi": 50,
+        "csi": 18
+       },
+       "5.0": {
+        "casi": 551,
+        "piovuto": 9,
+        "previsto": 5,
+        "presa": 0,
+        "falsi": 100,
+        "csi": 0
+       }
+      },
+      "radar": {
+       "0.5": {
+        "prevista_giusta": 89,
+        "osservata_presa": 57,
+        "celle_previste": 1675,
+        "celle_osservate": 3143
+       },
+       "2.0": {
+        "prevista_giusta": 38,
+        "osservata_presa": 14,
+        "celle_previste": 625,
+        "celle_osservate": 1328
+       }
+      },
+      "cicli": 7
+     },
+     "g2": {
+      "t2": {
+       "n": 5174,
+       "medio": 0.42,
+       "tipico": 1.95
+      },
+      "t2_giorno": {
+       "n": 2614,
+       "medio": 0.25,
+       "tipico": 1.76
+      },
+      "t2_notte": {
+       "n": 2560,
+       "medio": 0.6,
+       "tipico": 2.13
+      },
+      "td2": {
+       "n": 1002,
+       "medio": -0.61,
+       "tipico": 1.99
+      },
+      "vento": {
+       "n": 390,
+       "medio": -0.74,
+       "tipico": 1.68
+      },
+      "vento_corr": {
+       "n": 390,
+       "medio": -0.23,
+       "tipico": 1.59
+      },
+      "vento_reg": {
+       "n": 408,
+       "medio": 0.19,
+       "tipico": 1.4
+      },
+      "mslp": {
+       "n": 390,
+       "medio": 0.07,
+       "tipico": 0.61
+      },
+      "t2_wu": {
+       "n": 3870,
+       "medio": 1.2,
+       "tipico": 2.14
+      },
+      "td2_wu": {
+       "n": 3870,
+       "medio": -1.0,
+       "tipico": 2.05
+      },
+      "vento_wu": {
+       "n": 3678,
+       "medio": 1.24,
+       "tipico": 2.08
+      },
+      "pioggia": {
+       "0.2": {
+        "casi": 1340,
+        "piovuto": 438,
+        "previsto": 326,
+        "presa": 59,
+        "falsi": 20,
+        "csi": 52
+       },
+       "1.0": {
+        "casi": 1340,
+        "piovuto": 286,
+        "previsto": 199,
+        "presa": 41,
+        "falsi": 41,
+        "csi": 32
+       },
+       "5.0": {
+        "casi": 1340,
+        "piovuto": 18,
+        "previsto": 41,
+        "presa": 6,
+        "falsi": 98,
+        "csi": 2
+       }
+      },
+      "radar": {
+       "0.5": {
+        "prevista_giusta": 95,
+        "osservata_presa": 71,
+        "celle_previste": 4836,
+        "celle_osservate": 8020
+       },
+       "2.0": {
+        "prevista_giusta": 73,
+        "osservata_presa": 40,
+        "celle_previste": 2300,
+        "celle_osservate": 3687
+       }
+      },
+      "cicli": 9
+     }
+    },
+    "castelli-ecmwf-diff2": {
+     "g1": {
+      "t2": {
+       "n": 2416,
+       "medio": 0.53,
+       "tipico": 2.0
+      },
+      "t2_giorno": {
+       "n": 1213,
+       "medio": 0.31,
+       "tipico": 1.93
+      },
+      "t2_notte": {
+       "n": 1203,
+       "medio": 0.75,
+       "tipico": 2.07
+      },
+      "td2": {
+       "n": 467,
+       "medio": -0.19,
+       "tipico": 1.66
+      },
+      "vento": {
+       "n": 179,
+       "medio": -0.32,
+       "tipico": 1.43
+      },
+      "vento_corr": {
+       "n": 179,
+       "medio": 0.23,
+       "tipico": 1.28
+      },
+      "vento_reg": {
+       "n": 192,
+       "medio": -0.1,
+       "tipico": 1.1
+      },
+      "mslp": {
+       "n": 179,
+       "medio": -0.07,
+       "tipico": 0.4
+      },
+      "t2_wu": {
+       "n": 1717,
+       "medio": 1.13,
+       "tipico": 2.06
+      },
+      "td2_wu": {
+       "n": 1717,
+       "medio": -0.5,
+       "tipico": 1.72
+      },
+      "vento_wu": {
+       "n": 1630,
+       "medio": 1.15,
+       "tipico": 1.9
+      },
+      "pioggia": {
+       "0.2": {
+        "casi": 471,
+        "piovuto": 123,
+        "previsto": 122,
+        "presa": 62,
+        "falsi": 38,
+        "csi": 45
+       },
+       "1.0": {
+        "casi": 471,
+        "piovuto": 94,
+        "previsto": 64,
+        "presa": 50,
+        "falsi": 27,
+        "csi": 42
+       },
+       "5.0": {
+        "casi": 471,
+        "piovuto": 9,
+        "previsto": 5,
+        "presa": 0,
+        "falsi": 100,
+        "csi": 0
+       }
+      },
+      "radar": {
+       "0.5": {
+        "prevista_giusta": 84,
+        "osservata_presa": 74,
+        "celle_previste": 1591,
+        "celle_osservate": 1367
+       },
+       "2.0": {
+        "prevista_giusta": 42,
+        "osservata_presa": 39,
+        "celle_previste": 808,
+        "celle_osservate": 230
+       }
+      },
+      "cicli": 6
+     },
+     "g2": {
+      "t2": {
+       "n": 4558,
+       "medio": 0.29,
+       "tipico": 2.04
+      },
+      "t2_giorno": {
+       "n": 2307,
+       "medio": 0.16,
+       "tipico": 1.79
+      },
+      "t2_notte": {
+       "n": 2251,
+       "medio": 0.42,
+       "tipico": 2.26
+      },
+      "td2": {
+       "n": 885,
+       "medio": -0.91,
+       "tipico": 2.13
+      },
+      "vento": {
+       "n": 345,
+       "medio": -0.72,
+       "tipico": 1.78
+      },
+      "vento_corr": {
+       "n": 345,
+       "medio": -0.2,
+       "tipico": 1.62
+      },
+      "vento_reg": {
+       "n": 360,
+       "medio": 0.27,
+       "tipico": 1.35
+      },
+      "mslp": {
+       "n": 345,
+       "medio": 0.1,
+       "tipico": 0.6
+      },
+      "t2_wu": {
+       "n": 3429,
+       "medio": 1.17,
+       "tipico": 2.18
+      },
+      "td2_wu": {
+       "n": 3429,
+       "medio": -1.11,
+       "tipico": 2.23
+      },
+      "vento_wu": {
+       "n": 3260,
+       "medio": 1.34,
+       "tipico": 2.14
+      },
+      "pioggia": {
+       "0.2": {
+        "casi": 1181,
+        "piovuto": 320,
+        "previsto": 237,
+        "presa": 46,
+        "falsi": 38,
+        "csi": 36
+       },
+       "1.0": {
+        "casi": 1181,
+        "piovuto": 194,
+        "previsto": 104,
+        "presa": 31,
+        "falsi": 41,
+        "csi": 26
+       },
+       "5.0": {
+        "casi": 1181,
+        "piovuto": 9,
+        "previsto": 41,
+        "presa": 33,
+        "falsi": 93,
+        "csi": 6
+       }
+      },
+      "radar": {
+       "0.5": {
+        "prevista_giusta": 82,
+        "osservata_presa": 61,
+        "celle_previste": 3372,
+        "celle_osservate": 6653
+       },
+       "2.0": {
+        "prevista_giusta": 69,
+        "osservata_presa": 23,
+        "celle_previste": 1509,
+        "celle_osservate": 3457
+       }
+      },
+      "cicli": 8
+     }
+    },
+    "castelli-ecmwf-raggi": {
+     "g1": {
+      "t2": {
+       "n": 2728,
+       "medio": 0.66,
+       "tipico": 2.05
+      },
+      "t2_giorno": {
+       "n": 1395,
+       "medio": 0.5,
+       "tipico": 1.98
+      },
+      "t2_notte": {
+       "n": 1333,
+       "medio": 0.84,
+       "tipico": 2.13
+      },
+      "td2": {
+       "n": 527,
+       "medio": -0.56,
+       "tipico": 1.96
+      },
+      "vento": {
+       "n": 203,
+       "medio": -0.29,
+       "tipico": 1.56
+      },
+      "vento_corr": {
+       "n": 203,
+       "medio": 0.2,
+       "tipico": 1.39
+      },
+      "vento_reg": {
+       "n": 216,
+       "medio": -0.1,
+       "tipico": 1.15
+      },
+      "mslp": {
+       "n": 203,
+       "medio": -0.14,
+       "tipico": 0.46
+      },
+      "t2_wu": {
+       "n": 1969,
+       "medio": 1.32,
+       "tipico": 2.2
+      },
+      "td2_wu": {
+       "n": 1969,
+       "medio": -0.94,
+       "tipico": 2.16
+      },
+      "vento_wu": {
+       "n": 1870,
+       "medio": 1.26,
+       "tipico": 2.09
+      },
+      "pioggia": {
+       "0.2": {
+        "casi": 551,
+        "piovuto": 184,
+        "previsto": 151,
+        "presa": 47,
+        "falsi": 43,
+        "csi": 35
+       },
+       "1.0": {
+        "casi": 551,
+        "piovuto": 136,
+        "previsto": 71,
+        "presa": 31,
+        "falsi": 41,
+        "csi": 25
+       },
+       "5.0": {
+        "casi": 551,
+        "piovuto": 9,
+        "previsto": 11,
+        "presa": 0,
+        "falsi": 100,
+        "csi": 0
+       }
+      },
+      "radar": {
+       "0.5": {
+        "prevista_giusta": 86,
+        "osservata_presa": 58,
+        "celle_previste": 1772,
+        "celle_osservate": 3143
+       },
+       "2.0": {
+        "prevista_giusta": 46,
+        "osservata_presa": 15,
+        "celle_previste": 706,
+        "celle_osservate": 1328
+       }
+      },
+      "cicli": 7
+     },
+     "g2": {
+      "t2": {
+       "n": 5174,
+       "medio": 0.33,
+       "tipico": 2.0
+      },
+      "t2_giorno": {
+       "n": 2614,
+       "medio": 0.23,
+       "tipico": 1.78
+      },
+      "t2_notte": {
+       "n": 2560,
+       "medio": 0.43,
+       "tipico": 2.2
+      },
+      "td2": {
+       "n": 1002,
+       "medio": -0.79,
+       "tipico": 2.13
+      },
+      "vento": {
+       "n": 390,
+       "medio": -0.78,
+       "tipico": 1.75
+      },
+      "vento_corr": {
+       "n": 390,
+       "medio": -0.26,
+       "tipico": 1.62
+      },
+      "vento_reg": {
+       "n": 408,
+       "medio": 0.12,
+       "tipico": 1.37
+      },
+      "mslp": {
+       "n": 390,
+       "medio": 0.08,
+       "tipico": 0.57
+      },
+      "t2_wu": {
+       "n": 3870,
+       "medio": 1.2,
+       "tipico": 2.14
+      },
+      "td2_wu": {
+       "n": 3870,
+       "medio": -1.05,
+       "tipico": 2.15
+      },
+      "vento_wu": {
+       "n": 3678,
+       "medio": 1.31,
+       "tipico": 2.12
+      },
+      "pioggia": {
+       "0.2": {
+        "casi": 1340,
+        "piovuto": 438,
+        "previsto": 305,
+        "presa": 54,
+        "falsi": 22,
+        "csi": 47
+       },
+       "1.0": {
+        "casi": 1340,
+        "piovuto": 286,
+        "previsto": 168,
+        "presa": 38,
+        "falsi": 35,
+        "csi": 32
+       },
+       "5.0": {
+        "casi": 1340,
+        "piovuto": 18,
+        "previsto": 54,
+        "presa": 33,
+        "falsi": 89,
+        "csi": 9
+       }
+      },
+      "radar": {
+       "0.5": {
+        "prevista_giusta": 90,
+        "osservata_presa": 67,
+        "celle_previste": 4808,
+        "celle_osservate": 8020
+       },
+       "2.0": {
+        "prevista_giusta": 63,
+        "osservata_presa": 25,
+        "celle_previste": 2246,
+        "celle_osservate": 3687
+       }
+      },
+      "cicli": 9
+     }
+    },
+    "castelli-icon2i-noahmp": {
+     "g1": {
+      "t2": {
+       "n": 2444,
+       "medio": 0.99,
+       "tipico": 1.92
+      },
+      "t2_giorno": {
+       "n": 1251,
+       "medio": 0.84,
+       "tipico": 1.8
+      },
+      "t2_notte": {
+       "n": 1193,
+       "medio": 1.14,
+       "tipico": 2.04
+      },
+      "td2": {
+       "n": 470,
+       "medio": 0.45,
+       "tipico": 1.97
+      },
+      "vento": {
+       "n": 182,
+       "medio": -0.49,
+       "tipico": 1.72
+      },
+      "vento_corr": {
+       "n": 182,
+       "medio": -0.08,
+       "tipico": 1.37
+      },
+      "vento_reg": {
+       "n": 192,
+       "medio": -0.42,
+       "tipico": 1.27
+      },
+      "mslp": {
+       "n": 182,
+       "medio": -0.31,
+       "tipico": 0.69
+      },
+      "t2_wu": {
+       "n": 1787,
+       "medio": 1.55,
+       "tipico": 2.15
+      },
+      "td2_wu": {
+       "n": 1787,
+       "medio": -0.61,
+       "tipico": 1.98
+      },
+      "vento_wu": {
+       "n": 1697,
+       "medio": 1.32,
+       "tipico": 2.26
+      },
+      "pioggia": {
+       "0.2": {
+        "casi": 553,
+        "piovuto": 248,
+        "previsto": 255,
+        "presa": 85,
+        "falsi": 17,
+        "csi": 73
+       },
+       "1.0": {
+        "casi": 553,
+        "piovuto": 179,
+        "previsto": 191,
+        "presa": 70,
+        "falsi": 35,
+        "csi": 51
+       },
+       "5.0": {
+        "casi": 553,
+        "piovuto": 13,
+        "previsto": 50,
+        "presa": 15,
+        "falsi": 96,
+        "csi": 3
+       }
+      },
+      "radar": {
+       "0.5": {
+        "prevista_giusta": 97,
+        "osservata_presa": 91,
+        "celle_previste": 4126,
+        "celle_osservate": 4547
+       },
+       "2.0": {
+        "prevista_giusta": 49,
+        "osservata_presa": 41,
+        "celle_previste": 2307,
+        "celle_osservate": 1763
+       }
+      },
+      "cicli": 5
+     },
+     "g2": {
+      "t2": {
+       "n": 3950,
+       "medio": 1.03,
+       "tipico": 2.18
+      },
+      "t2_giorno": {
+       "n": 2005,
+       "medio": 0.57,
+       "tipico": 1.83
+      },
+      "t2_notte": {
+       "n": 1945,
+       "medio": 1.51,
+       "tipico": 2.48
+      },
+      "td2": {
+       "n": 766,
+       "medio": 0.58,
+       "tipico": 2.16
+      },
+      "vento": {
+       "n": 298,
+       "medio": -0.66,
+       "tipico": 1.62
+      },
+      "vento_corr": {
+       "n": 298,
+       "medio": -0.08,
+       "tipico": 1.44
+      },
+      "vento_reg": {
+       "n": 312,
+       "medio": -0.2,
+       "tipico": 1.32
+      },
+      "mslp": {
+       "n": 298,
+       "medio": -0.03,
+       "tipico": 0.9
+      },
+      "t2_wu": {
+       "n": 2947,
+       "medio": 1.61,
+       "tipico": 2.39
+      },
+      "td2_wu": {
+       "n": 2947,
+       "medio": -0.51,
+       "tipico": 2.07
+      },
+      "vento_wu": {
+       "n": 2799,
+       "medio": 1.12,
+       "tipico": 1.98
+      },
+      "pioggia": {
+       "0.2": {
+        "casi": 1024,
+        "piovuto": 367,
+        "previsto": 334,
+        "presa": 76,
+        "falsi": 17,
+        "csi": 66
+       },
+       "1.0": {
+        "casi": 1024,
+        "piovuto": 272,
+        "previsto": 265,
+        "presa": 65,
+        "falsi": 34,
+        "csi": 49
+       },
+       "5.0": {
+        "casi": 1024,
+        "piovuto": 18,
+        "previsto": 65,
+        "presa": 0,
+        "falsi": 100,
+        "csi": 0
+       }
+      },
+      "radar": {
+       "0.5": {
+        "prevista_giusta": 94,
+        "osservata_presa": 97,
+        "celle_previste": 6344,
+        "celle_osservate": 6286
+       },
+       "2.0": {
+        "prevista_giusta": 70,
+        "osservata_presa": 86,
+        "celle_previste": 3943,
+        "celle_osservate": 2656
+       }
+      },
+      "cicli": 7
+     }
+    },
+    "castelli-icon2i-radt6": {
+     "g1": {
+      "t2": {
+       "n": 2132,
+       "medio": 0.85,
+       "tipico": 1.94
+      },
+      "t2_giorno": {
+       "n": 1069,
+       "medio": 0.58,
+       "tipico": 1.77
+      },
+      "t2_notte": {
+       "n": 1063,
+       "medio": 1.12,
+       "tipico": 2.09
+      },
+      "td2": {
+       "n": 410,
+       "medio": 0.11,
+       "tipico": 1.63
+      },
+      "vento": {
+       "n": 158,
+       "medio": -0.61,
+       "tipico": 1.45
+      },
+      "vento_corr": {
+       "n": 158,
+       "medio": -0.18,
+       "tipico": 1.23
+      },
+      "vento_reg": {
+       "n": 168,
+       "medio": -0.15,
+       "tipico": 1.28
+      },
+      "mslp": {
+       "n": 158,
+       "medio": -0.36,
+       "tipico": 0.69
+      },
+      "t2_wu": {
+       "n": 1535,
+       "medio": 1.48,
+       "tipico": 2.14
+      },
+      "td2_wu": {
+       "n": 1535,
+       "medio": -0.6,
+       "tipico": 1.65
+      },
+      "vento_wu": {
+       "n": 1457,
+       "medio": 1.44,
+       "tipico": 2.3
+      },
+      "pioggia": {
+       "0.2": {
+        "casi": 473,
+        "piovuto": 187,
+        "previsto": 200,
+        "presa": 91,
+        "falsi": 15,
+        "csi": 78
+       },
+       "1.0": {
+        "casi": 473,
+        "piovuto": 137,
+        "previsto": 174,
+        "presa": 84,
+        "falsi": 34,
+        "csi": 59
+       },
+       "5.0": {
+        "casi": 473,
+        "piovuto": 13,
+        "previsto": 40,
+        "presa": 23,
+        "falsi": 92,
+        "csi": 6
+       }
+      },
+      "radar": {
+       "0.5": {
+        "prevista_giusta": 95,
+        "osservata_presa": 100,
+        "celle_previste": 3690,
+        "celle_osservate": 2771
+       },
+       "2.0": {
+        "prevista_giusta": 49,
+        "osservata_presa": 93,
+        "celle_previste": 2211,
+        "celle_osservate": 665
+       }
+      },
+      "cicli": 4
+     },
+     "g2": {
+      "t2": {
+       "n": 3334,
+       "medio": 0.97,
+       "tipico": 2.24
+      },
+      "t2_giorno": {
+       "n": 1698,
+       "medio": 0.36,
+       "tipico": 1.86
+      },
+      "t2_notte": {
+       "n": 1636,
+       "medio": 1.6,
+       "tipico": 2.58
+      },
+      "td2": {
+       "n": 649,
+       "medio": -0.21,
+       "tipico": 1.97
+      },
+      "vento": {
+       "n": 253,
+       "medio": -0.61,
+       "tipico": 1.56
+      },
+      "vento_corr": {
+       "n": 253,
+       "medio": -0.08,
+       "tipico": 1.38
+      },
+      "vento_reg": {
+       "n": 264,
+       "medio": 0.16,
+       "tipico": 1.3
+      },
+      "mslp": {
+       "n": 253,
+       "medio": -0.09,
+       "tipico": 0.87
+      },
+      "t2_wu": {
+       "n": 2506,
+       "medio": 1.72,
+       "tipico": 2.56
+      },
+      "td2_wu": {
+       "n": 2506,
+       "medio": -1.05,
+       "tipico": 2.26
+      },
+      "vento_wu": {
+       "n": 2381,
+       "medio": 1.33,
+       "tipico": 2.15
+      },
+      "pioggia": {
+       "0.2": {
+        "casi": 865,
+        "piovuto": 249,
+        "previsto": 256,
+        "presa": 83,
+        "falsi": 19,
+        "csi": 69
+       },
+       "1.0": {
+        "casi": 865,
+        "piovuto": 180,
+        "previsto": 208,
+        "presa": 72,
+        "falsi": 38,
+        "csi": 50
+       },
+       "5.0": {
+        "casi": 865,
+        "piovuto": 9,
+        "previsto": 65,
+        "presa": 33,
+        "falsi": 95,
+        "csi": 4
+       }
+      },
+      "radar": {
+       "0.5": {
+        "prevista_giusta": 97,
+        "osservata_presa": 98,
+        "celle_previste": 4616,
+        "celle_osservate": 4919
+       },
+       "2.0": {
+        "prevista_giusta": 78,
+        "osservata_presa": 86,
+        "celle_previste": 2942,
+        "celle_osservate": 2426
+       }
+      },
+      "cicli": 6
+     }
+    },
+    "castelli-icon2i-radt15": {
+     "g1": {
+      "t2": {
+       "n": 2444,
+       "medio": 0.94,
+       "tipico": 1.93
+      },
+      "t2_giorno": {
+       "n": 1251,
+       "medio": 0.76,
+       "tipico": 1.81
+      },
+      "t2_notte": {
+       "n": 1193,
+       "medio": 1.13,
+       "tipico": 2.04
+      },
+      "td2": {
+       "n": 470,
+       "medio": -0.21,
+       "tipico": 1.82
+      },
+      "vento": {
+       "n": 182,
+       "medio": -0.4,
+       "tipico": 1.58
+      },
+      "vento_corr": {
+       "n": 182,
+       "medio": -0.09,
+       "tipico": 1.29
+      },
+      "vento_reg": {
+       "n": 192,
+       "medio": -0.17,
+       "tipico": 1.27
+      },
+      "mslp": {
+       "n": 182,
+       "medio": -0.28,
+       "tipico": 0.66
+      },
+      "t2_wu": {
+       "n": 1787,
+       "medio": 1.59,
+       "tipico": 2.21
+      },
+      "td2_wu": {
+       "n": 1787,
+       "medio": -0.97,
+       "tipico": 2.01
+      },
+      "vento_wu": {
+       "n": 1697,
+       "medio": 1.57,
+       "tipico": 2.47
+      },
+      "pioggia": {
+       "0.2": {
+        "casi": 553,
+        "piovuto": 248,
+        "previsto": 252,
+        "presa": 83,
+        "falsi": 18,
+        "csi": 71
+       },
+       "1.0": {
+        "casi": 553,
+        "piovuto": 179,
+        "previsto": 163,
+        "presa": 58,
+        "falsi": 37,
+        "csi": 43
+       },
+       "5.0": {
+        "casi": 553,
+        "piovuto": 13,
+        "previsto": 49,
+        "presa": 15,
+        "falsi": 96,
+        "csi": 3
+       }
+      },
+      "radar": {
+       "0.5": {
+        "prevista_giusta": 98,
+        "osservata_presa": 92,
+        "celle_previste": 4008,
+        "celle_osservate": 4547
+       },
+       "2.0": {
+        "prevista_giusta": 46,
+        "osservata_presa": 41,
+        "celle_previste": 2124,
+        "celle_osservate": 1763
+       }
+      },
+      "cicli": 5
+     },
+     "g2": {
+      "t2": {
+       "n": 3950,
+       "medio": 0.85,
+       "tipico": 2.14
+      },
+      "t2_giorno": {
+       "n": 2005,
+       "medio": 0.39,
+       "tipico": 1.81
+      },
+      "t2_notte": {
+       "n": 1945,
+       "medio": 1.33,
+       "tipico": 2.44
+      },
+      "td2": {
+       "n": 766,
+       "medio": -0.24,
+       "tipico": 1.98
+      },
+      "vento": {
+       "n": 298,
+       "medio": -0.67,
+       "tipico": 1.6
+      },
+      "vento_corr": {
+       "n": 298,
+       "medio": -0.17,
+       "tipico": 1.4
+      },
+      "vento_reg": {
+       "n": 312,
+       "medio": -0.0,
+       "tipico": 1.34
+      },
+      "mslp": {
+       "n": 298,
+       "medio": 0.01,
+       "tipico": 0.88
+      },
+      "t2_wu": {
+       "n": 2947,
+       "medio": 1.62,
+       "tipico": 2.45
+      },
+      "td2_wu": {
+       "n": 2947,
+       "medio": -0.98,
+       "tipico": 2.16
+      },
+      "vento_wu": {
+       "n": 2799,
+       "medio": 1.27,
+       "tipico": 2.11
+      },
+      "pioggia": {
+       "0.2": {
+        "casi": 1024,
+        "piovuto": 367,
+        "previsto": 334,
+        "presa": 77,
+        "falsi": 15,
+        "csi": 68
+       },
+       "1.0": {
+        "casi": 1024,
+        "piovuto": 272,
+        "previsto": 261,
+        "presa": 64,
+        "falsi": 34,
+        "csi": 48
+       },
+       "5.0": {
+        "casi": 1024,
+        "piovuto": 18,
+        "previsto": 82,
+        "presa": 22,
+        "falsi": 95,
+        "csi": 4
+       }
+      },
+      "radar": {
+       "0.5": {
+        "prevista_giusta": 98,
+        "osservata_presa": 97,
+        "celle_previste": 6061,
+        "celle_osservate": 6286
+       },
+       "2.0": {
+        "prevista_giusta": 71,
+        "osservata_presa": 88,
+        "celle_previste": 3981,
+        "celle_osservate": 2656
+       }
+      },
+      "cicli": 7
+     }
+    },
+    "castelli-icon2i-urbano": {
+     "g1": {
+      "t2": {
+       "n": 2132,
+       "medio": 0.65,
+       "tipico": 1.82
+      },
+      "t2_giorno": {
+       "n": 1069,
+       "medio": 0.42,
+       "tipico": 1.71
+      },
+      "t2_notte": {
+       "n": 1063,
+       "medio": 0.88,
+       "tipico": 1.94
+      },
+      "td2": {
+       "n": 410,
+       "medio": 0.11,
+       "tipico": 1.62
+      },
+      "vento": {
+       "n": 158,
+       "medio": -0.53,
+       "tipico": 1.49
+      },
+      "vento_corr": {
+       "n": 158,
+       "medio": -0.1,
+       "tipico": 1.37
+      },
+      "vento_reg": {
+       "n": 168,
+       "medio": -0.18,
+       "tipico": 1.23
+      },
+      "mslp": {
+       "n": 158,
+       "medio": -0.35,
+       "tipico": 0.68
+      },
+      "t2_wu": {
+       "n": 1535,
+       "medio": 1.13,
+       "tipico": 1.87
+      },
+      "td2_wu": {
+       "n": 1535,
+       "medio": -0.59,
+       "tipico": 1.62
+      },
+      "vento_wu": {
+       "n": 1457,
+       "medio": 1.64,
+       "tipico": 2.47
+      },
+      "pioggia": {
+       "0.2": {
+        "casi": 473,
+        "piovuto": 187,
+        "previsto": 198,
+        "presa": 91,
+        "falsi": 14,
+        "csi": 80
+       },
+       "1.0": {
+        "casi": 473,
+        "piovuto": 137,
+        "previsto": 163,
+        "presa": 75,
+        "falsi": 37,
+        "csi": 52
+       },
+       "5.0": {
+        "casi": 473,
+        "piovuto": 13,
+        "previsto": 47,
+        "presa": 8,
+        "falsi": 98,
+        "csi": 2
+       }
+      },
+      "radar": {
+       "0.5": {
+        "prevista_giusta": 97,
+        "osservata_presa": 99,
+        "celle_previste": 3659,
+        "celle_osservate": 2771
+       },
+       "2.0": {
+        "prevista_giusta": 48,
+        "osservata_presa": 93,
+        "celle_previste": 2209,
+        "celle_osservate": 665
+       }
+      },
+      "cicli": 4
+     },
+     "g2": {
+      "t2": {
+       "n": 3334,
+       "medio": 0.7,
+       "tipico": 2.11
+      },
+      "t2_giorno": {
+       "n": 1698,
+       "medio": 0.14,
+       "tipico": 1.81
+      },
+      "t2_notte": {
+       "n": 1636,
+       "medio": 1.29,
+       "tipico": 2.37
+      },
+      "td2": {
+       "n": 649,
+       "medio": -0.2,
+       "tipico": 1.92
+      },
+      "vento": {
+       "n": 253,
+       "medio": -0.53,
+       "tipico": 1.49
+      },
+      "vento_corr": {
+       "n": 253,
+       "medio": -0.09,
+       "tipico": 1.38
+      },
+      "vento_reg": {
+       "n": 264,
+       "medio": 0.09,
+       "tipico": 1.31
+      },
+      "mslp": {
+       "n": 253,
+       "medio": -0.06,
+       "tipico": 0.87
+      },
+      "t2_wu": {
+       "n": 2506,
+       "medio": 1.31,
+       "tipico": 2.27
+      },
+      "td2_wu": {
+       "n": 2506,
+       "medio": -1.01,
+       "tipico": 2.15
+      },
+      "vento_wu": {
+       "n": 2381,
+       "medio": 1.43,
+       "tipico": 2.26
+      },
+      "pioggia": {
+       "0.2": {
+        "casi": 865,
+        "piovuto": 249,
+        "previsto": 245,
+        "presa": 78,
+        "falsi": 21,
+        "csi": 65
+       },
+       "1.0": {
+        "casi": 865,
+        "piovuto": 180,
+        "previsto": 200,
+        "presa": 68,
+        "falsi": 39,
+        "csi": 47
+       },
+       "5.0": {
+        "casi": 865,
+        "piovuto": 9,
+        "previsto": 64,
+        "presa": 22,
+        "falsi": 97,
+        "csi": 3
+       }
+      },
+      "radar": {
+       "0.5": {
+        "prevista_giusta": 94,
+        "osservata_presa": 97,
+        "celle_previste": 4765,
+        "celle_osservate": 4919
+       },
+       "2.0": {
+        "prevista_giusta": 76,
+        "osservata_presa": 87,
+        "celle_previste": 3118,
+        "celle_osservate": 2426
+       }
+      },
+      "cicli": 6
+     }
+    },
+    "castelli-icon2i-livelli": {
+     "g1": {
+      "t2": {
+       "n": 3490,
+       "medio": 1.1,
+       "tipico": 2.11
+      },
+      "t2_giorno": {
+       "n": 1776,
+       "medio": 0.68,
+       "tipico": 1.83
+      },
+      "t2_notte": {
+       "n": 1714,
+       "medio": 1.53,
+       "tipico": 2.38
+      },
+      "td2": {
+       "n": 676,
+       "medio": 0.12,
+       "tipico": 1.81
+      },
+      "vento": {
+       "n": 262,
+       "medio": -0.42,
+       "tipico": 1.45
+      },
+      "vento_corr": {
+       "n": 262,
+       "medio": 0.23,
+       "tipico": 1.37
+      },
+      "vento_reg": {
+       "n": 276,
+       "medio": 0.04,
+       "tipico": 1.23
+      },
+      "mslp": {
+       "n": 262,
+       "medio": -0.31,
+       "tipico": 0.63
+      },
+      "t2_wu": {
+       "n": 2580,
+       "medio": 1.69,
+       "tipico": 2.4
+      },
+      "td2_wu": {
+       "n": 2580,
+       "medio": -0.73,
+       "tipico": 1.91
+      },
+      "vento_wu": {
+       "n": 2451,
+       "medio": 1.35,
+       "tipico": 2.23
+      },
+      "pioggia": {
+       "0.2": {
+        "casi": 787,
+        "piovuto": 249,
+        "previsto": 266,
+        "presa": 82,
+        "falsi": 23,
+        "csi": 66
+       },
+       "1.0": {
+        "casi": 787,
+        "piovuto": 179,
+        "previsto": 168,
+        "presa": 58,
+        "falsi": 39,
+        "csi": 42
+       },
+       "5.0": {
+        "casi": 787,
+        "piovuto": 13,
+        "previsto": 38,
+        "presa": 15,
+        "falsi": 95,
+        "csi": 4
+       }
+      },
+      "radar": {
+       "0.5": {
+        "prevista_giusta": 92,
+        "osservata_presa": 87,
+        "celle_previste": 4157,
+        "celle_osservate": 4547
+       },
+       "2.0": {
+        "prevista_giusta": 53,
+        "osservata_presa": 44,
+        "celle_previste": 2088,
+        "celle_osservate": 1763
+       }
+      },
+      "cicli": 7
+     },
+     "g2": {
+      "t2": {
+       "n": 5174,
+       "medio": 0.64,
+       "tipico": 2.0
+      },
+      "t2_giorno": {
+       "n": 2614,
+       "medio": 0.22,
+       "tipico": 1.7
+      },
+      "t2_notte": {
+       "n": 2560,
+       "medio": 1.07,
+       "tipico": 2.27
+      },
+      "td2": {
+       "n": 1002,
+       "medio": -0.17,
+       "tipico": 1.83
+      },
+      "vento": {
+       "n": 390,
+       "medio": -0.94,
+       "tipico": 1.83
+      },
+      "vento_corr": {
+       "n": 390,
+       "medio": -0.27,
+       "tipico": 1.62
+      },
+      "vento_reg": {
+       "n": 408,
+       "medio": 0.04,
+       "tipico": 1.36
+      },
+      "mslp": {
+       "n": 390,
+       "medio": 0.03,
+       "tipico": 0.82
+      },
+      "t2_wu": {
+       "n": 3870,
+       "medio": 1.32,
+       "tipico": 2.27
+      },
+      "td2_wu": {
+       "n": 3870,
+       "medio": -0.93,
+       "tipico": 1.97
+      },
+      "vento_wu": {
+       "n": 3678,
+       "medio": 1.14,
+       "tipico": 2.03
+      },
+      "pioggia": {
+       "0.2": {
+        "casi": 1340,
+        "piovuto": 438,
+        "previsto": 438,
+        "presa": 68,
+        "falsi": 32,
+        "csi": 52
+       },
+       "1.0": {
+        "casi": 1340,
+        "piovuto": 286,
+        "previsto": 297,
+        "presa": 61,
+        "falsi": 41,
+        "csi": 43
+       },
+       "5.0": {
+        "casi": 1340,
+        "piovuto": 18,
+        "previsto": 87,
+        "presa": 22,
+        "falsi": 95,
+        "csi": 4
+       }
+      },
+      "radar": {
+       "0.5": {
+        "prevista_giusta": 87,
+        "osservata_presa": 90,
+        "celle_previste": 7147,
+        "celle_osservate": 8020
+       },
+       "2.0": {
+        "prevista_giusta": 71,
+        "osservata_presa": 70,
+        "celle_previste": 4164,
+        "celle_osservate": 3687
+       }
+      },
+      "cicli": 9
+     }
+    },
+    "castelli-icon2i-diff2": {
+     "g1": {
+      "t2": {
+       "n": 3490,
+       "medio": 1.07,
+       "tipico": 2.16
+      },
+      "t2_giorno": {
+       "n": 1776,
+       "medio": 0.65,
+       "tipico": 1.85
+      },
+      "t2_notte": {
+       "n": 1714,
+       "medio": 1.5,
+       "tipico": 2.44
+      },
+      "td2": {
+       "n": 676,
+       "medio": 0.02,
+       "tipico": 1.84
+      },
+      "vento": {
+       "n": 262,
+       "medio": -0.37,
+       "tipico": 1.47
+      },
+      "vento_corr": {
+       "n": 262,
+       "medio": 0.29,
+       "tipico": 1.38
+      },
+      "vento_reg": {
+       "n": 276,
+       "medio": -0.04,
+       "tipico": 1.21
+      },
+      "mslp": {
+       "n": 262,
+       "medio": -0.28,
+       "tipico": 0.62
+      },
+      "t2_wu": {
+       "n": 2580,
+       "medio": 1.68,
+       "tipico": 2.44
+      },
+      "td2_wu": {
+       "n": 2580,
+       "medio": -0.76,
+       "tipico": 1.96
+      },
+      "vento_wu": {
+       "n": 2451,
+       "medio": 1.37,
+       "tipico": 2.2
+      },
+      "pioggia": {
+       "0.2": {
+        "casi": 787,
+        "piovuto": 249,
+        "previsto": 274,
+        "presa": 83,
+        "falsi": 25,
+        "csi": 65
+       },
+       "1.0": {
+        "casi": 787,
+        "piovuto": 179,
+        "previsto": 188,
+        "presa": 65,
+        "falsi": 38,
+        "csi": 47
+       },
+       "5.0": {
+        "casi": 787,
+        "piovuto": 13,
+        "previsto": 42,
+        "presa": 0,
+        "falsi": 100,
+        "csi": 0
+       }
+      },
+      "radar": {
+       "0.5": {
+        "prevista_giusta": 93,
+        "osservata_presa": 90,
+        "celle_previste": 4266,
+        "celle_osservate": 4547
+       },
+       "2.0": {
+        "prevista_giusta": 49,
+        "osservata_presa": 42,
+        "celle_previste": 2223,
+        "celle_osservate": 1763
+       }
+      },
+      "cicli": 7
+     },
+     "g2": {
+      "t2": {
+       "n": 5174,
+       "medio": 0.62,
+       "tipico": 2.04
+      },
+      "t2_giorno": {
+       "n": 2614,
+       "medio": 0.21,
+       "tipico": 1.73
+      },
+      "t2_notte": {
+       "n": 2560,
+       "medio": 1.04,
+       "tipico": 2.31
+      },
+      "td2": {
+       "n": 1002,
+       "medio": -0.25,
+       "tipico": 1.92
+      },
+      "vento": {
+       "n": 390,
+       "medio": -1.04,
+       "tipico": 1.87
+      },
+      "vento_corr": {
+       "n": 390,
+       "medio": -0.37,
+       "tipico": 1.64
+      },
+      "vento_reg": {
+       "n": 408,
+       "medio": -0.02,
+       "tipico": 1.36
+      },
+      "mslp": {
+       "n": 390,
+       "medio": 0.06,
+       "tipico": 0.84
+      },
+      "t2_wu": {
+       "n": 3870,
+       "medio": 1.33,
+       "tipico": 2.31
+      },
+      "td2_wu": {
+       "n": 3870,
+       "medio": -0.96,
+       "tipico": 2.09
+      },
+      "vento_wu": {
+       "n": 3678,
+       "medio": 1.18,
+       "tipico": 2.04
+      },
+      "pioggia": {
+       "0.2": {
+        "casi": 1340,
+        "piovuto": 438,
+        "previsto": 471,
+        "presa": 76,
+        "falsi": 30,
+        "csi": 57
+       },
+       "1.0": {
+        "casi": 1340,
+        "piovuto": 286,
+        "previsto": 305,
+        "presa": 64,
+        "falsi": 40,
+        "csi": 45
+       },
+       "5.0": {
+        "casi": 1340,
+        "piovuto": 18,
+        "previsto": 84,
+        "presa": 22,
+        "falsi": 95,
+        "csi": 4
+       }
+      },
+      "radar": {
+       "0.5": {
+        "prevista_giusta": 85,
+        "osservata_presa": 93,
+        "celle_previste": 7679,
+        "celle_osservate": 8020
+       },
+       "2.0": {
+        "prevista_giusta": 68,
+        "osservata_presa": 70,
+        "celle_previste": 4251,
+        "celle_osservate": 3687
+       }
+      },
+      "cicli": 9
+     }
+    },
+    "castelli-icon2i-raggi": {
+     "g1": {
+      "t2": {
+       "n": 3490,
+       "medio": 1.05,
+       "tipico": 2.18
+      },
+      "t2_giorno": {
+       "n": 1776,
+       "medio": 0.63,
+       "tipico": 1.86
+      },
+      "t2_notte": {
+       "n": 1714,
+       "medio": 1.48,
+       "tipico": 2.46
+      },
+      "td2": {
+       "n": 676,
+       "medio": -0.01,
+       "tipico": 1.83
+      },
+      "vento": {
+       "n": 262,
+       "medio": -0.39,
+       "tipico": 1.47
+      },
+      "vento_corr": {
+       "n": 262,
+       "medio": 0.26,
+       "tipico": 1.38
+      },
+      "vento_reg": {
+       "n": 276,
+       "medio": -0.06,
+       "tipico": 1.25
+      },
+      "mslp": {
+       "n": 262,
+       "medio": -0.29,
+       "tipico": 0.63
+      },
+      "t2_wu": {
+       "n": 2580,
+       "medio": 1.68,
+       "tipico": 2.45
+      },
+      "td2_wu": {
+       "n": 2580,
+       "medio": -0.77,
+       "tipico": 1.95
+      },
+      "vento_wu": {
+       "n": 2451,
+       "medio": 1.35,
+       "tipico": 2.18
+      },
+      "pioggia": {
+       "0.2": {
+        "casi": 787,
+        "piovuto": 249,
+        "previsto": 269,
+        "presa": 83,
+        "falsi": 23,
+        "csi": 67
+       },
+       "1.0": {
+        "casi": 787,
+        "piovuto": 179,
+        "previsto": 173,
+        "presa": 56,
+        "falsi": 42,
+        "csi": 40
+       },
+       "5.0": {
+        "casi": 787,
+        "piovuto": 13,
+        "previsto": 45,
+        "presa": 15,
+        "falsi": 96,
+        "csi": 4
+       }
+      },
+      "radar": {
+       "0.5": {
+        "prevista_giusta": 87,
+        "osservata_presa": 92,
+        "celle_previste": 4398,
+        "celle_osservate": 4547
+       },
+       "2.0": {
+        "prevista_giusta": 48,
+        "osservata_presa": 47,
+        "celle_previste": 2323,
+        "celle_osservate": 1763
+       }
+      },
+      "cicli": 7
+     },
+     "g2": {
+      "t2": {
+       "n": 5174,
+       "medio": 0.64,
+       "tipico": 2.05
+      },
+      "t2_giorno": {
+       "n": 2614,
+       "medio": 0.25,
+       "tipico": 1.75
+      },
+      "t2_notte": {
+       "n": 2560,
+       "medio": 1.04,
+       "tipico": 2.32
+      },
+      "td2": {
+       "n": 1002,
+       "medio": -0.27,
+       "tipico": 1.91
+      },
+      "vento": {
+       "n": 390,
+       "medio": -0.99,
+       "tipico": 1.87
+      },
+      "vento_corr": {
+       "n": 390,
+       "medio": -0.34,
+       "tipico": 1.63
+      },
+      "vento_reg": {
+       "n": 408,
+       "medio": 0.01,
+       "tipico": 1.32
+      },
+      "mslp": {
+       "n": 390,
+       "medio": 0.05,
+       "tipico": 0.84
+      },
+      "t2_wu": {
+       "n": 3870,
+       "medio": 1.37,
+       "tipico": 2.33
+      },
+      "td2_wu": {
+       "n": 3870,
+       "medio": -0.97,
+       "tipico": 2.08
+      },
+      "vento_wu": {
+       "n": 3678,
+       "medio": 1.18,
+       "tipico": 2.04
+      },
+      "pioggia": {
+       "0.2": {
+        "casi": 1340,
+        "piovuto": 438,
+        "previsto": 446,
+        "presa": 72,
+        "falsi": 29,
+        "csi": 56
+       },
+       "1.0": {
+        "casi": 1340,
+        "piovuto": 286,
+        "previsto": 296,
+        "presa": 63,
+        "falsi": 40,
+        "csi": 44
+       },
+       "5.0": {
+        "casi": 1340,
+        "piovuto": 18,
+        "previsto": 86,
+        "presa": 28,
+        "falsi": 94,
+        "csi": 5
+       }
+      },
+      "radar": {
+       "0.5": {
+        "prevista_giusta": 87,
+        "osservata_presa": 93,
+        "celle_previste": 7887,
+        "celle_osservate": 8020
+       },
+       "2.0": {
+        "prevista_giusta": 66,
+        "osservata_presa": 73,
+        "celle_previste": 4423,
+        "celle_osservate": 3687
+       }
+      },
+      "cicli": 9
+     }
+    },
+    "castelli-iconeu": {
+     "g1": {
+      "t2": {
+       "n": 2238,
+       "medio": 0.55,
+       "tipico": 2.09
+      },
+      "t2_giorno": {
+       "n": 1149,
+       "medio": 0.66,
+       "tipico": 2.11
+      },
+      "t2_notte": {
+       "n": 1089,
+       "medio": 0.43,
+       "tipico": 2.07
+      },
+      "td2": {
+       "n": 430,
+       "medio": -1.72,
+       "tipico": 2.8
+      },
+      "vento": {
+       "n": 166,
+       "medio": -0.87,
+       "tipico": 1.66
+      },
+      "vento_corr": {
+       "n": 166,
+       "medio": -0.21,
+       "tipico": 1.41
+      },
+      "vento_reg": {
+       "n": 176,
+       "medio": -0.46,
+       "tipico": 1.6
+      },
+      "mslp": {
+       "n": 166,
+       "medio": 0.58,
+       "tipico": 0.97
+      },
+      "t2_wu": {
+       "n": 1625,
+       "medio": 1.29,
+       "tipico": 2.3
+      },
+      "td2_wu": {
+       "n": 1625,
+       "medio": -2.64,
+       "tipico": 3.52
+      },
+      "vento_wu": {
+       "n": 1543,
+       "medio": 0.99,
+       "tipico": 1.95
+      },
+      "pioggia": {
+       "0.2": {
+        "casi": 553,
+        "piovuto": 248,
+        "previsto": 40,
+        "presa": 8,
+        "falsi": 48,
+        "csi": 8
+       },
+       "1.0": {
+        "casi": 553,
+        "piovuto": 179,
+        "previsto": 2,
+        "presa": 1,
+        "falsi": 50,
+        "csi": 1
+       },
+       "5.0": {
+        "casi": 553,
+        "piovuto": 13,
+        "previsto": 0,
+        "presa": 0,
+        "falsi": null,
+        "csi": 0
+       }
+      },
+      "radar": {
+       "0.5": {
+        "prevista_giusta": 100,
+        "osservata_presa": 16,
+        "celle_previste": 502,
+        "celle_osservate": 4547
+       },
+       "2.0": {
+        "prevista_giusta": null,
+        "osservata_presa": 0,
+        "celle_previste": 0,
+        "celle_osservate": 1763
+       }
+      },
+      "cicli": 5
+     },
+     "g2": {
+      "t2": {
+       "n": 3950,
+       "medio": 0.83,
+       "tipico": 2.3
+      },
+      "t2_giorno": {
+       "n": 2005,
+       "medio": 0.84,
+       "tipico": 2.3
+      },
+      "t2_notte": {
+       "n": 1945,
+       "medio": 0.81,
+       "tipico": 2.31
+      },
+      "td2": {
+       "n": 766,
+       "medio": -2.43,
+       "tipico": 3.38
+      },
+      "vento": {
+       "n": 298,
+       "medio": -0.63,
+       "tipico": 1.49
+      },
+      "vento_corr": {
+       "n": 298,
+       "medio": 0.03,
+       "tipico": 1.35
+      },
+      "vento_reg": {
+       "n": 312,
+       "medio": -0.11,
+       "tipico": 1.39
+      },
+      "mslp": {
+       "n": 298,
+       "medio": 0.6,
+       "tipico": 1.06
+      },
+      "t2_wu": {
+       "n": 2947,
+       "medio": 1.7,
+       "tipico": 2.61
+      },
+      "td2_wu": {
+       "n": 2947,
+       "medio": -3.17,
+       "tipico": 3.98
+      },
+      "vento_wu": {
+       "n": 2799,
+       "medio": 1.03,
+       "tipico": 1.9
+      },
+      "pioggia": {
+       "0.2": {
+        "casi": 1024,
+        "piovuto": 367,
+        "previsto": 27,
+        "presa": 7,
+        "falsi": 7,
+        "csi": 7
+       },
+       "1.0": {
+        "casi": 1024,
+        "piovuto": 272,
+        "previsto": 15,
+        "presa": 4,
+        "falsi": 20,
+        "csi": 4
+       },
+       "5.0": {
+        "casi": 1024,
+        "piovuto": 18,
+        "previsto": 2,
+        "presa": 0,
+        "falsi": 100,
+        "csi": 0
+       }
+      },
+      "radar": {
+       "0.5": {
+        "prevista_giusta": 91,
+        "osservata_presa": 5,
+        "celle_previste": 174,
+        "celle_osservate": 6286
+       },
+       "2.0": {
+        "prevista_giusta": 5,
+        "osservata_presa": 0,
+        "celle_previste": 61,
+        "celle_osservate": 2656
+       }
+      },
+      "cicli": 7
+     }
+    },
+    "castelli-gfs": {
+     "g1": {
+      "t2": {
+       "n": 2238,
+       "medio": 0.71,
+       "tipico": 1.89
+      },
+      "t2_giorno": {
+       "n": 1149,
+       "medio": 0.47,
+       "tipico": 1.84
+      },
+      "t2_notte": {
+       "n": 1089,
+       "medio": 0.96,
+       "tipico": 1.95
+      },
+      "td2": {
+       "n": 430,
+       "medio": -0.28,
+       "tipico": 1.83
+      },
+      "vento": {
+       "n": 166,
+       "medio": -0.71,
+       "tipico": 1.5
+      },
+      "vento_corr": {
+       "n": 166,
+       "medio": -0.27,
+       "tipico": 1.28
+      },
+      "vento_reg": {
+       "n": 176,
+       "medio": -0.2,
+       "tipico": 1.3
+      },
+      "mslp": {
+       "n": 166,
+       "medio": -0.38,
+       "tipico": 0.7
+      },
+      "t2_wu": {
+       "n": 1625,
+       "medio": 1.38,
+       "tipico": 2.11
+      },
+      "td2_wu": {
+       "n": 1625,
+       "medio": -0.84,
+       "tipico": 1.86
+      },
+      "vento_wu": {
+       "n": 1543,
+       "medio": 1.39,
+       "tipico": 2.32
+      },
+      "pioggia": {
+       "0.2": {
+        "casi": 553,
+        "piovuto": 248,
+        "previsto": 275,
+        "presa": 88,
+        "falsi": 21,
+        "csi": 71
+       },
+       "1.0": {
+        "casi": 553,
+        "piovuto": 179,
+        "previsto": 173,
+        "presa": 46,
+        "falsi": 52,
+        "csi": 31
+       },
+       "5.0": {
+        "casi": 553,
+        "piovuto": 13,
+        "previsto": 24,
+        "presa": 0,
+        "falsi": 100,
+        "csi": 0
+       }
+      },
+      "radar": {
+       "0.5": {
+        "prevista_giusta": 88,
+        "osservata_presa": 97,
+        "celle_previste": 4483,
+        "celle_osservate": 4547
+       },
+       "2.0": {
+        "prevista_giusta": 46,
+        "osservata_presa": 72,
+        "celle_previste": 2044,
+        "celle_osservate": 1763
+       }
+      },
+      "cicli": 5
+     },
+     "g2": {
+      "t2": {
+       "n": 3950,
+       "medio": 0.64,
+       "tipico": 2.08
+      },
+      "t2_giorno": {
+       "n": 2005,
+       "medio": 0.46,
+       "tipico": 1.93
+      },
+      "t2_notte": {
+       "n": 1945,
+       "medio": 0.83,
+       "tipico": 2.21
+      },
+      "td2": {
+       "n": 766,
+       "medio": -0.77,
+       "tipico": 2.14
+      },
+      "vento": {
+       "n": 298,
+       "medio": -0.72,
+       "tipico": 1.6
+      },
+      "vento_corr": {
+       "n": 298,
+       "medio": -0.17,
+       "tipico": 1.37
+      },
+      "vento_reg": {
+       "n": 312,
+       "medio": 0.04,
+       "tipico": 1.35
+      },
+      "mslp": {
+       "n": 298,
+       "medio": -0.24,
+       "tipico": 0.85
+      },
+      "t2_wu": {
+       "n": 2947,
+       "medio": 1.51,
+       "tipico": 2.36
+      },
+      "td2_wu": {
+       "n": 2947,
+       "medio": -1.25,
+       "tipico": 2.26
+      },
+      "vento_wu": {
+       "n": 2799,
+       "medio": 1.21,
+       "tipico": 2.05
+      },
+      "pioggia": {
+       "0.2": {
+        "casi": 1024,
+        "piovuto": 367,
+        "previsto": 213,
+        "presa": 45,
+        "falsi": 22,
+        "csi": 40
+       },
+       "1.0": {
+        "casi": 1024,
+        "piovuto": 272,
+        "previsto": 153,
+        "presa": 35,
+        "falsi": 39,
+        "csi": 28
+       },
+       "5.0": {
+        "casi": 1024,
+        "piovuto": 18,
+        "previsto": 64,
+        "presa": 22,
+        "falsi": 94,
+        "csi": 5
+       }
+      },
+      "radar": {
+       "0.5": {
+        "prevista_giusta": 86,
+        "osservata_presa": 59,
+        "celle_previste": 3454,
+        "celle_osservate": 6286
+       },
+       "2.0": {
+        "prevista_giusta": 45,
+        "osservata_presa": 10,
+        "celle_previste": 1981,
+        "celle_osservate": 2656
+       }
+      },
+      "cicli": 7
+     }
+    },
+    "lazio-ecmwf-noahmp": {
+     "g1": {
+      "t2": {
+       "n": 12895,
+       "medio": 1.11,
+       "tipico": 1.98
+      },
+      "t2_giorno": {
+       "n": 6645,
+       "medio": 1.0,
+       "tipico": 1.92
+      },
+      "t2_notte": {
+       "n": 6250,
+       "medio": 1.23,
+       "tipico": 2.04
+      },
+      "td2": {
+       "n": 2826,
+       "medio": -0.1,
+       "tipico": 1.69
+      },
+      "vento": {
+       "n": 544,
+       "medio": -0.24,
+       "tipico": 2.01
+      },
+      "vento_corr": {
+       "n": 544,
+       "medio": -0.12,
+       "tipico": 1.55
+      },
+      "vento_reg": {
+       "n": 1368,
+       "medio": 0.68,
+       "tipico": 2.12
+      },
+      "mslp": {
+       "n": 472,
+       "medio": -0.41,
+       "tipico": 0.77
+      },
+      "t2_wu": {
+       "n": 8585,
+       "medio": 1.46,
+       "tipico": 2.52
+      },
+      "td2_wu": {
+       "n": 8585,
+       "medio": 0.04,
+       "tipico": 4.8
+      },
+      "vento_wu": {
+       "n": 8512,
+       "medio": 1.3,
+       "tipico": 3.17
+      },
+      "pioggia": {
+       "0.2": {
+        "casi": 2175,
+        "piovuto": 994,
+        "previsto": 756,
+        "presa": 64,
+        "falsi": 15,
+        "csi": 58
+       },
+       "1.0": {
+        "casi": 2175,
+        "piovuto": 676,
+        "previsto": 486,
+        "presa": 45,
+        "falsi": 38,
+        "csi": 35
+       },
+       "5.0": {
+        "casi": 2175,
+        "piovuto": 147,
+        "previsto": 158,
+        "presa": 24,
+        "falsi": 78,
+        "csi": 13
+       }
+      },
+      "radar": {
+       "0.5": {
+        "prevista_giusta": 82,
+        "osservata_presa": 79,
+        "celle_previste": 6299,
+        "celle_osservate": 6488
+       },
+       "2.0": {
+        "prevista_giusta": 75,
+        "osservata_presa": 67,
+        "celle_previste": 3813,
+        "celle_osservate": 4423
+       }
+      },
+      "cicli": 5
+     },
+     "g2": {
+      "t2": {
+       "n": 26465,
+       "medio": 0.97,
+       "tipico": 2.06
+      },
+      "t2_giorno": {
+       "n": 13454,
+       "medio": 0.75,
+       "tipico": 1.9
+      },
+      "t2_notte": {
+       "n": 13011,
+       "medio": 1.2,
+       "tipico": 2.21
+      },
+      "td2": {
+       "n": 5813,
+       "medio": -0.32,
+       "tipico": 1.96
+      },
+      "vento": {
+       "n": 1133,
+       "medio": -0.0,
+       "tipico": 1.78
+      },
+      "vento_corr": {
+       "n": 1133,
+       "medio": 0.11,
+       "tipico": 1.44
+      },
+      "vento_reg": {
+       "n": 2808,
+       "medio": 0.81,
+       "tipico": 2.2
+      },
+      "mslp": {
+       "n": 983,
+       "medio": -0.34,
+       "tipico": 0.82
+      },
+      "t2_wu": {
+       "n": 18192,
+       "medio": 1.42,
+       "tipico": 2.57
+      },
+      "td2_wu": {
+       "n": 18192,
+       "medio": -0.23,
+       "tipico": 4.71
+      },
+      "vento_wu": {
+       "n": 18040,
+       "medio": 1.45,
+       "tipico": 2.96
+      },
+      "pioggia": {
+       "0.2": {
+        "casi": 5652,
+        "piovuto": 2017,
+        "previsto": 1445,
+        "presa": 62,
+        "falsi": 14,
+        "csi": 56
+       },
+       "1.0": {
+        "casi": 5652,
+        "piovuto": 1353,
+        "previsto": 917,
+        "presa": 42,
+        "falsi": 38,
+        "csi": 34
+       },
+       "5.0": {
+        "casi": 5652,
+        "piovuto": 295,
+        "previsto": 433,
+        "presa": 19,
+        "falsi": 87,
+        "csi": 8
+       }
+      },
+      "radar": {
+       "0.5": {
+        "prevista_giusta": 80,
+        "osservata_presa": 78,
+        "celle_previste": 12795,
+        "celle_osservate": 13277
+       },
+       "2.0": {
+        "prevista_giusta": 75,
+        "osservata_presa": 69,
+        "celle_previste": 8237,
+        "celle_osservate": 8889
+       }
+      },
+      "cicli": 7
+     }
+    },
+    "lazio-ecmwf-urbano": {
+     "g1": {
+      "t2": {
+       "n": 12895,
+       "medio": 0.67,
+       "tipico": 1.91
+      },
+      "t2_giorno": {
+       "n": 6645,
+       "medio": 0.73,
+       "tipico": 1.92
+      },
+      "t2_notte": {
+       "n": 6250,
+       "medio": 0.61,
+       "tipico": 1.91
+      },
+      "td2": {
+       "n": 2826,
+       "medio": -0.78,
+       "tipico": 1.99
+      },
+      "vento": {
+       "n": 544,
+       "medio": 0.13,
+       "tipico": 2.05
+      },
+      "vento_corr": {
+       "n": 544,
+       "medio": -0.1,
+       "tipico": 1.61
+      },
+      "vento_reg": {
+       "n": 1368,
+       "medio": 1.0,
+       "tipico": 2.29
+      },
+      "mslp": {
+       "n": 472,
+       "medio": -0.37,
+       "tipico": 0.75
+      },
+      "t2_wu": {
+       "n": 8585,
+       "medio": 1.12,
+       "tipico": 2.38
+      },
+      "td2_wu": {
+       "n": 8585,
+       "medio": -0.43,
+       "tipico": 4.79
+      },
+      "vento_wu": {
+       "n": 8512,
+       "medio": 1.6,
+       "tipico": 3.38
+      },
+      "pioggia": {
+       "0.2": {
+        "casi": 2175,
+        "piovuto": 994,
+        "previsto": 684,
+        "presa": 58,
+        "falsi": 15,
+        "csi": 53
+       },
+       "1.0": {
+        "casi": 2175,
+        "piovuto": 676,
+        "previsto": 438,
+        "presa": 40,
+        "falsi": 38,
+        "csi": 32
+       },
+       "5.0": {
+        "casi": 2175,
+        "piovuto": 147,
+        "previsto": 174,
+        "presa": 24,
+        "falsi": 79,
+        "csi": 13
+       }
+      },
+      "radar": {
+       "0.5": {
+        "prevista_giusta": 83,
+        "osservata_presa": 79,
+        "celle_previste": 6022,
+        "celle_osservate": 6488
+       },
+       "2.0": {
+        "prevista_giusta": 77,
+        "osservata_presa": 68,
+        "celle_previste": 3809,
+        "celle_osservate": 4423
+       }
+      },
+      "cicli": 5
+     },
+     "g2": {
+      "t2": {
+       "n": 26465,
+       "medio": 0.24,
+       "tipico": 2.05
+      },
+      "t2_giorno": {
+       "n": 13454,
+       "medio": 0.19,
+       "tipico": 1.95
+      },
+      "t2_notte": {
+       "n": 13011,
+       "medio": 0.29,
+       "tipico": 2.16
+      },
+      "td2": {
+       "n": 5813,
+       "medio": -1.33,
+       "tipico": 2.53
+      },
+      "vento": {
+       "n": 1133,
+       "medio": 0.28,
+       "tipico": 1.88
+      },
+      "vento_corr": {
+       "n": 1133,
+       "medio": 0.07,
+       "tipico": 1.46
+      },
+      "vento_reg": {
+       "n": 2808,
+       "medio": 1.12,
+       "tipico": 2.41
+      },
+      "mslp": {
+       "n": 983,
+       "medio": -0.22,
+       "tipico": 0.8
+      },
+      "t2_wu": {
+       "n": 18192,
+       "medio": 0.88,
+       "tipico": 2.41
+      },
+      "td2_wu": {
+       "n": 18192,
+       "medio": -0.95,
+       "tipico": 4.8
+      },
+      "vento_wu": {
+       "n": 18040,
+       "medio": 1.71,
+       "tipico": 3.16
+      },
+      "pioggia": {
+       "0.2": {
+        "casi": 5652,
+        "piovuto": 2017,
+        "previsto": 1426,
+        "presa": 57,
+        "falsi": 20,
+        "csi": 50
+       },
+       "1.0": {
+        "casi": 5652,
+        "piovuto": 1353,
+        "previsto": 911,
+        "presa": 39,
+        "falsi": 42,
+        "csi": 31
+       },
+       "5.0": {
+        "casi": 5652,
+        "piovuto": 295,
+        "previsto": 445,
+        "presa": 19,
+        "falsi": 88,
+        "csi": 8
+       }
+      },
+      "radar": {
+       "0.5": {
+        "prevista_giusta": 81,
+        "osservata_presa": 77,
+        "celle_previste": 12446,
+        "celle_osservate": 13277
+       },
+       "2.0": {
+        "prevista_giusta": 75,
+        "osservata_presa": 67,
+        "celle_previste": 8215,
+        "celle_osservate": 8889
+       }
+      },
+      "cicli": 7
+     }
+    },
+    "lazio-ecmwf-livelli": {
+     "g1": {
+      "t2": {
+       "n": 18306,
+       "medio": 0.72,
+       "tipico": 2.02
+      },
+      "t2_giorno": {
+       "n": 9365,
+       "medio": 0.55,
+       "tipico": 1.89
+      },
+      "t2_notte": {
+       "n": 8941,
+       "medio": 0.9,
+       "tipico": 2.15
+      },
+      "td2": {
+       "n": 4013,
+       "medio": -0.83,
+       "tipico": 2.0
+      },
+      "vento": {
+       "n": 771,
+       "medio": 0.08,
+       "tipico": 1.83
+      },
+      "vento_corr": {
+       "n": 771,
+       "medio": 0.22,
+       "tipico": 1.47
+      },
+      "vento_reg": {
+       "n": 1944,
+       "medio": 0.74,
+       "tipico": 1.93
+      },
+      "mslp": {
+       "n": 669,
+       "medio": -0.24,
+       "tipico": 0.69
+      },
+      "t2_wu": {
+       "n": 12141,
+       "medio": 1.17,
+       "tipico": 2.5
+      },
+      "td2_wu": {
+       "n": 12141,
+       "medio": -0.63,
+       "tipico": 4.57
+      },
+      "vento_wu": {
+       "n": 12039,
+       "medio": 1.47,
+       "tipico": 2.96
+      },
+      "pioggia": {
+       "0.2": {
+        "casi": 3043,
+        "piovuto": 1022,
+        "previsto": 825,
+        "presa": 59,
+        "falsi": 28,
+        "csi": 48
+       },
+       "1.0": {
+        "casi": 3043,
+        "piovuto": 677,
+        "previsto": 481,
+        "presa": 42,
+        "falsi": 42,
+        "csi": 32
+       },
+       "5.0": {
+        "casi": 3043,
+        "piovuto": 148,
+        "previsto": 163,
+        "presa": 25,
+        "falsi": 77,
+        "csi": 14
+       }
+      },
+      "radar": {
+       "0.5": {
+        "prevista_giusta": 76,
+        "osservata_presa": 76,
+        "celle_previste": 6695,
+        "celle_osservate": 6757
+       },
+       "2.0": {
+        "prevista_giusta": 72,
+        "osservata_presa": 68,
+        "celle_previste": 4002,
+        "celle_osservate": 4463
+       }
+      },
+      "cicli": 7
+     },
+     "g2": {
+      "t2": {
+       "n": 34620,
+       "medio": 0.51,
+       "tipico": 2.0
+      },
+      "t2_giorno": {
+       "n": 17544,
+       "medio": 0.48,
+       "tipico": 1.91
+      },
+      "t2_notte": {
+       "n": 17076,
+       "medio": 0.54,
+       "tipico": 2.09
+      },
+      "td2": {
+       "n": 7603,
+       "medio": -1.04,
+       "tipico": 2.23
+      },
+      "vento": {
+       "n": 1479,
+       "medio": 0.05,
+       "tipico": 2.03
+      },
+      "vento_corr": {
+       "n": 1479,
+       "medio": 0.06,
+       "tipico": 1.63
+      },
+      "vento_reg": {
+       "n": 3672,
+       "medio": 0.83,
+       "tipico": 2.16
+      },
+      "mslp": {
+       "n": 1285,
+       "medio": -0.1,
+       "tipico": 0.78
+      },
+      "t2_wu": {
+       "n": 23755,
+       "medio": 1.1,
+       "tipico": 2.46
+      },
+      "td2_wu": {
+       "n": 23755,
+       "medio": -0.82,
+       "tipico": 4.72
+      },
+      "vento_wu": {
+       "n": 23560,
+       "medio": 1.65,
+       "tipico": 3.07
+      },
+      "pioggia": {
+       "0.2": {
+        "casi": 7392,
+        "piovuto": 2490,
+        "previsto": 1664,
+        "presa": 53,
+        "falsi": 21,
+        "csi": 46
+       },
+       "1.0": {
+        "casi": 7392,
+        "piovuto": 1552,
+        "previsto": 1018,
+        "presa": 38,
+        "falsi": 42,
+        "csi": 30
+       },
+       "5.0": {
+        "casi": 7392,
+        "piovuto": 304,
+        "previsto": 422,
+        "presa": 14,
+        "falsi": 90,
+        "csi": 6
+       }
+      },
+      "radar": {
+       "0.5": {
+        "prevista_giusta": 78,
+        "osservata_presa": 63,
+        "celle_previste": 13760,
+        "celle_osservate": 18695
+       },
+       "2.0": {
+        "prevista_giusta": 73,
+        "osservata_presa": 55,
+        "celle_previste": 8654,
+        "celle_osservate": 11413
+       }
+      },
+      "cicli": 9
+     }
+    },
+    "lazio-ecmwf-raggi": {
+     "g1": {
+      "t2": {
+       "n": 18306,
+       "medio": 0.65,
+       "tipico": 2.08
+      },
+      "t2_giorno": {
+       "n": 9365,
+       "medio": 0.61,
+       "tipico": 1.95
+      },
+      "t2_notte": {
+       "n": 8941,
+       "medio": 0.69,
+       "tipico": 2.21
+      },
+      "td2": {
+       "n": 4013,
+       "medio": -0.99,
+       "tipico": 2.16
+      },
+      "vento": {
+       "n": 771,
+       "medio": 0.12,
+       "tipico": 1.76
+      },
+      "vento_corr": {
+       "n": 771,
+       "medio": 0.21,
+       "tipico": 1.42
+      },
+      "vento_reg": {
+       "n": 1944,
+       "medio": 0.84,
+       "tipico": 2.04
+      },
+      "mslp": {
+       "n": 669,
+       "medio": -0.26,
+       "tipico": 0.69
+      },
+      "t2_wu": {
+       "n": 12141,
+       "medio": 1.14,
+       "tipico": 2.49
+      },
+      "td2_wu": {
+       "n": 12141,
+       "medio": -0.71,
+       "tipico": 4.59
+      },
+      "vento_wu": {
+       "n": 12039,
+       "medio": 1.48,
+       "tipico": 2.96
+      },
+      "pioggia": {
+       "0.2": {
+        "casi": 3043,
+        "piovuto": 1022,
+        "previsto": 811,
+        "presa": 61,
+        "falsi": 23,
+        "csi": 51
+       },
+       "1.0": {
+        "casi": 3043,
+        "piovuto": 677,
+        "previsto": 520,
+        "presa": 46,
+        "falsi": 41,
+        "csi": 35
+       },
+       "5.0": {
+        "casi": 3043,
+        "piovuto": 148,
+        "previsto": 155,
+        "presa": 16,
+        "falsi": 85,
+        "csi": 9
+       }
+      },
+      "radar": {
+       "0.5": {
+        "prevista_giusta": 76,
+        "osservata_presa": 77,
+        "celle_previste": 6901,
+        "celle_osservate": 6757
+       },
+       "2.0": {
+        "prevista_giusta": 72,
+        "osservata_presa": 67,
+        "celle_previste": 4153,
+        "celle_osservate": 4463
+       }
+      },
+      "cicli": 7
+     },
+     "g2": {
+      "t2": {
+       "n": 34620,
+       "medio": 0.4,
+       "tipico": 2.1
+      },
+      "t2_giorno": {
+       "n": 17544,
+       "medio": 0.47,
+       "tipico": 1.99
+      },
+      "t2_notte": {
+       "n": 17076,
+       "medio": 0.33,
+       "tipico": 2.21
+      },
+      "td2": {
+       "n": 7603,
+       "medio": -1.25,
+       "tipico": 2.49
+      },
+      "vento": {
+       "n": 1479,
+       "medio": 0.05,
+       "tipico": 1.93
+      },
+      "vento_corr": {
+       "n": 1479,
+       "medio": -0.0,
+       "tipico": 1.6
+      },
+      "vento_reg": {
+       "n": 3672,
+       "medio": 0.92,
+       "tipico": 2.27
+      },
+      "mslp": {
+       "n": 1285,
+       "medio": -0.07,
+       "tipico": 0.8
+      },
+      "t2_wu": {
+       "n": 23755,
+       "medio": 1.0,
+       "tipico": 2.48
+      },
+      "td2_wu": {
+       "n": 23755,
+       "medio": -0.93,
+       "tipico": 4.78
+      },
+      "vento_wu": {
+       "n": 23560,
+       "medio": 1.58,
+       "tipico": 3.03
+      },
+      "pioggia": {
+       "0.2": {
+        "casi": 7392,
+        "piovuto": 2490,
+        "previsto": 1722,
+        "presa": 46,
+        "falsi": 33,
+        "csi": 38
+       },
+       "1.0": {
+        "casi": 7392,
+        "piovuto": 1552,
+        "previsto": 853,
+        "presa": 30,
+        "falsi": 45,
+        "csi": 24
+       },
+       "5.0": {
+        "casi": 7392,
+        "piovuto": 304,
+        "previsto": 335,
+        "presa": 11,
+        "falsi": 90,
+        "csi": 5
+       }
+      },
+      "radar": {
+       "0.5": {
+        "prevista_giusta": 74,
+        "osservata_presa": 57,
+        "celle_previste": 13418,
+        "celle_osservate": 18695
+       },
+       "2.0": {
+        "prevista_giusta": 68,
+        "osservata_presa": 47,
+        "celle_previste": 7661,
+        "celle_osservate": 11413
+       }
+      },
+      "cicli": 9
+     }
+    },
+    "lazio-icon2i-noahmp": {
+     "g1": {
+      "t2": {
+       "n": 16299,
+       "medio": 1.01,
+       "tipico": 1.91
+      },
+      "t2_giorno": {
+       "n": 8351,
+       "medio": 0.82,
+       "tipico": 1.75
+      },
+      "t2_notte": {
+       "n": 7948,
+       "medio": 1.21,
+       "tipico": 2.08
+      },
+      "td2": {
+       "n": 3577,
+       "medio": -0.02,
+       "tipico": 1.64
+      },
+      "vento": {
+       "n": 695,
+       "medio": -0.19,
+       "tipico": 1.89
+      },
+      "vento_corr": {
+       "n": 695,
+       "medio": -0.12,
+       "tipico": 1.52
+      },
+      "vento_reg": {
+       "n": 1728,
+       "medio": 1.03,
+       "tipico": 2.69
+      },
+      "mslp": {
+       "n": 603,
+       "medio": -0.54,
+       "tipico": 0.92
+      },
+      "t2_wu": {
+       "n": 11104,
+       "medio": 1.34,
+       "tipico": 2.38
+      },
+      "td2_wu": {
+       "n": 11104,
+       "medio": 0.17,
+       "tipico": 4.77
+      },
+      "vento_wu": {
+       "n": 11011,
+       "medio": 1.47,
+       "tipico": 3.37
+      },
+      "pioggia": {
+       "0.2": {
+        "casi": 3045,
+        "piovuto": 1420,
+        "previsto": 1300,
+        "presa": 78,
+        "falsi": 15,
+        "csi": 69
+       },
+       "1.0": {
+        "casi": 3045,
+        "piovuto": 955,
+        "previsto": 927,
+        "presa": 56,
+        "falsi": 43,
+        "csi": 39
+       },
+       "5.0": {
+        "casi": 3045,
+        "piovuto": 197,
+        "previsto": 388,
+        "presa": 23,
+        "falsi": 88,
+        "csi": 9
+       }
+      },
+      "radar": {
+       "0.5": {
+        "prevista_giusta": 81,
+        "osservata_presa": 91,
+        "celle_previste": 11024,
+        "celle_osservate": 9305
+       },
+       "2.0": {
+        "prevista_giusta": 75,
+        "osservata_presa": 82,
+        "celle_previste": 7035,
+        "celle_osservate": 6101
+       }
+      },
+      "cicli": 5
+     },
+     "g2": {
+      "t2": {
+       "n": 26465,
+       "medio": 1.11,
+       "tipico": 2.14
+      },
+      "t2_giorno": {
+       "n": 13454,
+       "medio": 0.79,
+       "tipico": 1.87
+      },
+      "t2_notte": {
+       "n": 13011,
+       "medio": 1.44,
+       "tipico": 2.39
+      },
+      "td2": {
+       "n": 5813,
+       "medio": 0.1,
+       "tipico": 1.81
+      },
+      "vento": {
+       "n": 1133,
+       "medio": -0.01,
+       "tipico": 1.85
+      },
+      "vento_corr": {
+       "n": 1133,
+       "medio": 0.08,
+       "tipico": 1.47
+      },
+      "vento_reg": {
+       "n": 2808,
+       "medio": 0.93,
+       "tipico": 2.41
+      },
+      "mslp": {
+       "n": 983,
+       "medio": -0.42,
+       "tipico": 0.98
+      },
+      "t2_wu": {
+       "n": 18192,
+       "medio": 1.47,
+       "tipico": 2.61
+      },
+      "td2_wu": {
+       "n": 18192,
+       "medio": 0.13,
+       "tipico": 4.63
+      },
+      "vento_wu": {
+       "n": 18040,
+       "medio": 1.45,
+       "tipico": 3.0
+      },
+      "pioggia": {
+       "0.2": {
+        "casi": 5652,
+        "piovuto": 2017,
+        "previsto": 1432,
+        "presa": 61,
+        "falsi": 14,
+        "csi": 55
+       },
+       "1.0": {
+        "casi": 5652,
+        "piovuto": 1353,
+        "previsto": 1039,
+        "presa": 48,
+        "falsi": 37,
+        "csi": 37
+       },
+       "5.0": {
+        "casi": 5652,
+        "piovuto": 295,
+        "previsto": 505,
+        "presa": 33,
+        "falsi": 81,
+        "csi": 14
+       }
+      },
+      "radar": {
+       "0.5": {
+        "prevista_giusta": 81,
+        "osservata_presa": 85,
+        "celle_previste": 14080,
+        "celle_osservate": 13277
+       },
+       "2.0": {
+        "prevista_giusta": 78,
+        "osservata_presa": 81,
+        "celle_previste": 9583,
+        "celle_osservate": 8889
+       }
+      },
+      "cicli": 7
+     }
+    },
+    "lazio-icon2i-urbano": {
+     "g1": {
+      "t2": {
+       "n": 16299,
+       "medio": 0.75,
+       "tipico": 1.84
+      },
+      "t2_giorno": {
+       "n": 8351,
+       "medio": 0.68,
+       "tipico": 1.75
+      },
+      "t2_notte": {
+       "n": 7948,
+       "medio": 0.82,
+       "tipico": 1.93
+      },
+      "td2": {
+       "n": 3577,
+       "medio": -0.62,
+       "tipico": 1.76
+      },
+      "vento": {
+       "n": 695,
+       "medio": 0.21,
+       "tipico": 1.91
+      },
+      "vento_corr": {
+       "n": 695,
+       "medio": -0.07,
+       "tipico": 1.52
+      },
+      "vento_reg": {
+       "n": 1728,
+       "medio": 1.34,
+       "tipico": 2.78
+      },
+      "mslp": {
+       "n": 603,
+       "medio": -0.53,
+       "tipico": 0.92
+      },
+      "t2_wu": {
+       "n": 11104,
+       "medio": 1.18,
+       "tipico": 2.28
+      },
+      "td2_wu": {
+       "n": 11104,
+       "medio": -0.23,
+       "tipico": 4.73
+      },
+      "vento_wu": {
+       "n": 11011,
+       "medio": 1.81,
+       "tipico": 3.59
+      },
+      "pioggia": {
+       "0.2": {
+        "casi": 3045,
+        "piovuto": 1420,
+        "previsto": 1246,
+        "presa": 75,
+        "falsi": 15,
+        "csi": 66
+       },
+       "1.0": {
+        "casi": 3045,
+        "piovuto": 955,
+        "previsto": 883,
+        "presa": 52,
+        "falsi": 43,
+        "csi": 37
+       },
+       "5.0": {
+        "casi": 3045,
+        "piovuto": 197,
+        "previsto": 372,
+        "presa": 26,
+        "falsi": 86,
+        "csi": 10
+       }
+      },
+      "radar": {
+       "0.5": {
+        "prevista_giusta": 82,
+        "osservata_presa": 91,
+        "celle_previste": 10819,
+        "celle_osservate": 9305
+       },
+       "2.0": {
+        "prevista_giusta": 78,
+        "osservata_presa": 84,
+        "celle_previste": 7011,
+        "celle_osservate": 6101
+       }
+      },
+      "cicli": 5
+     },
+     "g2": {
+      "t2": {
+       "n": 26465,
+       "medio": 0.66,
+       "tipico": 2.11
+      },
+      "t2_giorno": {
+       "n": 13454,
+       "medio": 0.5,
+       "tipico": 1.93
+      },
+      "t2_notte": {
+       "n": 13011,
+       "medio": 0.84,
+       "tipico": 2.27
+      },
+      "td2": {
+       "n": 5813,
+       "medio": -0.71,
+       "tipico": 2.06
+      },
+      "vento": {
+       "n": 1133,
+       "medio": 0.28,
+       "tipico": 1.91
+      },
+      "vento_corr": {
+       "n": 1133,
+       "medio": 0.08,
+       "tipico": 1.48
+      },
+      "vento_reg": {
+       "n": 2808,
+       "medio": 1.18,
+       "tipico": 2.52
+      },
+      "mslp": {
+       "n": 983,
+       "medio": -0.36,
+       "tipico": 0.97
+      },
+      "t2_wu": {
+       "n": 18192,
+       "medio": 1.17,
+       "tipico": 2.5
+      },
+      "td2_wu": {
+       "n": 18192,
+       "medio": -0.47,
+       "tipico": 4.62
+      },
+      "vento_wu": {
+       "n": 18040,
+       "medio": 1.71,
+       "tipico": 3.19
+      },
+      "pioggia": {
+       "0.2": {
+        "casi": 5652,
+        "piovuto": 2017,
+        "previsto": 1400,
+        "presa": 59,
+        "falsi": 15,
+        "csi": 53
+       },
+       "1.0": {
+        "casi": 5652,
+        "piovuto": 1353,
+        "previsto": 901,
+        "presa": 41,
+        "falsi": 39,
+        "csi": 32
+       },
+       "5.0": {
+        "casi": 5652,
+        "piovuto": 295,
+        "previsto": 405,
+        "presa": 26,
+        "falsi": 81,
+        "csi": 12
+       }
+      },
+      "radar": {
+       "0.5": {
+        "prevista_giusta": 80,
+        "osservata_presa": 82,
+        "celle_previste": 13274,
+        "celle_osservate": 13277
+       },
+       "2.0": {
+        "prevista_giusta": 77,
+        "osservata_presa": 75,
+        "celle_previste": 8642,
+        "celle_osservate": 8889
+       }
+      },
+      "cicli": 7
+     }
+    },
+    "lazio-icon2i-livelli": {
+     "g1": {
+      "t2": {
+       "n": 23405,
+       "medio": 0.99,
+       "tipico": 2.05
+      },
+      "t2_giorno": {
+       "n": 11920,
+       "medio": 0.77,
+       "tipico": 1.86
+      },
+      "t2_notte": {
+       "n": 11485,
+       "medio": 1.23,
+       "tipico": 2.23
+      },
+      "td2": {
+       "n": 5139,
+       "medio": -0.51,
+       "tipico": 1.76
+      },
+      "vento": {
+       "n": 998,
+       "medio": 0.1,
+       "tipico": 1.85
+      },
+      "vento_corr": {
+       "n": 998,
+       "medio": 0.22,
+       "tipico": 1.5
+      },
+      "vento_reg": {
+       "n": 2484,
+       "medio": 0.96,
+       "tipico": 2.31
+      },
+      "mslp": {
+       "n": 866,
+       "medio": -0.44,
+       "tipico": 0.86
+      },
+      "t2_wu": {
+       "n": 15919,
+       "medio": 1.44,
+       "tipico": 2.52
+      },
+      "td2_wu": {
+       "n": 15919,
+       "medio": -0.29,
+       "tipico": 4.53
+      },
+      "vento_wu": {
+       "n": 15787,
+       "medio": 1.62,
+       "tipico": 3.11
+      },
+      "pioggia": {
+       "0.2": {
+        "casi": 4347,
+        "piovuto": 1462,
+        "previsto": 1359,
+        "presa": 72,
+        "falsi": 22,
+        "csi": 60
+       },
+       "1.0": {
+        "casi": 4347,
+        "piovuto": 956,
+        "previsto": 951,
+        "presa": 55,
+        "falsi": 45,
+        "csi": 38
+       },
+       "5.0": {
+        "casi": 4347,
+        "piovuto": 198,
+        "previsto": 333,
+        "presa": 24,
+        "falsi": 86,
+        "csi": 10
+       }
+      },
+      "radar": {
+       "0.5": {
+        "prevista_giusta": 75,
+        "osservata_presa": 88,
+        "celle_previste": 11719,
+        "celle_osservate": 9616
+       },
+       "2.0": {
+        "prevista_giusta": 70,
+        "osservata_presa": 80,
+        "celle_previste": 7331,
+        "celle_osservate": 6144
+       }
+      },
+      "cicli": 7
+     },
+     "g2": {
+      "t2": {
+       "n": 34620,
+       "medio": 0.81,
+       "tipico": 2.03
+      },
+      "t2_giorno": {
+       "n": 17544,
+       "medio": 0.64,
+       "tipico": 1.85
+      },
+      "t2_notte": {
+       "n": 17076,
+       "medio": 0.98,
+       "tipico": 2.19
+      },
+      "td2": {
+       "n": 7603,
+       "medio": -0.45,
+       "tipico": 1.92
+      },
+      "vento": {
+       "n": 1479,
+       "medio": 0.04,
+       "tipico": 2.06
+      },
+      "vento_corr": {
+       "n": 1479,
+       "medio": 0.04,
+       "tipico": 1.68
+      },
+      "vento_reg": {
+       "n": 3672,
+       "medio": 0.94,
+       "tipico": 2.34
+      },
+      "mslp": {
+       "n": 1285,
+       "medio": -0.27,
+       "tipico": 0.9
+      },
+      "t2_wu": {
+       "n": 23755,
+       "medio": 1.3,
+       "tipico": 2.49
+      },
+      "td2_wu": {
+       "n": 23755,
+       "medio": -0.35,
+       "tipico": 4.63
+      },
+      "vento_wu": {
+       "n": 23560,
+       "medio": 1.65,
+       "tipico": 3.09
+      },
+      "pioggia": {
+       "0.2": {
+        "casi": 7392,
+        "piovuto": 2490,
+        "previsto": 1799,
+        "presa": 57,
+        "falsi": 21,
+        "csi": 49
+       },
+       "1.0": {
+        "casi": 7392,
+        "piovuto": 1552,
+        "previsto": 1142,
+        "presa": 45,
+        "falsi": 39,
+        "csi": 35
+       },
+       "5.0": {
+        "casi": 7392,
+        "piovuto": 304,
+        "previsto": 511,
+        "presa": 29,
+        "falsi": 83,
+        "csi": 12
+       }
+      },
+      "radar": {
+       "0.5": {
+        "prevista_giusta": 79,
+        "osservata_presa": 71,
+        "celle_previste": 15413,
+        "celle_osservate": 18695
+       },
+       "2.0": {
+        "prevista_giusta": 76,
+        "osservata_presa": 66,
+        "celle_previste": 10076,
+        "celle_osservate": 11413
+       }
+      },
+      "cicli": 9
+     }
+    },
+    "lazio-icon2i-raggi": {
+     "g1": {
+      "t2": {
+       "n": 21359,
+       "medio": 0.84,
+       "tipico": 2.07
+      },
+      "t2_giorno": {
+       "n": 10724,
+       "medio": 0.65,
+       "tipico": 1.87
+      },
+      "t2_notte": {
+       "n": 10635,
+       "medio": 1.02,
+       "tipico": 2.25
+      },
+      "td2": {
+       "n": 4688,
+       "medio": -0.65,
+       "tipico": 1.83
+      },
+      "vento": {
+       "n": 907,
+       "medio": 0.1,
+       "tipico": 1.53
+      },
+      "vento_corr": {
+       "n": 907,
+       "medio": 0.27,
+       "tipico": 1.36
+      },
+      "vento_reg": {
+       "n": 2268,
+       "medio": 0.97,
+       "tipico": 2.3
+      },
+      "mslp": {
+       "n": 787,
+       "medio": -0.45,
+       "tipico": 0.86
+      },
+      "t2_wu": {
+       "n": 14406,
+       "medio": 1.31,
+       "tipico": 2.46
+      },
+      "td2_wu": {
+       "n": 14406,
+       "medio": -0.39,
+       "tipico": 4.5
+      },
+      "vento_wu": {
+       "n": 14286,
+       "medio": 1.49,
+       "tipico": 3.03
+      },
+      "pioggia": {
+       "0.2": {
+        "casi": 3911,
+        "piovuto": 1106,
+        "previsto": 979,
+        "presa": 70,
+        "falsi": 20,
+        "csi": 60
+       },
+       "1.0": {
+        "casi": 3911,
+        "piovuto": 710,
+        "previsto": 633,
+        "presa": 51,
+        "falsi": 42,
+        "csi": 37
+       },
+       "5.0": {
+        "casi": 3911,
+        "piovuto": 137,
+        "previsto": 202,
+        "presa": 25,
+        "falsi": 83,
+        "csi": 11
+       }
+      },
+      "radar": {
+       "0.5": {
+        "prevista_giusta": 68,
+        "osservata_presa": 91,
+        "celle_previste": 8607,
+        "celle_osservate": 6013
+       },
+       "2.0": {
+        "prevista_giusta": 62,
+        "osservata_presa": 83,
+        "celle_previste": 4921,
+        "celle_osservate": 3320
+       }
+      },
+      "cicli": 6
+     },
+     "g2": {
+      "t2": {
+       "n": 30540,
+       "medio": 0.75,
+       "tipico": 2.1
+      },
+      "t2_giorno": {
+       "n": 15498,
+       "medio": 0.61,
+       "tipico": 1.91
+      },
+      "t2_notte": {
+       "n": 15042,
+       "medio": 0.89,
+       "tipico": 2.29
+      },
+      "td2": {
+       "n": 6709,
+       "medio": -0.58,
+       "tipico": 1.95
+      },
+      "vento": {
+       "n": 1306,
+       "medio": 0.04,
+       "tipico": 1.96
+      },
+      "vento_corr": {
+       "n": 1306,
+       "medio": 0.0,
+       "tipico": 1.66
+      },
+      "vento_reg": {
+       "n": 3240,
+       "medio": 1.02,
+       "tipico": 2.47
+      },
+      "mslp": {
+       "n": 1135,
+       "medio": -0.32,
+       "tipico": 0.89
+      },
+      "t2_wu": {
+       "n": 20985,
+       "medio": 1.23,
+       "tipico": 2.52
+      },
+      "td2_wu": {
+       "n": 20985,
+       "medio": -0.42,
+       "tipico": 4.53
+      },
+      "vento_wu": {
+       "n": 20815,
+       "medio": 1.62,
+       "tipico": 2.89
+      },
+      "pioggia": {
+       "0.2": {
+        "casi": 6521,
+        "piovuto": 1895,
+        "previsto": 1508,
+        "presa": 59,
+        "falsi": 25,
+        "csi": 49
+       },
+       "1.0": {
+        "casi": 6521,
+        "piovuto": 1124,
+        "previsto": 966,
+        "presa": 54,
+        "falsi": 38,
+        "csi": 40
+       },
+       "5.0": {
+        "casi": 6521,
+        "piovuto": 218,
+        "previsto": 484,
+        "presa": 45,
+        "falsi": 80,
+        "csi": 16
+       }
+      },
+      "radar": {
+       "0.5": {
+        "prevista_giusta": 78,
+        "osservata_presa": 70,
+        "celle_previste": 13119,
+        "celle_osservate": 15931
+       },
+       "2.0": {
+        "prevista_giusta": 78,
+        "osservata_presa": 67,
+        "celle_previste": 8626,
+        "celle_osservate": 9847
+       }
+      },
+      "cicli": 8
+     }
+    },
+    "lazio-iconeu": {
+     "g1": {
+      "t2": {
+       "n": 6465,
+       "medio": 0.98,
+       "tipico": 1.97
+      },
+      "t2_giorno": {
+       "n": 3247,
+       "medio": 1.52,
+       "tipico": 2.31
+      },
+      "t2_notte": {
+       "n": 3218,
+       "medio": 0.43,
+       "tipico": 1.55
+      },
+      "td2": {
+       "n": 1413,
+       "medio": -1.74,
+       "tipico": 3.13
+      },
+      "vento": {
+       "n": 271,
+       "medio": -1.33,
+       "tipico": 2.45
+      },
+      "vento_corr": {
+       "n": 271,
+       "medio": -1.09,
+       "tipico": 2.0
+      },
+      "vento_reg": {
+       "n": 684,
+       "medio": -0.03,
+       "tipico": 1.96
+      },
+      "mslp": {
+       "n": 235,
+       "medio": 0.76,
+       "tipico": 1.12
+      },
+      "t2_wu": {
+       "n": 4285,
+       "medio": 1.67,
+       "tipico": 2.64
+      },
+      "td2_wu": {
+       "n": 4285,
+       "medio": -1.66,
+       "tipico": 5.6
+      },
+      "vento_wu": {
+       "n": 4249,
+       "medio": 0.78,
+       "tipico": 3.18
+      },
+      "pioggia": {
+       "0.2": {
+        "casi": 1308,
+        "piovuto": 1121,
+        "previsto": 449,
+        "presa": 34,
+        "falsi": 16,
+        "csi": 32
+       },
+       "1.0": {
+        "casi": 1308,
+        "piovuto": 821,
+        "previsto": 229,
+        "presa": 15,
+        "falsi": 45,
+        "csi": 14
+       },
+       "5.0": {
+        "casi": 1308,
+        "piovuto": 180,
+        "previsto": 7,
+        "presa": 2,
+        "falsi": 43,
+        "csi": 2
+       }
+      },
+      "radar": {
+       "0.5": {
+        "prevista_giusta": 87,
+        "osservata_presa": 34,
+        "celle_previste": 2775,
+        "celle_osservate": 8595
+       },
+       "2.0": {
+        "prevista_giusta": 72,
+        "osservata_presa": 16,
+        "celle_previste": 1134,
+        "celle_osservate": 5883
+       }
+      },
+      "cicli": 3
+     },
+     "g2": {
+      "t2": {
+       "n": 8170,
+       "medio": 1.67,
+       "tipico": 2.59
+      },
+      "t2_giorno": {
+       "n": 4102,
+       "medio": 2.68,
+       "tipico": 3.14
+      },
+      "t2_notte": {
+       "n": 4068,
+       "medio": 0.65,
+       "tipico": 1.89
+      },
+      "td2": {
+       "n": 1788,
+       "medio": -3.48,
+       "tipico": 4.15
+      },
+      "vento": {
+       "n": 346,
+       "medio": -0.99,
+       "tipico": 2.4
+      },
+      "vento_corr": {
+       "n": 346,
+       "medio": -0.98,
+       "tipico": 1.97
+      },
+      "vento_reg": {
+       "n": 864,
+       "medio": 0.01,
+       "tipico": 1.86
+      },
+      "mslp": {
+       "n": 300,
+       "medio": 1.19,
+       "tipico": 1.53
+      },
+      "t2_wu": {
+       "n": 5540,
+       "medio": 2.5,
+       "tipico": 3.27
+      },
+      "td2_wu": {
+       "n": 5540,
+       "medio": -2.69,
+       "tipico": 5.79
+      },
+      "vento_wu": {
+       "n": 5494,
+       "medio": 0.87,
+       "tipico": 3.14
+      },
+      "pioggia": {
+       "0.2": {
+        "casi": 1744,
+        "piovuto": 1486,
+        "previsto": 434,
+        "presa": 26,
+        "falsi": 12,
+        "csi": 25
+       },
+       "1.0": {
+        "casi": 1744,
+        "piovuto": 1120,
+        "previsto": 307,
+        "presa": 20,
+        "falsi": 27,
+        "csi": 19
+       },
+       "5.0": {
+        "casi": 1744,
+        "piovuto": 264,
+        "previsto": 112,
+        "presa": 7,
+        "falsi": 84,
+        "csi": 5
+       }
+      },
+      "radar": {
+       "0.5": {
+        "prevista_giusta": 71,
+        "osservata_presa": 30,
+        "celle_previste": 4001,
+        "celle_osservate": 11812
+       },
+       "2.0": {
+        "prevista_giusta": 48,
+        "osservata_presa": 15,
+        "celle_previste": 2341,
+        "celle_osservate": 8462
+       }
+      },
+      "cicli": 3
+     }
+    },
+    "lazio-gfs": {
+     "g1": {
+      "t2": {
+       "n": 14937,
+       "medio": 0.69,
+       "tipico": 1.95
+      },
+      "t2_giorno": {
+       "n": 7669,
+       "medio": 0.63,
+       "tipico": 1.83
+      },
+      "t2_notte": {
+       "n": 7268,
+       "medio": 0.76,
+       "tipico": 2.07
+      },
+      "td2": {
+       "n": 3277,
+       "medio": -0.76,
+       "tipico": 1.92
+      },
+      "vento": {
+       "n": 635,
+       "medio": -0.1,
+       "tipico": 1.78
+      },
+      "vento_corr": {
+       "n": 635,
+       "medio": -0.16,
+       "tipico": 1.5
+      },
+      "vento_reg": {
+       "n": 1584,
+       "medio": 1.03,
+       "tipico": 2.6
+      },
+      "mslp": {
+       "n": 551,
+       "medio": -0.46,
+       "tipico": 0.79
+      },
+      "t2_wu": {
+       "n": 10100,
+       "medio": 1.11,
+       "tipico": 2.32
+      },
+      "td2_wu": {
+       "n": 10100,
+       "medio": -0.38,
+       "tipico": 4.79
+      },
+      "vento_wu": {
+       "n": 10015,
+       "medio": 1.46,
+       "tipico": 3.32
+      },
+      "pioggia": {
+       "0.2": {
+        "casi": 3045,
+        "piovuto": 1420,
+        "previsto": 1272,
+        "presa": 74,
+        "falsi": 18,
+        "csi": 64
+       },
+       "1.0": {
+        "casi": 3045,
+        "piovuto": 955,
+        "previsto": 912,
+        "presa": 54,
+        "falsi": 43,
+        "csi": 39
+       },
+       "5.0": {
+        "casi": 3045,
+        "piovuto": 197,
+        "previsto": 417,
+        "presa": 34,
+        "falsi": 84,
+        "csi": 12
+       }
+      },
+      "radar": {
+       "0.5": {
+        "prevista_giusta": 76,
+        "osservata_presa": 88,
+        "celle_previste": 11381,
+        "celle_osservate": 9305
+       },
+       "2.0": {
+        "prevista_giusta": 68,
+        "osservata_presa": 79,
+        "celle_previste": 7277,
+        "celle_osservate": 6101
+       }
+      },
+      "cicli": 5
+     },
+     "g2": {
+      "t2": {
+       "n": 26465,
+       "medio": 0.65,
+       "tipico": 2.32
+      },
+      "t2_giorno": {
+       "n": 13454,
+       "medio": 0.76,
+       "tipico": 2.28
+      },
+      "t2_notte": {
+       "n": 13011,
+       "medio": 0.53,
+       "tipico": 2.36
+      },
+      "td2": {
+       "n": 5813,
+       "medio": -1.17,
+       "tipico": 2.52
+      },
+      "vento": {
+       "n": 1133,
+       "medio": 0.01,
+       "tipico": 1.75
+      },
+      "vento_corr": {
+       "n": 1133,
+       "medio": 0.01,
+       "tipico": 1.47
+      },
+      "vento_reg": {
+       "n": 2808,
+       "medio": 1.03,
+       "tipico": 2.48
+      },
+      "mslp": {
+       "n": 983,
+       "medio": -0.48,
+       "tipico": 1.11
+      },
+      "t2_wu": {
+       "n": 18192,
+       "medio": 1.24,
+       "tipico": 2.62
+      },
+      "td2_wu": {
+       "n": 18192,
+       "medio": -0.75,
+       "tipico": 4.74
+      },
+      "vento_wu": {
+       "n": 18040,
+       "medio": 1.48,
+       "tipico": 3.0
+      },
+      "pioggia": {
+       "0.2": {
+        "casi": 5652,
+        "piovuto": 2017,
+        "previsto": 949,
+        "presa": 38,
+        "falsi": 19,
+        "csi": 35
+       },
+       "1.0": {
+        "casi": 5652,
+        "piovuto": 1353,
+        "previsto": 587,
+        "presa": 26,
+        "falsi": 41,
+        "csi": 22
+       },
+       "5.0": {
+        "casi": 5652,
+        "piovuto": 295,
+        "previsto": 195,
+        "presa": 11,
+        "falsi": 84,
+        "csi": 7
+       }
+      },
+      "radar": {
+       "0.5": {
+        "prevista_giusta": 73,
+        "osservata_presa": 66,
+        "celle_previste": 12007,
+        "celle_osservate": 13277
+       },
+       "2.0": {
+        "prevista_giusta": 60,
+        "osservata_presa": 52,
+        "celle_previste": 7205,
+        "celle_osservate": 8889
+       }
+      },
+      "cicli": 7
+     }
+    },
+    "castelli-rif-ecmwf": {
+     "breve": {
+      "t2": {
+       "n": 18634,
+       "medio": -0.48,
+       "tipico": 1.92
+      },
+      "t2_giorno": {
+       "n": 9315,
+       "medio": -0.6,
+       "tipico": 1.8
+      },
+      "t2_notte": {
+       "n": 9319,
+       "medio": -0.36,
+       "tipico": 2.04
+      },
+      "td2": null,
+      "vento": {
+       "n": 1428,
+       "medio": -0.14,
+       "tipico": 1.38
+      },
+      "vento_corr": null,
+      "vento_reg": {
+       "n": 1440,
+       "medio": 1.01,
+       "tipico": 2.01
+      },
+      "mslp": null,
+      "t2_wu": null,
+      "td2_wu": null,
+      "vento_wu": null,
+      "pioggia": {
+       "0.2": {
+        "casi": 3563,
+        "piovuto": 1023,
+        "previsto": 1878,
+        "presa": 92,
+        "falsi": 50,
+        "csi": 48
+       },
+       "1.0": {
+        "casi": 3563,
+        "piovuto": 575,
+        "previsto": 1155,
+        "presa": 89,
+        "falsi": 56,
+        "csi": 42
+       },
+       "5.0": {
+        "casi": 3563,
+        "piovuto": 178,
+        "previsto": 378,
+        "presa": 76,
+        "falsi": 64,
+        "csi": 32
+       }
+      },
+      "radar": {
+       "0.5": {
+        "prevista_giusta": null,
+        "osservata_presa": null,
+        "celle_previste": 0,
+        "celle_osservate": 0
+       },
+       "2.0": {
+        "prevista_giusta": null,
+        "osservata_presa": null,
+        "celle_previste": 0,
+        "celle_osservate": 0
+       }
+      },
+      "cicli": 0
+     }
+    },
+    "castelli-rif-icon2i": {
+     "breve": {
+      "t2": {
+       "n": 18634,
+       "medio": 0.22,
+       "tipico": 1.47
+      },
+      "t2_giorno": {
+       "n": 9315,
+       "medio": -0.08,
+       "tipico": 1.36
+      },
+      "t2_notte": {
+       "n": 9319,
+       "medio": 0.52,
+       "tipico": 1.57
+      },
+      "td2": null,
+      "vento": {
+       "n": 1428,
+       "medio": -0.62,
+       "tipico": 1.31
+      },
+      "vento_corr": null,
+      "vento_reg": {
+       "n": 1440,
+       "medio": 0.66,
+       "tipico": 1.57
+      },
+      "mslp": null,
+      "t2_wu": null,
+      "td2_wu": null,
+      "vento_wu": null,
+      "pioggia": {
+       "0.2": {
+        "casi": 3563,
+        "piovuto": 1023,
+        "previsto": 793,
+        "presa": 65,
+        "falsi": 16,
+        "csi": 58
+       },
+       "1.0": {
+        "casi": 3563,
+        "piovuto": 575,
+        "previsto": 499,
+        "presa": 64,
+        "falsi": 27,
+        "csi": 52
+       },
+       "5.0": {
+        "casi": 3563,
+        "piovuto": 178,
+        "previsto": 216,
+        "presa": 57,
+        "falsi": 53,
+        "csi": 35
+       }
+      },
+      "radar": {
+       "0.5": {
+        "prevista_giusta": null,
+        "osservata_presa": null,
+        "celle_previste": 0,
+        "celle_osservate": 0
+       },
+       "2.0": {
+        "prevista_giusta": null,
+        "osservata_presa": null,
+        "celle_previste": 0,
+        "celle_osservate": 0
+       }
+      },
+      "cicli": 0
+     }
+    },
+    "lazio-rif-ecmwf": {
+     "breve": {
+      "t2": {
+       "n": 123176,
+       "medio": -0.48,
+       "tipico": 1.98
+      },
+      "t2_giorno": {
+       "n": 61758,
+       "medio": -0.42,
+       "tipico": 1.82
+      },
+      "t2_notte": {
+       "n": 61418,
+       "medio": -0.54,
+       "tipico": 2.12
+      },
+      "td2": null,
+      "vento": {
+       "n": 5480,
+       "medio": 0.1,
+       "tipico": 1.73
+      },
+      "vento_corr": null,
+      "vento_reg": {
+       "n": 12889,
+       "medio": 0.54,
+       "tipico": 2.07
+      },
+      "mslp": null,
+      "t2_wu": null,
+      "td2_wu": null,
+      "vento_wu": null,
+      "pioggia": {
+       "0.2": {
+        "casi": 19517,
+        "piovuto": 6308,
+        "previsto": 10101,
+        "presa": 90,
+        "falsi": 44,
+        "csi": 53
+       },
+       "1.0": {
+        "casi": 19517,
+        "piovuto": 3833,
+        "previsto": 6592,
+        "presa": 91,
+        "falsi": 47,
+        "csi": 50
+       },
+       "5.0": {
+        "casi": 19517,
+        "piovuto": 1535,
+        "previsto": 2507,
+        "presa": 80,
+        "falsi": 51,
+        "csi": 43
+       }
+      },
+      "radar": {
+       "0.5": {
+        "prevista_giusta": null,
+        "osservata_presa": null,
+        "celle_previste": 0,
+        "celle_osservate": 0
+       },
+       "2.0": {
+        "prevista_giusta": null,
+        "osservata_presa": null,
+        "celle_previste": 0,
+        "celle_osservate": 0
+       }
+      },
+      "cicli": 0
+     }
+    },
+    "lazio-rif-icon2i": {
+     "breve": {
+      "t2": {
+       "n": 123176,
+       "medio": 0.33,
+       "tipico": 1.6
+      },
+      "t2_giorno": {
+       "n": 61758,
+       "medio": 0.1,
+       "tipico": 1.45
+      },
+      "t2_notte": {
+       "n": 61418,
+       "medio": 0.55,
+       "tipico": 1.73
+      },
+      "td2": null,
+      "vento": {
+       "n": 5480,
+       "medio": -0.03,
+       "tipico": 1.78
+      },
+      "vento_corr": null,
+      "vento_reg": {
+       "n": 12889,
+       "medio": 0.87,
+       "tipico": 2.06
+      },
+      "mslp": null,
+      "t2_wu": null,
+      "td2_wu": null,
+      "vento_wu": null,
+      "pioggia": {
+       "0.2": {
+        "casi": 19517,
+        "piovuto": 6308,
+        "previsto": 4587,
+        "presa": 62,
+        "falsi": 14,
+        "csi": 57
+       },
+       "1.0": {
+        "casi": 19517,
+        "piovuto": 3833,
+        "previsto": 3079,
+        "presa": 64,
+        "falsi": 20,
+        "csi": 55
+       },
+       "5.0": {
+        "casi": 19517,
+        "piovuto": 1535,
+        "previsto": 1490,
+        "presa": 62,
+        "falsi": 36,
+        "csi": 46
+       }
+      },
+      "radar": {
+       "0.5": {
+        "prevista_giusta": null,
+        "osservata_presa": null,
+        "celle_previste": 0,
+        "celle_osservate": 0
+       },
+       "2.0": {
+        "prevista_giusta": null,
+        "osservata_presa": null,
+        "celle_previste": 0,
+        "celle_osservate": 0
+       }
+      },
+      "cicli": 0
+     }
+    }
+   },
+   "confronti": {
+    "castelli-ecmwf-noahmp": {
+     "g1": {
+      "t2": {
+       "cicli": 5,
+       "tipico": -0.076,
+       "medio": 0.174,
+       "incertezza_tipico": 0.121,
+       "incertezza_medio": 0.273
+      },
+      "td2": {
+       "cicli": 5,
+       "tipico": -0.135,
+       "medio": 0.874,
+       "incertezza_tipico": 0.313,
+       "incertezza_medio": 0.358
+      },
+      "vento": {
+       "cicli": 5,
+       "tipico": 0.052,
+       "medio": -0.062,
+       "incertezza_tipico": 0.16,
+       "incertezza_medio": 0.118
+      }
+     },
+     "g2": {
+      "t2": {
+       "cicli": 7,
+       "tipico": -0.064,
+       "medio": 0.321,
+       "incertezza_tipico": 0.051,
+       "incertezza_medio": 0.175
+      },
+      "td2": {
+       "cicli": 7,
+       "tipico": -0.026,
+       "medio": 0.943,
+       "incertezza_tipico": 0.404,
+       "incertezza_medio": 0.293
+      },
+      "vento": {
+       "cicli": 7,
+       "tipico": -0.027,
+       "medio": 0.054,
+       "incertezza_tipico": 0.121,
+       "incertezza_medio": 0.164
+      }
+     }
+    },
+    "castelli-ecmwf-radt6": {
+     "g1": {
+      "t2": {
+       "cicli": 5,
+       "tipico": -0.002,
+       "medio": -0.05,
+       "incertezza_tipico": 0.01,
+       "incertezza_medio": 0.032
+      },
+      "td2": {
+       "cicli": 5,
+       "tipico": -0.012,
+       "medio": -0.015,
+       "incertezza_tipico": 0.029,
+       "incertezza_medio": 0.046
+      },
+      "vento": {
+       "cicli": 5,
+       "tipico": -0.062,
+       "medio": -0.02,
+       "incertezza_tipico": 0.159,
+       "incertezza_medio": 0.111
+      }
+     },
+     "g2": {
+      "t2": {
+       "cicli": 7,
+       "tipico": -0.005,
+       "medio": -0.003,
+       "incertezza_tipico": 0.036,
+       "incertezza_medio": 0.106
+      },
+      "td2": {
+       "cicli": 7,
+       "tipico": -0.015,
+       "medio": -0.054,
+       "incertezza_tipico": 0.05,
+       "incertezza_medio": 0.068
+      },
+      "vento": {
+       "cicli": 7,
+       "tipico": 0.031,
+       "medio": 0.073,
+       "incertezza_tipico": 0.036,
+       "incertezza_medio": 0.093
+      }
+     }
+    },
+    "castelli-ecmwf-radt15": {
+     "g1": {
+      "t2": {
+       "cicli": 5,
+       "tipico": -0.009,
+       "medio": -0.024,
+       "incertezza_tipico": 0.054,
+       "incertezza_medio": 0.074
+      },
+      "td2": {
+       "cicli": 5,
+       "tipico": 0.012,
+       "medio": 0.02,
+       "incertezza_tipico": 0.05,
+       "incertezza_medio": 0.085
+      },
+      "vento": {
+       "cicli": 5,
+       "tipico": 0.061,
+       "medio": -0.11,
+       "incertezza_tipico": 0.059,
+       "incertezza_medio": 0.195
+      }
+     },
+     "g2": {
+      "t2": {
+       "cicli": 7,
+       "tipico": -0.009,
+       "medio": -0.005,
+       "incertezza_tipico": 0.025,
+       "incertezza_medio": 0.045
+      },
+      "td2": {
+       "cicli": 7,
+       "tipico": -0.014,
+       "medio": -0.009,
+       "incertezza_tipico": 0.049,
+       "incertezza_medio": 0.09
+      },
+      "vento": {
+       "cicli": 7,
+       "tipico": -0.037,
+       "medio": 0.1,
+       "incertezza_tipico": 0.086,
+       "incertezza_medio": 0.08
+      }
+     }
+    },
+    "castelli-ecmwf-urbano": {
+     "g1": {
+      "t2": {
+       "cicli": 5,
+       "tipico": -0.098,
+       "medio": -0.234,
+       "incertezza_tipico": 0.065,
+       "incertezza_medio": 0.086
+      },
+      "td2": {
+       "cicli": 5,
+       "tipico": 0.003,
+       "medio": -0.016,
+       "incertezza_tipico": 0.046,
+       "incertezza_medio": 0.091
+      },
+      "vento": {
+       "cicli": 5,
+       "tipico": -0.007,
+       "medio": 0.118,
+       "incertezza_tipico": 0.28,
+       "incertezza_medio": 0.22
+      }
+     },
+     "g2": {
+      "t2": {
+       "cicli": 7,
+       "tipico": -0.134,
+       "medio": -0.266,
+       "incertezza_tipico": 0.046,
+       "incertezza_medio": 0.089
+      },
+      "td2": {
+       "cicli": 7,
+       "tipico": 0.03,
+       "medio": 0.039,
+       "incertezza_tipico": 0.047,
+       "incertezza_medio": 0.062
+      },
+      "vento": {
+       "cicli": 7,
+       "tipico": -0.113,
+       "medio": 0.182,
+       "incertezza_tipico": 0.152,
+       "incertezza_medio": 0.151
+      }
+     }
+    },
+    "castelli-ecmwf-livelli": {
+     "g1": {
+      "t2": {
+       "cicli": 7,
+       "tipico": -0.036,
+       "medio": 0.075,
+       "incertezza_tipico": 0.047,
+       "incertezza_medio": 0.054
+      },
+      "td2": {
+       "cicli": 7,
+       "tipico": -0.1,
+       "medio": 0.127,
+       "incertezza_tipico": 0.077,
+       "incertezza_medio": 0.117
+      },
+      "vento": {
+       "cicli": 7,
+       "tipico": -0.039,
+       "medio": -0.187,
+       "incertezza_tipico": 0.256,
+       "incertezza_medio": 0.266
+      }
+     },
+     "g2": {
+      "t2": {
+       "cicli": 9,
+       "tipico": -0.045,
+       "medio": 0.094,
+       "incertezza_tipico": 0.055,
+       "incertezza_medio": 0.074
+      },
+      "td2": {
+       "cicli": 9,
+       "tipico": -0.133,
+       "medio": 0.193,
+       "incertezza_tipico": 0.097,
+       "incertezza_medio": 0.089
+      },
+      "vento": {
+       "cicli": 9,
+       "tipico": -0.095,
+       "medio": 0.077,
+       "incertezza_tipico": 0.098,
+       "incertezza_medio": 0.086
+      }
+     }
+    },
+    "castelli-ecmwf-diff2": {
+     "g1": {
+      "t2": {
+       "cicli": 6,
+       "tipico": -0.031,
+       "medio": -0.029,
+       "incertezza_tipico": 0.042,
+       "incertezza_medio": 0.056
+      },
+      "td2": {
+       "cicli": 6,
+       "tipico": -0.022,
+       "medio": -0.002,
+       "incertezza_tipico": 0.05,
+       "incertezza_medio": 0.09
+      },
+      "vento": {
+       "cicli": 6,
+       "tipico": -0.008,
+       "medio": -0.031,
+       "incertezza_tipico": 0.114,
+       "incertezza_medio": 0.131
+      }
+     },
+     "g2": {
+      "t2": {
+       "cicli": 8,
+       "tipico": -0.002,
+       "medio": 0.014,
+       "incertezza_tipico": 0.041,
+       "incertezza_medio": 0.115
+      },
+      "td2": {
+       "cicli": 8,
+       "tipico": -0.029,
+       "medio": -0.013,
+       "incertezza_tipico": 0.05,
+       "incertezza_medio": 0.074
+      },
+      "vento": {
+       "cicli": 8,
+       "tipico": 0.001,
+       "medio": 0.039,
+       "incertezza_tipico": 0.074,
+       "incertezza_medio": 0.108
+      }
+     }
+    },
+    "castelli-ecmwf-raggi": {
+     "g1": {
+      "t2": {
+       "cicli": 7,
+       "tipico": -0.008,
+       "medio": -0.036,
+       "incertezza_tipico": 0.045,
+       "incertezza_medio": 0.038
+      },
+      "td2": {
+       "cicli": 7,
+       "tipico": -0.007,
+       "medio": -0.069,
+       "incertezza_tipico": 0.048,
+       "incertezza_medio": 0.094
+      },
+      "vento": {
+       "cicli": 7,
+       "tipico": 0.008,
+       "medio": -0.028,
+       "incertezza_tipico": 0.132,
+       "incertezza_medio": 0.115
+      }
+     },
+     "g2": {
+      "t2": {
+       "cicli": 9,
+       "tipico": -0.001,
+       "medio": 0.015,
+       "incertezza_tipico": 0.039,
+       "incertezza_medio": 0.084
+      },
+      "td2": {
+       "cicli": 9,
+       "tipico": 0.008,
+       "medio": -0.0,
+       "incertezza_tipico": 0.039,
+       "incertezza_medio": 0.085
+      },
+      "vento": {
+       "cicli": 9,
+       "tipico": -0.052,
+       "medio": 0.054,
+       "incertezza_tipico": 0.082,
+       "incertezza_medio": 0.075
+      }
+     }
+    },
+    "castelli-icon2i-noahmp": {
+     "g1": {
+      "t2": {
+       "cicli": 5,
+       "tipico": -0.042,
+       "medio": 0.012,
+       "incertezza_tipico": 0.093,
+       "incertezza_medio": 0.217
+      },
+      "td2": {
+       "cicli": 5,
+       "tipico": 0.109,
+       "medio": 0.622,
+       "incertezza_tipico": 0.424,
+       "incertezza_medio": 0.302
+      },
+      "vento": {
+       "cicli": 5,
+       "tipico": 0.098,
+       "medio": 0.007,
+       "incertezza_tipico": 0.17,
+       "incertezza_medio": 0.209
+      }
+     },
+     "g2": {
+      "t2": {
+       "cicli": 7,
+       "tipico": 0.006,
+       "medio": 0.155,
+       "incertezza_tipico": 0.058,
+       "incertezza_medio": 0.186
+      },
+      "td2": {
+       "cicli": 7,
+       "tipico": 0.123,
+       "medio": 0.761,
+       "incertezza_tipico": 0.366,
+       "incertezza_medio": 0.197
+      },
+      "vento": {
+       "cicli": 7,
+       "tipico": 0.092,
+       "medio": -0.012,
+       "incertezza_tipico": 0.166,
+       "incertezza_medio": 0.165
+      }
+     }
+    },
+    "castelli-icon2i-radt6": {
+     "g1": {
+      "t2": {
+       "cicli": 4,
+       "tipico": 0.021,
+       "medio": -0.005,
+       "incertezza_tipico": 0.024,
+       "incertezza_medio": 0.021
+      },
+      "td2": {
+       "cicli": 4,
+       "tipico": 0.008,
+       "medio": 0.005,
+       "incertezza_tipico": 0.026,
+       "incertezza_medio": 0.016
+      },
+      "vento": {
+       "cicli": 4,
+       "tipico": -0.026,
+       "medio": -0.072,
+       "incertezza_tipico": 0.04,
+       "incertezza_medio": 0.188
+      }
+     },
+     "g2": {
+      "t2": {
+       "cicli": 6,
+       "tipico": -0.001,
+       "medio": 0.016,
+       "incertezza_tipico": 0.014,
+       "incertezza_medio": 0.034
+      },
+      "td2": {
+       "cicli": 6,
+       "tipico": -0.006,
+       "medio": -0.009,
+       "incertezza_tipico": 0.064,
+       "incertezza_medio": 0.095
+      },
+      "vento": {
+       "cicli": 6,
+       "tipico": 0.059,
+       "medio": -0.041,
+       "incertezza_tipico": 0.115,
+       "incertezza_medio": 0.055
+      }
+     }
+    },
+    "castelli-icon2i-radt15": {
+     "g1": {
+      "t2": {
+       "cicli": 5,
+       "tipico": -0.0,
+       "medio": -0.014,
+       "incertezza_tipico": 0.01,
+       "incertezza_medio": 0.028
+      },
+      "td2": {
+       "cicli": 5,
+       "tipico": 0.03,
+       "medio": -0.024,
+       "incertezza_tipico": 0.069,
+       "incertezza_medio": 0.085
+      },
+      "vento": {
+       "cicli": 5,
+       "tipico": -0.034,
+       "medio": 0.068,
+       "incertezza_tipico": 0.111,
+       "incertezza_medio": 0.075
+      }
+     },
+     "g2": {
+      "t2": {
+       "cicli": 7,
+       "tipico": -0.005,
+       "medio": 0.004,
+       "incertezza_tipico": 0.016,
+       "incertezza_medio": 0.039
+      },
+      "td2": {
+       "cicli": 7,
+       "tipico": 0.005,
+       "medio": -0.053,
+       "incertezza_tipico": 0.068,
+       "incertezza_medio": 0.039
+      },
+      "vento": {
+       "cicli": 7,
+       "tipico": 0.055,
+       "medio": 0.0,
+       "incertezza_tipico": 0.11,
+       "incertezza_medio": 0.044
+      }
+     }
+    },
+    "castelli-icon2i-urbano": {
+     "g1": {
+      "t2": {
+       "cicli": 4,
+       "tipico": -0.087,
+       "medio": -0.207,
+       "incertezza_tipico": 0.06,
+       "incertezza_medio": 0.037
+      },
+      "td2": {
+       "cicli": 4,
+       "tipico": 0.004,
+       "medio": 0.008,
+       "incertezza_tipico": 0.04,
+       "incertezza_medio": 0.077
+      },
+      "vento": {
+       "cicli": 4,
+       "tipico": -0.016,
+       "medio": 0.014,
+       "incertezza_tipico": 0.111,
+       "incertezza_medio": 0.14
+      }
+     },
+     "g2": {
+      "t2": {
+       "cicli": 6,
+       "tipico": -0.129,
+       "medio": -0.246,
+       "incertezza_tipico": 0.04,
+       "incertezza_medio": 0.027
+      },
+      "td2": {
+       "cicli": 6,
+       "tipico": -0.057,
+       "medio": -0.001,
+       "incertezza_tipico": 0.064,
+       "incertezza_medio": 0.059
+      },
+      "vento": {
+       "cicli": 6,
+       "tipico": -0.017,
+       "medio": 0.042,
+       "incertezza_tipico": 0.072,
+       "incertezza_medio": 0.051
+      }
+     }
+    },
+    "castelli-icon2i-livelli": {
+     "g1": {
+      "t2": {
+       "cicli": 7,
+       "tipico": -0.037,
+       "medio": 0.055,
+       "incertezza_tipico": 0.039,
+       "incertezza_medio": 0.037
+      },
+      "td2": {
+       "cicli": 7,
+       "tipico": -0.015,
+       "medio": 0.111,
+       "incertezza_tipico": 0.051,
+       "incertezza_medio": 0.082
+      },
+      "vento": {
+       "cicli": 7,
+       "tipico": -0.022,
+       "medio": -0.038,
+       "incertezza_tipico": 0.132,
+       "incertezza_medio": 0.147
+      }
+     },
+     "g2": {
+      "t2": {
+       "cicli": 9,
+       "tipico": -0.039,
+       "medio": 0.022,
+       "incertezza_tipico": 0.035,
+       "incertezza_medio": 0.036
+      },
+      "td2": {
+       "cicli": 9,
+       "tipico": -0.074,
+       "medio": 0.115,
+       "incertezza_tipico": 0.072,
+       "incertezza_medio": 0.13
+      },
+      "vento": {
+       "cicli": 9,
+       "tipico": -0.024,
+       "medio": 0.039,
+       "incertezza_tipico": 0.088,
+       "incertezza_medio": 0.079
+      }
+     }
+    },
+    "castelli-icon2i-diff2": {
+     "g1": {
+      "t2": {
+       "cicli": 7,
+       "tipico": 0.002,
+       "medio": 0.024,
+       "incertezza_tipico": 0.019,
+       "incertezza_medio": 0.029
+      },
+      "td2": {
+       "cicli": 7,
+       "tipico": 0.019,
+       "medio": 0.011,
+       "incertezza_tipico": 0.024,
+       "incertezza_medio": 0.023
+      },
+      "vento": {
+       "cicli": 7,
+       "tipico": 0.001,
+       "medio": -0.002,
+       "incertezza_tipico": 0.022,
+       "incertezza_medio": 0.014
+      }
+     },
+     "g2": {
+      "t2": {
+       "cicli": 9,
+       "tipico": -0.006,
+       "medio": 0.01,
+       "incertezza_tipico": 0.017,
+       "incertezza_medio": 0.032
+      },
+      "td2": {
+       "cicli": 9,
+       "tipico": 0.023,
+       "medio": 0.024,
+       "incertezza_tipico": 0.029,
+       "incertezza_medio": 0.046
+      },
+      "vento": {
+       "cicli": 9,
+       "tipico": 0.025,
+       "medio": -0.061,
+       "incertezza_tipico": 0.064,
+       "incertezza_medio": 0.06
+      }
+     }
+    },
+    "castelli-icon2i-raggi": {
+     "g1": {
+      "t2": {
+       "cicli": 7,
+       "tipico": 0.018,
+       "medio": 0.006,
+       "incertezza_tipico": 0.024,
+       "incertezza_medio": 0.03
+      },
+      "td2": {
+       "cicli": 7,
+       "tipico": 0.019,
+       "medio": -0.024,
+       "incertezza_tipico": 0.031,
+       "incertezza_medio": 0.053
+      },
+      "vento": {
+       "cicli": 7,
+       "tipico": -0.016,
+       "medio": -0.024,
+       "incertezza_tipico": 0.073,
+       "incertezza_medio": 0.107
+      }
+     },
+     "g2": {
+      "t2": {
+       "cicli": 9,
+       "tipico": 0.004,
+       "medio": 0.027,
+       "incertezza_tipico": 0.018,
+       "incertezza_medio": 0.021
+      },
+      "td2": {
+       "cicli": 9,
+       "tipico": 0.016,
+       "medio": 0.006,
+       "incertezza_tipico": 0.03,
+       "incertezza_medio": 0.061
+      },
+      "vento": {
+       "cicli": 9,
+       "tipico": 0.009,
+       "medio": -0.003,
+       "incertezza_tipico": 0.1,
+       "incertezza_medio": 0.077
+      }
+     }
+    },
+    "lazio-ecmwf-noahmp": {
+     "g1": {
+      "t2": {
+       "cicli": 5,
+       "tipico": -0.044,
+       "medio": 0.254,
+       "incertezza_tipico": 0.127,
+       "incertezza_medio": 0.328
+      },
+      "td2": {
+       "cicli": 5,
+       "tipico": -0.266,
+       "medio": 0.687,
+       "incertezza_tipico": 0.207,
+       "incertezza_medio": 0.361
+      },
+      "vento": {
+       "cicli": 5,
+       "tipico": 0.052,
+       "medio": -0.243,
+       "incertezza_tipico": 0.138,
+       "incertezza_medio": 0.144
+      }
+     },
+     "g2": {
+      "t2": {
+       "cicli": 7,
+       "tipico": -0.099,
+       "medio": 0.514,
+       "incertezza_tipico": 0.081,
+       "incertezza_medio": 0.224
+      },
+      "td2": {
+       "cicli": 7,
+       "tipico": -0.474,
+       "medio": 0.902,
+       "incertezza_tipico": 0.11,
+       "incertezza_medio": 0.234
+      },
+      "vento": {
+       "cicli": 7,
+       "tipico": -0.049,
+       "medio": -0.182,
+       "incertezza_tipico": 0.105,
+       "incertezza_medio": 0.085
+      }
+     }
+    },
+    "lazio-ecmwf-urbano": {
+     "g1": {
+      "t2": {
+       "cicli": 5,
+       "tipico": -0.102,
+       "medio": -0.172,
+       "incertezza_tipico": 0.05,
+       "incertezza_medio": 0.044
+      },
+      "td2": {
+       "cicli": 5,
+       "tipico": -0.009,
+       "medio": 0.019,
+       "incertezza_tipico": 0.088,
+       "incertezza_medio": 0.062
+      },
+      "vento": {
+       "cicli": 5,
+       "tipico": 0.099,
+       "medio": 0.132,
+       "incertezza_tipico": 0.142,
+       "incertezza_medio": 0.122
+      }
+     },
+     "g2": {
+      "t2": {
+       "cicli": 7,
+       "tipico": -0.099,
+       "medio": -0.191,
+       "incertezza_tipico": 0.021,
+       "incertezza_medio": 0.075
+      },
+      "td2": {
+       "cicli": 7,
+       "tipico": 0.073,
+       "medio": -0.081,
+       "incertezza_tipico": 0.12,
+       "incertezza_medio": 0.101
+      },
+      "vento": {
+       "cicli": 7,
+       "tipico": 0.053,
+       "medio": 0.103,
+       "incertezza_tipico": 0.049,
+       "incertezza_medio": 0.063
+      }
+     }
+    },
+    "lazio-ecmwf-livelli": {
+     "g1": {
+      "t2": {
+       "cicli": 7,
+       "tipico": -0.071,
+       "medio": 0.047,
+       "incertezza_tipico": 0.036,
+       "incertezza_medio": 0.085
+      },
+      "td2": {
+       "cicli": 7,
+       "tipico": -0.161,
+       "medio": 0.149,
+       "incertezza_tipico": 0.062,
+       "incertezza_medio": 0.084
+      },
+      "vento": {
+       "cicli": 7,
+       "tipico": 0.062,
+       "medio": 0.045,
+       "incertezza_tipico": 0.043,
+       "incertezza_medio": 0.057
+      }
+     },
+     "g2": {
+      "t2": {
+       "cicli": 9,
+       "tipico": -0.09,
+       "medio": 0.096,
+       "incertezza_tipico": 0.055,
+       "incertezza_medio": 0.078
+      },
+      "td2": {
+       "cicli": 9,
+       "tipico": -0.135,
+       "medio": 0.099,
+       "incertezza_tipico": 0.088,
+       "incertezza_medio": 0.116
+      },
+      "vento": {
+       "cicli": 9,
+       "tipico": 0.103,
+       "medio": -0.012,
+       "incertezza_tipico": 0.097,
+       "incertezza_medio": 0.053
+      }
+     }
+    },
+    "lazio-ecmwf-raggi": {
+     "g1": {
+      "t2": {
+       "cicli": 7,
+       "tipico": -0.007,
+       "medio": -0.024,
+       "incertezza_tipico": 0.04,
+       "incertezza_medio": 0.038
+      },
+      "td2": {
+       "cicli": 7,
+       "tipico": -0.009,
+       "medio": -0.008,
+       "incertezza_tipico": 0.079,
+       "incertezza_medio": 0.074
+      },
+      "vento": {
+       "cicli": 7,
+       "tipico": -0.012,
+       "medio": 0.093,
+       "incertezza_tipico": 0.035,
+       "incertezza_medio": 0.066
+      }
+     },
+     "g2": {
+      "t2": {
+       "cicli": 9,
+       "tipico": 0.026,
+       "medio": -0.015,
+       "incertezza_tipico": 0.105,
+       "incertezza_medio": 0.101
+      },
+      "td2": {
+       "cicli": 9,
+       "tipico": 0.158,
+       "medio": -0.172,
+       "incertezza_tipico": 0.239,
+       "incertezza_medio": 0.279
+      },
+      "vento": {
+       "cicli": 9,
+       "tipico": 0.001,
+       "medio": -0.03,
+       "incertezza_tipico": 0.088,
+       "incertezza_medio": 0.081
+      }
+     }
+    },
+    "lazio-icon2i-noahmp": {
+     "g1": {
+      "t2": {
+       "cicli": 5,
+       "tipico": -0.023,
+       "medio": 0.164,
+       "incertezza_tipico": 0.148,
+       "incertezza_medio": 0.299
+      },
+      "td2": {
+       "cicli": 5,
+       "tipico": -0.193,
+       "medio": 0.604,
+       "incertezza_tipico": 0.143,
+       "incertezza_medio": 0.297
+      },
+      "vento": {
+       "cicli": 5,
+       "tipico": -0.023,
+       "medio": -0.29,
+       "incertezza_tipico": 0.096,
+       "incertezza_medio": 0.074
+      }
+     },
+     "g2": {
+      "t2": {
+       "cicli": 7,
+       "tipico": -0.06,
+       "medio": 0.313,
+       "incertezza_tipico": 0.082,
+       "incertezza_medio": 0.198
+      },
+      "td2": {
+       "cicli": 7,
+       "tipico": -0.229,
+       "medio": 0.696,
+       "incertezza_tipico": 0.143,
+       "incertezza_medio": 0.164
+      },
+      "vento": {
+       "cicli": 7,
+       "tipico": 0.048,
+       "medio": -0.21,
+       "incertezza_tipico": 0.119,
+       "incertezza_medio": 0.072
+      }
+     }
+    },
+    "lazio-icon2i-urbano": {
+     "g1": {
+      "t2": {
+       "cicli": 5,
+       "tipico": -0.047,
+       "medio": -0.072,
+       "incertezza_tipico": 0.022,
+       "incertezza_medio": 0.042
+      },
+      "td2": {
+       "cicli": 5,
+       "tipico": -0.049,
+       "medio": 0.03,
+       "incertezza_tipico": 0.042,
+       "incertezza_medio": 0.049
+      },
+      "vento": {
+       "cicli": 5,
+       "tipico": 0.009,
+       "medio": 0.108,
+       "incertezza_tipico": 0.031,
+       "incertezza_medio": 0.062
+      }
+     },
+     "g2": {
+      "t2": {
+       "cicli": 7,
+       "tipico": -0.073,
+       "medio": -0.111,
+       "incertezza_tipico": 0.065,
+       "incertezza_medio": 0.081
+      },
+      "td2": {
+       "cicli": 7,
+       "tipico": 0.062,
+       "medio": -0.142,
+       "incertezza_tipico": 0.089,
+       "incertezza_medio": 0.179
+      },
+      "vento": {
+       "cicli": 7,
+       "tipico": 0.11,
+       "medio": 0.045,
+       "incertezza_tipico": 0.097,
+       "incertezza_medio": 0.179
+      }
+     }
+    },
+    "lazio-icon2i-livelli": {
+     "g1": {
+      "t2": {
+       "cicli": 7,
+       "tipico": -0.008,
+       "medio": 0.127,
+       "incertezza_tipico": 0.054,
+       "incertezza_medio": 0.062
+      },
+      "td2": {
+       "cicli": 7,
+       "tipico": -0.093,
+       "medio": 0.116,
+       "incertezza_tipico": 0.051,
+       "incertezza_medio": 0.101
+      },
+      "vento": {
+       "cicli": 7,
+       "tipico": 0.118,
+       "medio": -0.037,
+       "incertezza_tipico": 0.05,
+       "incertezza_medio": 0.057
+      }
+     },
+     "g2": {
+      "t2": {
+       "cicli": 9,
+       "tipico": -0.077,
+       "medio": 0.051,
+       "incertezza_tipico": 0.055,
+       "incertezza_medio": 0.062
+      },
+      "td2": {
+       "cicli": 9,
+       "tipico": -0.058,
+       "medio": 0.069,
+       "incertezza_tipico": 0.068,
+       "incertezza_medio": 0.082
+      },
+      "vento": {
+       "cicli": 9,
+       "tipico": 0.148,
+       "medio": -0.012,
+       "incertezza_tipico": 0.119,
+       "incertezza_medio": 0.061
+      }
+     }
+    },
+    "lazio-icon2i-raggi": {
+     "g1": {
+      "t2": {
+       "cicli": 6,
+       "tipico": -0.006,
+       "medio": -0.001,
+       "incertezza_tipico": 0.021,
+       "incertezza_medio": 0.052
+      },
+      "td2": {
+       "cicli": 6,
+       "tipico": -0.024,
+       "medio": -0.019,
+       "incertezza_tipico": 0.037,
+       "incertezza_medio": 0.035
+      },
+      "vento": {
+       "cicli": 6,
+       "tipico": -0.023,
+       "medio": -0.038,
+       "incertezza_tipico": 0.047,
+       "incertezza_medio": 0.05
+      }
+     },
+     "g2": {
+      "t2": {
+       "cicli": 8,
+       "tipico": -0.005,
+       "medio": -0.029,
+       "incertezza_tipico": 0.063,
+       "incertezza_medio": 0.106
+      },
+      "td2": {
+       "cicli": 8,
+       "tipico": 0.028,
+       "medio": -0.077,
+       "incertezza_tipico": 0.068,
+       "incertezza_medio": 0.18
+      },
+      "vento": {
+       "cicli": 8,
+       "tipico": 0.07,
+       "medio": 0.005,
+       "incertezza_tipico": 0.097,
+       "incertezza_medio": 0.076
+      }
+     }
+    }
+   }
+  }
+ },
+ "nomi": {
+  "ecmwf": "WRF con ECMWF",
+  "icon2i": "WRF con ICON-2I",
+  "rif-ecmwf": "ECMWF originale",
+  "rif-icon2i": "ICON-2I originale",
+  "iconeu": "WRF con ICON-EU (prova)",
+  "gfs": "WRF con GFS (prova)"
+ },
+ "varianti": {
+  "topo2": "vento sul terreno (topo_wind 2)",
+  "mynn": "PBL MYNN",
+  "noahmp": "suolo Noah-MP",
+  "mynn-noahmp": "MYNN + Noah-MP",
+  "radt6": "radiazione ogni 6 min (1 km)",
+  "radt15": "radiazione ogni 15 min (1 km)",
+  "urbano": "modello urbano (Roma)",
+  "livelli": "50 livelli, primo strato 20 m",
+  "diff2": "diffusione sui pendii (1 km)",
+  "raggi": "nudging piu' locale"
+ },
+ "note": "Errori: medio = previsto meno osservato (positivo = modello troppo caldo/ventoso), tipico = scarto quadratico medio. Vento: solo stazioni SYNOP (anemometro a 10 m in campo aperto). Rugiada: SYNOP e Regione, alla quota della stazione. Prove di fisica: differenza con il WRF normale ciclo per ciclo, +- 2 deviazioni standard della media. Pioggia ai pluviometri, in 6 ore: presa = piogge vere previste (%), falsi = previsioni senza pioggia vera (%). Radar, in 6 ore, con 10 km di tolleranza: prevista giusta = pioggia prevista con pioggia vera vicina (%), osservata presa = pioggia vera con pioggia prevista vicina (%). Riferimento: previsioni a breve dei modelli originali (Open-Meteo)."
+}
