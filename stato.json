@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-09T09:35:20Z",
+ "aggiornato": "2026-12-09T09:40:28Z",
  "ufficiali": [
   {
    "workflow": "castelli-icon2i.yml",
@@ -23,7 +23,7 @@
    "workflow": "castelli-ecmwf.yml",
    "ultimo_pubblicato": "2026120812",
    "in_corso": {
-    "stato": "queued",
+    "stato": "in_progress",
     "da": "2026-12-09T07:50:31Z",
     "id": 48255433526
    },
