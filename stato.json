@@ -1,11 +1,11 @@
 {
- "aggiornato": "2026-12-11T04:55:21Z",
+ "aggiornato": "2026-12-11T05:00:47Z",
  "ufficiali": [
   {
    "workflow": "castelli-icon2i.yml",
    "ultimo_pubblicato": "2026121012",
    "in_corso": {
-    "stato": "queued",
+    "stato": "in_progress",
     "da": "2026-12-11T03:15:35Z",
     "id": 48704429070
    },
