@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-11T21:10:23Z",
+ "aggiornato": "2026-12-11T21:15:30Z",
  "ufficiali": [
   {
    "workflow": "castelli-icon2i.yml",
@@ -23,7 +23,7 @@
    "workflow": "castelli-ecmwf.yml",
    "ultimo_pubblicato": "2026121100",
    "in_corso": {
-    "stato": "queued",
+    "stato": "in_progress",
     "da": "2026-12-11T19:50:33Z",
     "id": 48862453208
    },
@@ -34,15 +34,11 @@
   },
   {
    "workflow": "lazio-ecmwf.yml",
-   "ultimo_pubblicato": "2026121100",
-   "in_corso": {
-    "stato": "in_progress",
-    "da": "2026-12-11T19:50:36Z",
-    "id": 48862462468
-   },
+   "ultimo_pubblicato": "2026121112",
+   "in_corso": null,
    "ultimo_esito": {
     "esito": "success",
-    "da": "2026-12-11T07:50:35Z"
+    "da": "2026-12-11T19:50:36Z"
    }
   }
  ],
