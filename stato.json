@@ -1,30 +1,22 @@
 {
- "aggiornato": "2026-12-20T17:20:27Z",
+ "aggiornato": "2026-12-20T17:30:26Z",
  "ufficiali": [
   {
    "workflow": "castelli-icon2i.yml",
-   "ultimo_pubblicato": "2026122000",
-   "in_corso": {
-    "stato": "in_progress",
-    "da": "2026-12-20T15:15:33Z",
-    "id": 50642540766
-   },
+   "ultimo_pubblicato": "2026122012",
+   "in_corso": null,
    "ultimo_esito": {
     "esito": "success",
-    "da": "2026-12-20T03:15:22Z"
+    "da": "2026-12-20T15:15:33Z"
    }
   },
   {
    "workflow": "lazio-icon2i.yml",
-   "ultimo_pubblicato": "2026122000",
-   "in_corso": {
-    "stato": "in_progress",
-    "da": "2026-12-20T15:50:35Z",
-    "id": 50646308604
-   },
+   "ultimo_pubblicato": "2026122012",
+   "in_corso": null,
    "ultimo_esito": {
     "esito": "success",
-    "da": "2026-12-20T03:50:25Z"
+    "da": "2026-12-20T15:50:35Z"
    }
   },
   {
