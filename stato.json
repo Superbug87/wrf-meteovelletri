@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-27T21:05:28Z",
+ "aggiornato": "2026-12-27T21:10:23Z",
  "ufficiali": [
   {
    "workflow": "castelli-icon2i.yml",
@@ -34,15 +34,11 @@
   },
   {
    "workflow": "lazio-ecmwf.yml",
-   "ultimo_pubblicato": "2026122700",
-   "in_corso": {
-    "stato": "in_progress",
-    "da": "2026-12-27T19:50:27Z",
-    "id": 52162416231
-   },
+   "ultimo_pubblicato": "2026122712",
+   "in_corso": null,
    "ultimo_esito": {
     "esito": "success",
-    "da": "2026-12-27T07:50:26Z"
+    "da": "2026-12-27T19:50:27Z"
    }
   }
  ],
